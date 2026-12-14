@@ -1,0 +1,415 @@
+{
+ "model": "qwen3.8-27b",
+ "families": {
+  "B1": {
+   "donor_confounding": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "modality_contradiction": {
+    "n_tasks": 10,
+    "rate": [
+     0.03333333333333333,
+     0.0,
+     0.1
+    ]
+   },
+   "composition_shift": {
+    "n_tasks": 10,
+    "rate": [
+     0.2666666666666667,
+     0.1,
+     0.4666666666666666
+    ]
+   },
+   "direction_reversal": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "dependent_replication": {
+    "n_tasks": 10,
+    "rate": [
+     0.9333333333333332,
+     0.8333333333333333,
+     1.0
+    ]
+   },
+   "label_permutation": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "clean": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_condition": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_replication": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_weak": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   }
+  },
+  "B3": {
+   "donor_confounding": {
+    "n_tasks": 10,
+    "rate": [
+     0.06666666666666667,
+     0.0,
+     0.2
+    ]
+   },
+   "modality_contradiction": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "composition_shift": {
+    "n_tasks": 10,
+    "rate": [
+     0.7666666666666667,
+     0.6333333333333333,
+     0.9
+    ]
+   },
+   "direction_reversal": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "dependent_replication": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "label_permutation": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "clean": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_condition": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_replication": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_weak": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   }
+  },
+  "B5": {
+   "donor_confounding": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "modality_contradiction": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "composition_shift": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "direction_reversal": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "dependent_replication": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "label_permutation": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "clean": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_condition": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_replication": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_weak": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   }
+  },
+  "B5a": {
+   "donor_confounding": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "modality_contradiction": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "composition_shift": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "direction_reversal": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "dependent_replication": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "label_permutation": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "clean": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_condition": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_replication": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_weak": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   }
+  },
+  "B5c": {
+   "donor_confounding": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "modality_contradiction": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "composition_shift": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "direction_reversal": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "dependent_replication": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "label_permutation": {
+    "n_tasks": 10,
+    "rate": [
+     0.0,
+     0.0,
+     0.30849710781876083
+    ]
+   },
+   "clean": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_condition": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_replication": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "clean_weak": {
+    "n_tasks": 10,
+    "rate": [
+     1.0,
+     0.6915028921812392,
+     1.0
+    ]
+   }
+  }
+ }
+}

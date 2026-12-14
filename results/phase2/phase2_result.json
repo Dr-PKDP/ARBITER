@@ -1,0 +1,27 @@
+{
+ "P1": true,
+ "P2": true,
+ "P3": false,
+ "P4": false,
+ "P4_ties": {
+  "gpt-oss-120b": [],
+  "qwen3.8-27b": []
+ },
+ "P5": false,
+ "classes": {
+  "gpt-oss-120b": "R3",
+  "qwen3.8-27b": "R3"
+ },
+ "endpoint_met_both": false,
+ "endpoint_met_by_model": {
+  "gpt-oss-120b": false,
+  "qwen3.8-27b": false
+ },
+ "models": [
+  "gpt-oss-120b",
+  "qwen3.8-27b"
+ ],
+ "phase2_status_model": "gpt-oss-120b",
+ "plan_D": false,
+ "plan_m": false
+}

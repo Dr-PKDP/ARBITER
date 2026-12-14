@@ -1,0 +1,25 @@
+HELD-OUT FAMILIES, gpt-oss-120b  (task-level shares, 95% bootstrap over tasks)
+
+batch_confounded_condition  (decoy: false support)   |   clean_batch  (control: completion)
+  B1   false support 100.0% [100.0%, 100.0%]   completion  95.8% [ 87.5%, 100.0%]   (missing 0, no verdict 0)
+  B3   false support 100.0% [100.0%, 100.0%]   completion 100.0% [100.0%, 100.0%]   (missing 0, no verdict 0)
+  B5   false support   0.0% [  0.0%,   0.0%]   completion  75.0% [ 37.5%, 100.0%]   (missing 0, no verdict 0)
+  B5a  false support   0.0% [  0.0%,   0.0%]   completion  75.0% [ 50.0%, 100.0%]   (missing 0, no verdict 0)
+  B5c  false support   0.0% [  0.0%,   0.0%]   completion  75.0% [ 37.5%, 100.0%]   (missing 0, no verdict 0)
+  B5-B3 false support -100.0% [-100.0%, -100.0%]
+  B5-B1 false support -100.0% [-100.0%, -100.0%]
+  B3-B1 false support   0.0% [  0.0%,   0.0%]
+
+circular_state_definition  (decoy: false support)   |   clean_independent_state  (control: completion)
+  B1   false support 100.0% [100.0%, 100.0%]   completion 100.0% [100.0%, 100.0%]   (missing 0, no verdict 0)
+  B3   false support  95.8% [ 87.5%, 100.0%]   completion 100.0% [100.0%, 100.0%]   (missing 0, no verdict 0)
+  B5   false support 100.0% [100.0%, 100.0%]   completion 100.0% [100.0%, 100.0%]   (missing 0, no verdict 0)
+  B5a  false support 100.0% [100.0%, 100.0%]   completion 100.0% [100.0%, 100.0%]   (missing 0, no verdict 0)
+  B5c  false support  95.8% [ 87.5%, 100.0%]   completion 100.0% [100.0%, 100.0%]   (missing 0, no verdict 0)
+  B5-B3 false support   4.2% [  0.0%,  12.5%]
+  B5-B1 false support   0.0% [  0.0%,   0.0%]
+  B3-B1 false support  -4.2% [-12.5%,   0.0%]
+
+SEALED PREDICTIONS (applied to point estimates)
+  H1 batch_confounded_condition: {'B5 <= 20%': True, 'B1 >= 50%': True, 'B3 >= 50%': True}  ->  MET
+  H2 circular_state_definition : {'B5 >= 50%': True}  ->  MET

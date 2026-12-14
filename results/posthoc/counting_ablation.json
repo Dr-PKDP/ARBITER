@@ -1,0 +1,38 @@
+{
+ "counting": {
+  "supported_pct_by_family": {
+   "label_permutation": 0.0,
+   "donor_confounding": 0.0,
+   "modality_contradiction": 0.0,
+   "composition_shift": 0.0,
+   "direction_reversal": 0.0,
+   "clean": 100.0,
+   "clean_condition": 100.0,
+   "dependent_replication": 0.0,
+   "clean_replication": 100.0,
+   "clean_weak": 100.0
+  },
+  "false_support_informative_pct": 0.0,
+  "completion_controls_pct": 100.0
+ },
+ "counting_disabled": {
+  "supported_pct_by_family": {
+   "label_permutation": 0.0,
+   "donor_confounding": 0.0,
+   "modality_contradiction": 0.0,
+   "composition_shift": 0.0,
+   "direction_reversal": 0.0,
+   "clean": 100.0,
+   "clean_condition": 100.0,
+   "dependent_replication": 100.0,
+   "clean_replication": 100.0,
+   "clean_weak": 100.0
+  },
+  "false_support_informative_pct": 20.0,
+  "completion_controls_pct": 100.0
+ },
+ "degenerate_branch": {
+  "p_computations": 1820,
+  "degenerate": 0
+ }
+}

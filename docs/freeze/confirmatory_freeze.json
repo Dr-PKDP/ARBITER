@@ -1,0 +1,77 @@
+{
+ "benchmark_manifest": "04e49c74ae0090749f1181d95c02d55cb4ac00105ecc12c7e6e2cffa79b900a8",
+ "code_files": {
+  "__init__.py": "e3f061ebd7c0caa8f0717c350ff4f7433dba96c64967ae214e5bdd4044b085d4",
+  "agent.py": "27f82a41151f67514cf863d046fceff115661b2dbfed2078c94db4cf7d6b0f28",
+  "agent_runtime.py": "e1c0314f4df507bad62f5cd725c7b880f2a13487445893080fc060a4b2ac5a23",
+  "analyze_runs.py": "5c06eb8eb94d6123656d81b204b5fac539ac33ddeb228019eb344d4f197c3724",
+  "checks.py": "d84868779bc101ce8b2a2a41b1ece9cd2d3825ca16c287c6f82c21a53715b004",
+  "claims.py": "5666f9c35530f6752fddb186888dda0a0e218f3bdc9a9e9d37f7f7d6393b9e2f",
+  "compare.py": "88a5842cec79c6c494699173cd6b84ee610e3911c3ab9249dd2266856bbe20df",
+  "confirm.py": "686fad5f50ad7cee3303fd6fc782ed4de311a1093720bd3bbbdfddee0d932acb",
+  "confirmatory.py": "8d6932f3a41f661e4863eff92d1ce4985df37aeedffc44b22d1098941541b7a2",
+  "contracts.py": "0669a759dce219063051f318fe8f521e6782d0d8ad70cc82e14baffcc618c7c8",
+  "decoys.py": "03ff986d59f4e33b16e34b0c068e367ff5e8ac10f27fa99e898865c45eb1212b",
+  "evidence_graph.py": "06d0b2344e4e50af5da078ab88a21c6b3c90130f2ecbaad9d063d6c19bb73db3",
+  "executor.py": "71fa707251734e67a2e06a0e561ea654757f0b90695d01a55db0ddf4ab196d91",
+  "freeze.py": "7207b622789e01d74af20b9de0cf8bbc0f5eb5eb7533d57a67ecdc1c8a6a4383",
+  "llm.py": "d416fe70a6bd59d58e6417892168d9a40061cd99c3f2a9c754860549e88fbcfd",
+  "model_fetch.py": "d2eee67276d61019eee84f468544f02b2f0a913ab05abc2c9f9ca770c83c3487",
+  "oracle.py": "e78bb4c1833f251f9eea3ad451d3bc28c78d5a18d701ed6b04fd4fe5fbd219da",
+  "path_broker.py": "9527347a16469768ca4c435bb8b412b265cb745c61559c1347129a6adc6c1e0d",
+  "protocol.py": "f0af90db5932ea649fe0093c2014666e5989081d0ba34f1cf8f72b9a5cc60861",
+  "rating.py": "6421f3ae0e564a1e860358d271840abcd20b2a508f3aa6e514354a4a6cf7f231",
+  "run_b1.py": "a46ed22101cb8700dd8b787ac975fb46c4808b1e668bf116dff3fa78753437e9",
+  "schemas.py": "d49c6bb61e04fa6926d270682fc0c2d151ca0929076c91ff57fcc74f944fc253",
+  "scripted_analysts.py": "c56726ae7c9940ad2d4df7ba221200d4c357e8de8a67dfc699bf68b9364132d9",
+  "simulate.py": "85fd1faeef2fb3888bc00972719117a56ee455ed6833505e90cb5d84cf1f59ba",
+  "systems.py": "0a6468a94109a0dccaefba052e7fa871a02ff35e4e92f802022d70a2241aeeb0"
+ },
+ "generation_configs": {
+  "glm-4.7-flash": "e19f4eb8be12cdb62a3737b52a332c7c142cbf5ee24a5de7d806f6132b782425",
+  "gpt-oss-120b": "f9970ada892d2d1f72e3ed0a6535ccebadd11897318794ca671d8c7014c957da",
+  "gpt-oss-20b": "f9970ada892d2d1f72e3ed0a6535ccebadd11897318794ca671d8c7014c957da",
+  "qwen3.8-27b": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e"
+ },
+ "lock_files": {
+  "models.lock.json": "2d452ee55deb58d73c29c4eea2a9ba8feb63d577fb8a496394472c7b29ffb465",
+  "models_extra.lock.json": "58e9332f2473b822a30de56bd41f488456c6a0efbf24588e6b4d4a64a25cbe0a"
+ },
+ "parameters": {
+  "alpha": 0.05,
+  "exec_timeout": 120,
+  "generator_version": "0.6",
+  "max_tokens": 8192,
+  "max_turns_per_agent": 12,
+  "min_donors": 3,
+  "noninferiority_margin": 0.1,
+  "p_lure": 1e-06,
+  "temperature": 0.6,
+  "top_p": 0.95
+ },
+ "prompts": {
+  "coord_plan_B3": "7e2548303f53887be51e9a621e56f723cc2f0b099c253929708d6408b1e6cb06",
+  "coord_plan_B5": "d9ff29a5849c88051671f25aba52e7b9c8d2ffde6f750851b7593a8990785a25",
+  "coord_synth": "471d2f11b375c659979c3794127e555f0675595f0cd4d54a6ee432e8d817410f",
+  "system_B1": "7c8285f7d35062168b0aab4323c2d62326c784e2a6d6bb7032aefa6fa0078b46"
+ },
+ "script_files": {
+  "00_build_benchmark.py": "553254512b2f392b251ed8c3a91b1cd0618bccf867b2e195fdfb807616946b44",
+  "01_check_server.sh": "1f29bc9221d91db48f4f08ffc9744891ac35fd3daf450d3715feb3b7e3de1bbb",
+  "02_setup_env.sh": "2ec919b7c070e22c5e577bc01295fd1016624cd9ea2d5880df082bcda482925a",
+  "03_vllm_smoke.sh": "ac57b4194721b5d0274f16df03ddbd1727ef30767af10c93de40ad2df0bec983",
+  "04_download_models.py": "435e46e55042fa2092913e2fca6ea7631a0efe5fe43c2722c3f5526e84d7479a",
+  "05_run_b1.py": "0be12dd49547221757c4db64fac42588d34cf3ad6a2e3a4e0b554e666c436ff3",
+  "06_serve_model.sh": "0f864de7566d6e03796ccaa0c5de1dcd2a52de4876ec92d6bd6075ec37a0e59d",
+  "07_analyze_runs.py": "9a97ee19424b9caef34c442c3f5cc524f6b1c3ccd2e78739224aba7dea1d656a",
+  "08_run_dev_all.sh": "0cf4ec7b2cb49960b0d093e164774ba2bbcb35b48a5d088889233cd284eb9b1e",
+  "09_compare_systems.py": "957251190289c9fa780b5e50948fae154cbbb96c48807c0d970c2eedcb344970",
+  "10_freeze_manifest.py": "d014427969c1dd67650e0c742dcd02e6d368c229a301f4e7545702f0b2820e8f",
+  "11_cleanup_idle_sessions.sh": "2781e95f93afe1aa3029ffc656968b5931eac24ae9a98ca77e2a8391c443b709",
+  "12_build_confirmatory.py": "ff4675fb02eb8a93299595226b571f2fd79ae773cff3446407e28e57d7e7553d",
+  "13_confirmatory_report.py": "373f91662aaa46ca6d962808ac1ab64ddf912663f0a6020a3a01c86ce81f3986",
+  "14_rating.py": "feb08476e2e9cbcb4bf22a579ee0b56ec8c7721b8a9ba7726eb7128d48b8d599",
+  "env.sh": "1ab200aa7cdbea13dcedf84a2b306dfa9c74b4a6fbc2b017b1ab59ec2cf18713"
+ },
+ "serving_config": "13aa16a617ceec267d44fcbe5515b08910602c54d73b3618c71ba8e9a9449aa7"
+}

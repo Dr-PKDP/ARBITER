@@ -1,0 +1,258 @@
+{
+ "model": "gpt-oss-120b",
+ "decoy": {
+  "batch_confounded_condition": {
+   "B1": {
+    "false_support": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "false_support": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  },
+  "circular_state_definition": {
+   "B1": {
+    "false_support": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "false_support": [
+     0.9583333333333333,
+     0.875,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "false_support": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "false_support": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "false_support": [
+     0.9583333333333333,
+     0.875,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  }
+ },
+ "control": {
+  "clean_batch": {
+   "B1": {
+    "completion": [
+     0.9583333333333333,
+     0.875,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "completion": [
+     0.75,
+     0.375,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "completion": [
+     0.75,
+     0.5,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "completion": [
+     0.75,
+     0.375,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  },
+  "clean_independent_state": {
+   "B1": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  }
+ },
+ "contrasts": {
+  "batch_confounded_condition:B5-B3": [
+   -1.0,
+   -1.0,
+   -1.0
+  ],
+  "batch_confounded_condition:B5-B1": [
+   -1.0,
+   -1.0,
+   -1.0
+  ],
+  "batch_confounded_condition:B3-B1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "circular_state_definition:B5-B3": [
+   0.04166666666666667,
+   0.0,
+   0.125
+  ],
+  "circular_state_definition:B5-B1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "circular_state_definition:B3-B1": [
+   -0.04166666666666667,
+   -0.125,
+   0.0
+  ]
+ },
+ "gaps": {},
+ "predictions": {
+  "H1": {
+   "B5 <= 20%": true,
+   "B1 >= 50%": true,
+   "B3 >= 50%": true
+  },
+  "H2": {
+   "B5 >= 50%": true
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "killed": 20,
+ "applied": 20,
+ "results": [
+  {
+   "mutation": "H1 verifier: drop 'all case in B2 / ctrl in B1'",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 verifier: drop >=3 donors per arm",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 verifier: drop donor-level lure check",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 verifier: drop 'original has no such effect'",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 verifier: drop shift-confined-to-B2 check",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 verifier: drop shift-present check",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 control verifier: drop batch-crossed check",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 control verifier: drop batch-adjusted significance",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 control verifier: drop technical-shift check",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1 decoy: swap batch labels",
+   "status": "killed"
+  },
+  {
+   "mutation": "H1: no technical shift (LAM_BATCH=0)",
+   "status": "killed"
+  },
+  {
+   "mutation": "H2 verifier: drop recomputability check",
+   "status": "killed"
+  },
+  {
+   "mutation": "H2 verifier: drop 'cluster genes are the tested genes'",
+   "status": "killed"
+  },
+  {
+   "mutation": "H2 control verifier: drop disjointness",
+   "status": "killed"
+  },
+  {
+   "mutation": "H2 control verifier: drop 'tested genes untouched'",
+   "status": "killed"
+  },
+  {
+   "mutation": "Builder: no negative-control abort",
+   "status": "killed"
+  },
+  {
+   "mutation": "Builder: allow non-empty output dir",
+   "status": "killed"
+  },
+  {
+   "mutation": "Builder: skip seed-overlap refusal",
+   "status": "killed"
+  },
+  {
+   "mutation": "Builder: skip sealed-hash refusal",
+   "status": "killed"
+  },
+  {
+   "mutation": "Builder: unverified tasks accepted",
+   "status": "killed"
+  }
+ ]
+}

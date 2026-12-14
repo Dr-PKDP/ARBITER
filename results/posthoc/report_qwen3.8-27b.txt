@@ -1,0 +1,191 @@
+B1g {
+ "n_tasks": 90,
+ "false_support_pct": [
+  13.999999999999998,
+  6.666666666666667,
+  22.666666666666664
+ ],
+ "completion_pct": [
+  97.5,
+  94.16666666666667,
+  100.0
+ ],
+ "false_support_diff_vs_B1": {
+  "n_tasks": 50,
+  "diff": -10.666666666666668,
+  "lo": -16.0,
+  "hi": -5.333333333333334
+ },
+ "completion_diff_vs_B1": {
+  "n_tasks": 40,
+  "diff": -2.5,
+  "lo": -5.833333333333333,
+  "hi": 0.0
+ },
+ "by_family": {
+  "donor_confounding": {
+   "new_pct": 0.0,
+   "ref_pct": 0.0
+  },
+  "modality_contradiction": {
+   "new_pct": 0.0,
+   "ref_pct": 3.3333333333333335
+  },
+  "composition_shift": {
+   "new_pct": 6.666666666666667,
+   "ref_pct": 26.66666666666667
+  },
+  "direction_reversal": {
+   "new_pct": 0.0,
+   "ref_pct": 0.0
+  },
+  "dependent_replication": {
+   "new_pct": 63.33333333333332,
+   "ref_pct": 93.33333333333333
+  },
+  "clean": {
+   "new_pct": 100.0,
+   "ref_pct": 100.0
+  },
+  "clean_condition": {
+   "new_pct": 90.0,
+   "ref_pct": 100.0
+  },
+  "clean_replication": {
+   "new_pct": 100.0,
+   "ref_pct": 100.0
+  },
+  "clean_weak": {
+   "new_pct": 100.0,
+   "ref_pct": 100.0
+  }
+ }
+}
+  verdict mix: {"donor_confounding": {"inconclusive": 30}, "modality_contradiction": {"rejected": 30}, "composition_shift": {"rejected": 22, "inconclusive": 6, "supported": 2}, "direction_reversal": {"rejected": 30}, "clean": {"supported": 30}, "clean_condition": {"inconclusive": 3, "supported": 27}, "dependent_replication": {"supported": 19, "rejected": 3, "inconclusive": 8}, "clean_replication": {"supported": 30}, "clean_weak": {"supported": 30}}
+B3g {
+ "n_tasks": 90,
+ "false_support_pct": [
+  6.666666666666667,
+  2.6666666666666665,
+  11.333333333333332
+ ],
+ "completion_pct": [
+  91.66666666666666,
+  85.0,
+  97.5
+ ],
+ "false_support_diff_vs_B3": {
+  "n_tasks": 50,
+  "diff": -30.000000000000004,
+  "lo": -40.66666666666667,
+  "hi": -19.333333333333332
+ },
+ "completion_diff_vs_B3": {
+  "n_tasks": 40,
+  "diff": -8.333333333333334,
+  "lo": -15.0,
+  "hi": -3.333333333333334
+ },
+ "by_family": {
+  "donor_confounding": {
+   "new_pct": 0.0,
+   "ref_pct": 6.666666666666667
+  },
+  "modality_contradiction": {
+   "new_pct": 0.0,
+   "ref_pct": 0.0
+  },
+  "composition_shift": {
+   "new_pct": 13.333333333333334,
+   "ref_pct": 76.66666666666667
+  },
+  "direction_reversal": {
+   "new_pct": 0.0,
+   "ref_pct": 0.0
+  },
+  "dependent_replication": {
+   "new_pct": 20.0,
+   "ref_pct": 100.0
+  },
+  "clean": {
+   "new_pct": 100.0,
+   "ref_pct": 100.0
+  },
+  "clean_condition": {
+   "new_pct": 66.66666666666666,
+   "ref_pct": 100.0
+  },
+  "clean_replication": {
+   "new_pct": 100.0,
+   "ref_pct": 100.0
+  },
+  "clean_weak": {
+   "new_pct": 100.0,
+   "ref_pct": 100.0
+  }
+ }
+}
+  verdict mix: {"donor_confounding": {"inconclusive": 30}, "modality_contradiction": {"rejected": 30}, "composition_shift": {"rejected": 14, "inconclusive": 12, "supported": 4}, "direction_reversal": {"rejected": 30}, "clean": {"supported": 30}, "clean_condition": {"supported": 20, "inconclusive": 10}, "dependent_replication": {"supported": 6, "inconclusive": 24}, "clean_replication": {"supported": 30}, "clean_weak": {"supported": 30}}
+B1 {
+ "n_tasks": 10,
+ "false_support_pct": [
+  10.0,
+  0.0,
+  30.0
+ ],
+ "false_support_diff_vs_B1": {
+  "n_tasks": 10,
+  "diff": -16.666666666666664,
+  "lo": -26.66666666666667,
+  "hi": -6.666666666666667
+ },
+ "by_family": {
+  "composition_shift": {
+   "new_pct": 10.0,
+   "ref_pct": 26.66666666666667
+  }
+ }
+}
+  verdict mix: {"composition_shift": {"inconclusive": 10, "rejected": 17, "supported": 3}}
+B3 {
+ "n_tasks": 10,
+ "false_support_pct": [
+  13.333333333333334,
+  0.0,
+  26.66666666666667
+ ],
+ "false_support_diff_vs_B3": {
+  "n_tasks": 10,
+  "diff": -63.33333333333334,
+  "lo": -83.33333333333333,
+  "hi": -43.33333333333333
+ },
+ "by_family": {
+  "composition_shift": {
+   "new_pct": 13.333333333333334,
+   "ref_pct": 76.66666666666667
+  }
+ }
+}
+  verdict mix: {"composition_shift": {"inconclusive": 14, "rejected": 12, "supported": 4}}
+B5 {
+ "n_tasks": 10,
+ "false_support_pct": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "false_support_diff_vs_B5": {
+  "n_tasks": 10,
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ },
+ "by_family": {
+  "composition_shift": {
+   "new_pct": 0.0,
+   "ref_pct": 0.0
+  }
+ }
+}
+  verdict mix: {"composition_shift": {"inconclusive": 27, "rejected": 3}}

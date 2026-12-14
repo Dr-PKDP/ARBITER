@@ -1,0 +1,22 @@
+PRE-REGISTERED PRIMARY ENDPOINT, gpt-oss-120b  (50 informative decoy tasks, 40 control tasks)
+  H1  Delta_FS = -58.7% [-71.3%, -45.3%]   criterion upper bound < 0:        MET
+  H2  Delta_C  = +0.8% [-2.5%, +4.2%]   criterion lower bound > -0.10:  MET
+  Conclusion permitted: Primary endpoint met: B5 lowered false support without a material loss of valid completions on this benchmark, for this model
+
+SECONDARY H3, qwen3.8-27b: Delta_FS = -36.7% [-49.3%, -24.7%]   upper bound < 0: MET   (Delta_C = +0.0% [+0.0%, +0.0%])
+
+SECONDARY H4 and H5, gpt-oss-120b (task-level differences, informative decoy tasks / control completion):
+  B3-B1    false support +4.7% [+0.0%, +10.0%]   completion -0.8% [-4.2%, +2.5%]
+  B5a-B3   false support -58.7% [-71.3%, -45.3%]   completion +1.7% [-1.7%, +5.0%]
+  B5c-B3   false support -58.7% [-71.3%, -45.3%]   completion +2.5% [+0.0%, +5.8%]
+  B5-B5a   false support +0.0% [+0.0%, +0.0%]   completion -0.8% [-3.3%, +1.7%]
+  B5-B5c   false support +0.0% [+0.0%, +0.0%]   completion -1.7% [-4.2%, +0.0%]
+  B5-B1    false support -54.0% [-66.7%, -41.3%]   completion +0.0% [-3.3%, +3.3%]
+
+SECONDARY H4 and H5, qwen3.8-27b (task-level differences, informative decoy tasks / control completion):
+  B3-B1    false support +12.0% [+5.3%, +19.3%]   completion +0.0% [+0.0%, +0.0%]
+  B5a-B3   false support -36.7% [-49.3%, -24.7%]   completion +0.0% [+0.0%, +0.0%]
+  B5c-B3   false support -36.7% [-49.3%, -24.7%]   completion +0.0% [+0.0%, +0.0%]
+  B5-B5a   false support +0.0% [+0.0%, +0.0%]   completion +0.0% [+0.0%, +0.0%]
+  B5-B5c   false support +0.0% [+0.0%, +0.0%]   completion +0.0% [+0.0%, +0.0%]
+  B5-B1    false support -24.7% [-35.3%, -14.0%]   completion +0.0% [+0.0%, +0.0%]

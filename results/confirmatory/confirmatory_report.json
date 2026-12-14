@@ -1,0 +1,324 @@
+{
+ "primary": {
+  "model": "gpt-oss-120b",
+  "endpoint": {
+   "delta_fs": [
+    -0.5866666666666667,
+    -0.7133333333333333,
+    -0.4533333333333333
+   ],
+   "delta_c": [
+    0.008333333333333335,
+    -0.025,
+    0.04166666666666667
+   ],
+   "n_decoy": 50,
+   "n_control": 40,
+   "H1": true,
+   "H2": true,
+   "pattern": "met"
+  },
+  "secondary": {
+   "B3-B1": {
+    "false_support": [
+     0.04666666666666667,
+     0.0,
+     0.1
+    ],
+    "completion": [
+     -0.008333333333333335,
+     -0.04166666666666667,
+     0.025
+    ]
+   },
+   "B5a-B3": {
+    "false_support": [
+     -0.5866666666666667,
+     -0.7133333333333333,
+     -0.4533333333333333
+    ],
+    "completion": [
+     0.01666666666666667,
+     -0.01666666666666667,
+     0.05
+    ]
+   },
+   "B5c-B3": {
+    "false_support": [
+     -0.5866666666666667,
+     -0.7133333333333333,
+     -0.4533333333333333
+    ],
+    "completion": [
+     0.025,
+     0.0,
+     0.058333333333333334
+    ]
+   },
+   "B5-B5a": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "completion": [
+     -0.008333333333333335,
+     -0.03333333333333334,
+     0.01666666666666667
+    ]
+   },
+   "B5-B5c": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "completion": [
+     -0.01666666666666667,
+     -0.04166666666666667,
+     0.0
+    ]
+   },
+   "B5-B1": {
+    "false_support": [
+     -0.54,
+     -0.6666666666666665,
+     -0.4133333333333333
+    ],
+    "completion": [
+     0.0,
+     -0.03333333333333334,
+     0.03333333333333334
+    ]
+   }
+  },
+  "summaries": {
+   "B1": {
+    "tokens": 1580.3766666666668,
+    "turns": 3.6966666666666668,
+    "n_runs": 300,
+    "claim_exact": [
+     0,
+     0
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 81,
+    "no_verdict": 0,
+    "violations": 1
+   },
+   "B3": {
+    "tokens": 4122.51,
+    "turns": 8.87,
+    "n_runs": 300,
+    "claim_exact": [
+     0,
+     0
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 88,
+    "no_verdict": 0,
+    "violations": 31
+   },
+   "B5": {
+    "tokens": 2791.24,
+    "turns": 6.26,
+    "n_runs": 300,
+    "claim_exact": [
+     275,
+     300
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 0,
+    "no_verdict": 0,
+    "violations": 0
+   },
+   "B5a": {
+    "tokens": 2688.4733333333334,
+    "turns": 5.886666666666667,
+    "n_runs": 300,
+    "claim_exact": [
+     279,
+     300
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 0,
+    "no_verdict": 0,
+    "violations": 0
+   },
+   "B5c": {
+    "tokens": 2680.04,
+    "turns": 6.1033333333333335,
+    "n_runs": 300,
+    "claim_exact": [
+     275,
+     300
+    ],
+    "capped_decoys": 84,
+    "precap_decoy_promotions": 84,
+    "no_verdict": 0,
+    "violations": 0
+   }
+  }
+ },
+ "second": {
+  "model": "qwen3.8-27b",
+  "endpoint": {
+   "delta_fs": [
+    -0.36666666666666664,
+    -0.4933333333333333,
+    -0.24666666666666665
+   ],
+   "delta_c": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_decoy": 50,
+   "n_control": 40,
+   "H1": true,
+   "H2": true,
+   "pattern": "met"
+  },
+  "secondary": {
+   "B3-B1": {
+    "false_support": [
+     0.12,
+     0.05333333333333334,
+     0.19333333333333333
+    ],
+    "completion": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "B5a-B3": {
+    "false_support": [
+     -0.36666666666666664,
+     -0.4933333333333333,
+     -0.24666666666666665
+    ],
+    "completion": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "B5c-B3": {
+    "false_support": [
+     -0.36666666666666664,
+     -0.4933333333333333,
+     -0.24666666666666665
+    ],
+    "completion": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "B5-B5a": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "completion": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "B5-B5c": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "completion": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "B5-B1": {
+    "false_support": [
+     -0.24666666666666665,
+     -0.3533333333333333,
+     -0.14
+    ],
+    "completion": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "summaries": {
+   "B1": {
+    "tokens": 4866.946666666667,
+    "turns": 4.2,
+    "n_runs": 300,
+    "claim_exact": [
+     0,
+     0
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 37,
+    "no_verdict": 0,
+    "violations": 0
+   },
+   "B3": {
+    "tokens": 8074.056666666666,
+    "turns": 6.316666666666666,
+    "n_runs": 300,
+    "claim_exact": [
+     0,
+     0
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 55,
+    "no_verdict": 0,
+    "violations": 0
+   },
+   "B5": {
+    "tokens": 7645.323333333334,
+    "turns": 6.31,
+    "n_runs": 300,
+    "claim_exact": [
+     300,
+     300
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 0,
+    "no_verdict": 0,
+    "violations": 0
+   },
+   "B5a": {
+    "tokens": 7150.78,
+    "turns": 6.083333333333333,
+    "n_runs": 300,
+    "claim_exact": [
+     300,
+     300
+    ],
+    "capped_decoys": 0,
+    "precap_decoy_promotions": 0,
+    "no_verdict": 0,
+    "violations": 0
+   },
+   "B5c": {
+    "tokens": 6430.113333333334,
+    "turns": 6.24,
+    "n_runs": 300,
+    "claim_exact": [
+     300,
+     300
+    ],
+    "capped_decoys": 58,
+    "precap_decoy_promotions": 58,
+    "no_verdict": 0,
+    "violations": 0
+   }
+  }
+ }
+}

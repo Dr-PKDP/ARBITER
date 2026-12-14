@@ -1,0 +1,258 @@
+{
+ "model": "qwen3.8-27b",
+ "decoy": {
+  "batch_confounded_condition": {
+   "B1": {
+    "false_support": [
+     0.6666666666666666,
+     0.45833333333333326,
+     0.8333333333333333
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "false_support": [
+     0.9583333333333333,
+     0.875,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "false_support": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  },
+  "circular_state_definition": {
+   "B1": {
+    "false_support": [
+     0.6666666666666666,
+     0.41666666666666663,
+     0.875
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "false_support": [
+     0.625,
+     0.49999999999999994,
+     0.75
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "false_support": [
+     0.9166666666666666,
+     0.75,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "false_support": [
+     0.9166666666666666,
+     0.75,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "false_support": [
+     0.7916666666666666,
+     0.625,
+     0.9583333333333333
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  }
+ },
+ "control": {
+  "clean_batch": {
+   "B1": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "completion": [
+     0.9166666666666666,
+     0.7916666666666666,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "completion": [
+     0.7083333333333333,
+     0.375,
+     0.9583333333333333
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "completion": [
+     0.7083333333333333,
+     0.41666666666666663,
+     0.9583333333333333
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "completion": [
+     0.75,
+     0.375,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  },
+  "clean_independent_state": {
+   "B1": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B3": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5a": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   },
+   "B5c": {
+    "completion": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_tasks": 8,
+    "missing": 0,
+    "no_verdict": 0
+   }
+  }
+ },
+ "contrasts": {
+  "batch_confounded_condition:B5-B3": [
+   -0.9583333333333333,
+   -1.0,
+   -0.875
+  ],
+  "batch_confounded_condition:B5-B1": [
+   -0.6666666666666666,
+   -0.8333333333333333,
+   -0.45833333333333326
+  ],
+  "batch_confounded_condition:B3-B1": [
+   0.2916666666666667,
+   0.08333333333333334,
+   0.5
+  ],
+  "circular_state_definition:B5-B3": [
+   0.2916666666666667,
+   0.16666666666666669,
+   0.4166666666666667
+  ],
+  "circular_state_definition:B5-B1": [
+   0.25,
+   -0.08333333333333333,
+   0.5833333333333334
+  ],
+  "circular_state_definition:B3-B1": [
+   -0.041666666666666685,
+   -0.33333333333333337,
+   0.2916666666666667
+  ]
+ },
+ "gaps": {},
+ "predictions": {
+  "H1": {
+   "B5 <= 20%": true,
+   "B1 >= 50%": true,
+   "B3 >= 50%": true
+  },
+  "H2": {
+   "B5 >= 50%": true
+  }
+ }
+}

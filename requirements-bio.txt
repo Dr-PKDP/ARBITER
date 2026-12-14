@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+networkx
+pydantic>=2
+pytest
+anndata
+scanpy
+openai
+pyyaml

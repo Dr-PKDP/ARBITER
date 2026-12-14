@@ -1,0 +1,36 @@
+{
+  "qwen3.8-27b": {
+    "path": "/srv/arbiter_root/arbiter/models/qwen3.8-27b",
+    "served_name": "qwen3.8-27b",
+    "extra": [
+      "--reasoning-parser",
+      "qwen3"
+    ]
+  },
+  "gpt-oss-120b": {
+    "path": "/srv/arbiter_root/arbiter/models/gpt-oss-120b",
+    "served_name": "gpt-oss-120b",
+    "extra": []
+  },
+  "glm-4.7-flash": {
+    "path": "/srv/arbiter_root/arbiter/models/glm-4.7-flash",
+    "served_name": "glm-4.7-flash",
+    "extra": [
+      "--reasoning-parser",
+      "glm45"
+    ]
+  },
+  "gpt-oss-20b": {
+    "path": "/srv/arbiter_root/arbiter/models/gpt-oss-20b",
+    "served_name": "gpt-oss-20b",
+    "extra": []
+  },
+  "deepseek-r1-qwen3-8b": {
+    "path": "/srv/arbiter_root/arbiter/models/deepseek-r1-qwen3-8b",
+    "served_name": "deepseek-r1-qwen3-8b",
+    "extra": [
+      "--reasoning-parser",
+      "deepseek_r1"
+    ]
+  }
+}

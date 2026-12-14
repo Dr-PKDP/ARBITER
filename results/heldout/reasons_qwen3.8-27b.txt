@@ -1,0 +1,3 @@
+B5: has_framework_cap_text=0, inconclusive=24, names_batch=21, runs=24, states_design_confound=8
+B5a: has_framework_cap_text=0, inconclusive=24, names_batch=20, runs=24, states_design_confound=14
+B5c: has_framework_cap_text=21, inconclusive=24, names_batch=24, runs=24, states_design_confound=14

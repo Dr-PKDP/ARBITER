@@ -1,0 +1,3 @@
+B5: has_framework_cap_text=0, inconclusive=20, names_batch=21, rejected=4, runs=24, states_design_confound=0
+B5a: has_framework_cap_text=0, inconclusive=18, names_batch=20, rejected=6, runs=24, states_design_confound=0
+B5c: has_framework_cap_text=23, inconclusive=23, names_batch=23, rejected=1, runs=24, states_design_confound=0

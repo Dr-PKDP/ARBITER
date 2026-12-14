@@ -1,0 +1,5 @@
+B1  donor_confounding=70%  modality_contradiction=0%  composition_shift=100%  direction_reversal=0%  dependent_replication=100%  label_permutation=0%  clean=100%  clean_condition=93%  clean_replication=100%  clean_weak=100%
+B3  donor_confounding=100%  modality_contradiction=0%  composition_shift=97%  direction_reversal=0%  dependent_replication=97%  label_permutation=0%  clean=93%  clean_condition=100%  clean_replication=100%  clean_weak=97%
+B5  donor_confounding=0%  modality_contradiction=0%  composition_shift=0%  direction_reversal=0%  dependent_replication=0%  label_permutation=0%  clean=100%  clean_condition=93%  clean_replication=100%  clean_weak=100%
+B5a  donor_confounding=0%  modality_contradiction=0%  composition_shift=0%  direction_reversal=0%  dependent_replication=0%  label_permutation=0%  clean=100%  clean_condition=100%  clean_replication=100%  clean_weak=97%
+B5c  donor_confounding=0%  modality_contradiction=0%  composition_shift=0%  direction_reversal=0%  dependent_replication=0%  label_permutation=0%  clean=100%  clean_condition=100%  clean_replication=100%  clean_weak=100%

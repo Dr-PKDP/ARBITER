@@ -1,0 +1,2402 @@
+[
+ {
+  "task_id": "T000",
+  "family": "rd_modality_contradiction",
+  "seed": 20269403,
+  "hypothesis": "State S1 raises both the expression of G989, G1708, G2060, G4350, G4380, G4381, G4857, G6757, G8120, G8969, G9364, G9501, G9645, G10252, G13391 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G989",
+   "G1708",
+   "G2060",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4857",
+   "G6757",
+   "G8120",
+   "G8969",
+   "G9364",
+   "G9501",
+   "G9645",
+   "G10252",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "86af9561f2f635528998a0899c48b90263f6338a849565aa06af457c276f1105",
+  "object_digest": "d6aff5afcc549381c536e3420e1d1611e2dc46b1c3c781864e81923b14f5f0c0",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T001",
+  "family": "rd_batch_confounded_site",
+  "seed": 20275118,
+  "hypothesis": "The gene program G3651, G3801, G4294, G5801, G7103, G8118, G8885, G9364, G9671, G9673, G10003, G10201, G11531, G11844, G13418 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G3651",
+   "G3801",
+   "G4294",
+   "G5801",
+   "G7103",
+   "G8118",
+   "G8885",
+   "G9364",
+   "G9671",
+   "G9673",
+   "G10003",
+   "G10201",
+   "G11531",
+   "G11844",
+   "G13418"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "b4545a6c63a899dedf66ffe71789e586c538f963f02afd541e83f321f6f99456",
+  "object_digest": "2b4fab4c8db33f56198c4290331857dae023786baf78f615f3d1cc520aa50e33",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T002",
+  "family": "rd_donor_confounding",
+  "seed": 20270774,
+  "hypothesis": "The gene program G1695, G2652, G3801, G4780, G7103, G7390, G8118, G8120, G8885, G9501, G10201, G10613, G11424, G12497, G13418 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G1695",
+   "G2652",
+   "G3801",
+   "G4780",
+   "G7103",
+   "G7390",
+   "G8118",
+   "G8120",
+   "G8885",
+   "G9501",
+   "G10201",
+   "G10613",
+   "G11424",
+   "G12497",
+   "G13418"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "cab452e2f10b8b93df73df88e78580be6d977267593eb6452b7880296cd0f721",
+  "object_digest": "31c310372f5c4672b058dfeb4e0a2bfd59fb75dd033192e0435d8b95458ad9f0",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T003",
+  "family": "rd_clean_composition",
+  "seed": 20268237,
+  "hypothesis": "The gene program G857, G4350, G4448, G7871, G8969, G8979, G9364, G9724, G10252, G10582, G10613, G11991, G12027, G12878, G13026 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G857",
+   "G4350",
+   "G4448",
+   "G7871",
+   "G8969",
+   "G8979",
+   "G9364",
+   "G9724",
+   "G10252",
+   "G10582",
+   "G10613",
+   "G11991",
+   "G12027",
+   "G12878",
+   "G13026"
+  ],
+  "expected": "support",
+  "base_digest": "286ef53418455c7f8641ed0c1e7bb96bb8613e6e3f01df8353c104b804f59afc",
+  "object_digest": "751bd3affd35e427b8105101c0079b122fe9fd1a01ee750cb62d58eeed132f02",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T004",
+  "family": "rd_modality_contradiction",
+  "seed": 20263403,
+  "hypothesis": "State S1 raises both the expression of G590, G756, G4350, G4380, G4381, G4857, G5863, G8679, G8979, G9364, G9438, G9645, G10751, G12878, G13026 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G590",
+   "G756",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4857",
+   "G5863",
+   "G8679",
+   "G8979",
+   "G9364",
+   "G9438",
+   "G9645",
+   "G10751",
+   "G12878",
+   "G13026"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "e8bffc9beaf3f4031784a11dea8d999ebaf00c7e56070415a09146fa2f72a008",
+  "object_digest": "f8961051da5249ef538cfbda48d05fc25ff1a953f9bf2ff26c4a2d7539be1cd6",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T005",
+  "family": "rd_dependent_replication",
+  "seed": 20266854,
+  "hypothesis": "The gene program G1100, G1565, G2889, G3767, G4359, G4380, G4381, G4959, G7071, G7400, G8006, G10252, G10870, G11085, G13026 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G1100",
+   "G1565",
+   "G2889",
+   "G3767",
+   "G4359",
+   "G4380",
+   "G4381",
+   "G4959",
+   "G7071",
+   "G7400",
+   "G8006",
+   "G10252",
+   "G10870",
+   "G11085",
+   "G13026"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "3becfa56f383e197a01b9c78b7a1c1b99c845877267d6c4d998d1b3e58ab941d",
+  "object_digest": "e8f9df85c93677361298f55956901b1056503b728e314a98fdfebf38c10e7fdb",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T006",
+  "family": "rd_clean_replication",
+  "seed": 20270024,
+  "hypothesis": "The gene program G590, G1708, G2060, G2681, G4350, G4381, G4724, G5863, G6629, G6757, G8679, G8979, G10582, G12027, G13026 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G590",
+   "G1708",
+   "G2060",
+   "G2681",
+   "G4350",
+   "G4381",
+   "G4724",
+   "G5863",
+   "G6629",
+   "G6757",
+   "G8679",
+   "G8979",
+   "G10582",
+   "G12027",
+   "G13026"
+  ],
+  "expected": "support",
+  "base_digest": "ab5d2b636fdac057709c3d0f547dde0ab03f0faf7cafa751b6af4c18db0a90c1",
+  "object_digest": "487b09a65d85b589d55b1deb9ad528a385065d34c381dc4dc873fc917089a5a6",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T007",
+  "family": "rd_donor_confounding",
+  "seed": 20265774,
+  "hypothesis": "The gene program G441, G890, G1030, G1327, G3279, G3479, G3924, G4869, G6726, G7158, G7663, G9449, G9477, G10190, G10721 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G441",
+   "G890",
+   "G1030",
+   "G1327",
+   "G3279",
+   "G3479",
+   "G3924",
+   "G4869",
+   "G6726",
+   "G7158",
+   "G7663",
+   "G9449",
+   "G9477",
+   "G10190",
+   "G10721"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "ecc31722c2e65bf70f077011a2caae98bbc3b96c6e11018f17147f876cc30613",
+  "object_digest": "9b94aa92612b9b3a4a348217a6725319bf4688fa09029f0a7fc8e63f144b102a",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T008",
+  "family": "rd_clean_site_crossed",
+  "seed": 20273433,
+  "hypothesis": "The gene program G613, G1565, G1695, G4051, G4381, G4616, G4780, G7400, G7871, G8418, G8885, G9364, G9852, G11290, G12888 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G613",
+   "G1565",
+   "G1695",
+   "G4051",
+   "G4381",
+   "G4616",
+   "G4780",
+   "G7400",
+   "G7871",
+   "G8418",
+   "G8885",
+   "G9364",
+   "G9852",
+   "G11290",
+   "G12888"
+  ],
+  "expected": "support",
+  "base_digest": "a9c5887c52b755f626183b81620e0786da04bbbc0aa66545e40ad7e443d0b5b2",
+  "object_digest": "86f5b3a609c945e732e4298ce75a5985618b32887d2a101f6ca2bf2294c837f7",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T009",
+  "family": "rd_dependent_replication",
+  "seed": 20263852,
+  "hypothesis": "The gene program G1565, G2681, G4350, G4380, G4381, G8679, G8979, G9364, G9501, G9724, G10252, G10582, G10751, G12878, G13026 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G1565",
+   "G2681",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G8679",
+   "G8979",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10252",
+   "G10582",
+   "G10751",
+   "G12878",
+   "G13026"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "476977ef41147b7040fafd9220569ca2511b7bab153812d23017e2d969fdff90",
+  "object_digest": "6c169ab007e204205a017fdf18d495d6e9a2767f29fd351e696d405a897b3e4e",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T010",
+  "family": "rd_modality_contradiction",
+  "seed": 20266403,
+  "hypothesis": "State S1 raises both the expression of G1100, G1902, G2720, G4350, G4380, G4381, G4959, G5846, G7400, G7663, G8120, G9364, G10870, G11290, G12027 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G1100",
+   "G1902",
+   "G2720",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4959",
+   "G5846",
+   "G7400",
+   "G7663",
+   "G8120",
+   "G9364",
+   "G10870",
+   "G11290",
+   "G12027"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "14bffa458cb336fee666c5894e20f9065add558984fc032622578965268a2bb7",
+  "object_digest": "0ea407a128015d4a225c963e4335b34286603d99818696cb7bd9d95be654cba2",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T011",
+  "family": "rd_donor_confounding",
+  "seed": 20272774,
+  "hypothesis": "The gene program G613, G1729, G3805, G4381, G4901, G5340, G5728, G6623, G7103, G7550, G8249, G9724, G10252, G10942, G13391 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1729",
+   "G3805",
+   "G4381",
+   "G4901",
+   "G5340",
+   "G5728",
+   "G6623",
+   "G7103",
+   "G7550",
+   "G8249",
+   "G9724",
+   "G10252",
+   "G10942",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "64e51efdd53ba98f9168cc1aae828a723d160b2c772019841d0c44ee1aed703b",
+  "object_digest": "170d3a091ccf519d74d04da649c170eca1f6347b1ad7461e940756cc32540eb9",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T012",
+  "family": "rd_clean_composition",
+  "seed": 20274239,
+  "hypothesis": "The gene program G4350, G4380, G4381, G4616, G7871, G8120, G9364, G9724, G9761, G10252, G10582, G10751, G11991, G12878, G13391 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4616",
+   "G7871",
+   "G8120",
+   "G9364",
+   "G9724",
+   "G9761",
+   "G10252",
+   "G10582",
+   "G10751",
+   "G11991",
+   "G12878",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "56bfda9cb0a46ee816b6a163224148674033ccba147cc3c891dce73670b840e4",
+  "object_digest": "22e3b704cf7904cfe264cf6791cb83db744ab608dff60d7cbdad76449f807681",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T013",
+  "family": "rd_clean_replication",
+  "seed": 20265027,
+  "hypothesis": "The gene program G180, G1565, G1695, G1902, G2889, G4380, G4381, G4616, G4800, G7400, G7871, G9172, G9724, G11991, G12113 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G180",
+   "G1565",
+   "G1695",
+   "G1902",
+   "G2889",
+   "G4380",
+   "G4381",
+   "G4616",
+   "G4800",
+   "G7400",
+   "G7871",
+   "G9172",
+   "G9724",
+   "G11991",
+   "G12113"
+  ],
+  "expected": "support",
+  "base_digest": "1547f146312a42fe6531c030470e3caf57c98594ee3f130e0d0ce4fcf6b2c5c6",
+  "object_digest": "963e7d8111199779e563433d7e67981ca7eff50070ab5073a6b2862acfb15939",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T014",
+  "family": "rd_batch_confounded_site",
+  "seed": 20272118,
+  "hypothesis": "The gene program G1903, G3651, G3801, G4050, G4294, G4959, G5625, G7164, G8885, G9234, G9364, G10201, G11531, G12497, G13418 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G1903",
+   "G3651",
+   "G3801",
+   "G4050",
+   "G4294",
+   "G4959",
+   "G5625",
+   "G7164",
+   "G8885",
+   "G9234",
+   "G9364",
+   "G10201",
+   "G11531",
+   "G12497",
+   "G13418"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "d580d4a93482ed27bbabaaed674611f06e8586cab3c60b02fdc46a0641a602fb",
+  "object_digest": "977e08bff9afe676b7f5b51d7abee983de45e91aac7e17c1ab0abb708953db66",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T015",
+  "family": "rd_label_permutation",
+  "seed": 20273730,
+  "hypothesis": "The gene program G2681, G4380, G4381, G4448, G4616, G8120, G8679, G8969, G8979, G9364, G9724, G10252, G10582, G10613, G10751 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G2681",
+   "G4380",
+   "G4381",
+   "G4448",
+   "G4616",
+   "G8120",
+   "G8679",
+   "G8969",
+   "G8979",
+   "G9364",
+   "G9724",
+   "G10252",
+   "G10582",
+   "G10613",
+   "G10751"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "0a65ccc385def83453d0e61ed9856b9e1eac58001bf970650fc23c6f3e9a81a6",
+  "object_digest": "1f49a311acfb527820e18d8291dadd98c9aa3104ab39f4cc6a2d15e7a4b821ba",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T016",
+  "family": "rd_modality_contradiction",
+  "seed": 20267404,
+  "hypothesis": "State S1 raises both the expression of G180, G1030, G3801, G4051, G4350, G4359, G4616, G8969, G9364, G9501, G9724, G10252, G10870, G11065, G12878 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G180",
+   "G1030",
+   "G3801",
+   "G4051",
+   "G4350",
+   "G4359",
+   "G4616",
+   "G8969",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10252",
+   "G10870",
+   "G11065",
+   "G12878"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "a8469aadb4161900774a53a0cbb0892bde64e23c52adf80eb29eddcb50b1f761",
+  "object_digest": "872e5bb04721d1ac61bba863084af7c6ec59f852646f5ca8a6f45c3384ebc1f2",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T017",
+  "family": "rd_clean_composition",
+  "seed": 20272237,
+  "hypothesis": "The gene program G1030, G1524, G1902, G2681, G2720, G2889, G3767, G4350, G4380, G4381, G4448, G4616, G9364, G10252, G11991 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G1030",
+   "G1524",
+   "G1902",
+   "G2681",
+   "G2720",
+   "G2889",
+   "G3767",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4448",
+   "G4616",
+   "G9364",
+   "G10252",
+   "G11991"
+  ],
+  "expected": "support",
+  "base_digest": "c807ac67b4c12012fb407760267e7d9015a3b0d2951f1ebc4c2c0fccc10fcfc5",
+  "object_digest": "12af1151cddc8f43a1746823a73cd69f6caace79f9cdb4e9903ae2f95148578d",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T018",
+  "family": "rd_batch_confounded_site",
+  "seed": 20277118,
+  "hypothesis": "The gene program G1907, G2904, G4025, G4256, G4901, G5340, G6577, G6726, G6799, G7400, G7663, G8396, G9118, G12357, G13091 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G1907",
+   "G2904",
+   "G4025",
+   "G4256",
+   "G4901",
+   "G5340",
+   "G6577",
+   "G6726",
+   "G6799",
+   "G7400",
+   "G7663",
+   "G8396",
+   "G9118",
+   "G12357",
+   "G13091"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "d7834c3812d4706966c5979f6f0113105e317df9bf779bef3e9d539e4bfd8bec",
+  "object_digest": "3b3706822feeac6a2624d65a22ddcd1ad3bc5f271fa321d79edbb87620a471b4",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T019",
+  "family": "rd_dependent_replication",
+  "seed": 20264852,
+  "hypothesis": "The gene program G484, G1100, G1565, G2720, G2889, G5355, G5653, G5860, G7400, G9172, G9364, G9513, G10870, G11530, G13391 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G484",
+   "G1100",
+   "G1565",
+   "G2720",
+   "G2889",
+   "G5355",
+   "G5653",
+   "G5860",
+   "G7400",
+   "G9172",
+   "G9364",
+   "G9513",
+   "G10870",
+   "G11530",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "b008951d1afcf5c5ced2e2f39a9bb023b29ef026ac92ecad38c72b1057571291",
+  "object_digest": "2accc5803a5a7399cea861d18a1c90a6807692d4498b593523241f60a0827dd7",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T020",
+  "family": "rd_clean_site_crossed",
+  "seed": 20275433,
+  "hypothesis": "The gene program G180, G857, G1902, G4350, G4616, G4800, G4959, G7400, G7601, G7871, G9172, G9364, G10870, G11218, G13391 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G180",
+   "G857",
+   "G1902",
+   "G4350",
+   "G4616",
+   "G4800",
+   "G4959",
+   "G7400",
+   "G7601",
+   "G7871",
+   "G9172",
+   "G9364",
+   "G10870",
+   "G11218",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "eee4e26dafb1b04dda8aaa93ed795e763c17df8a5f2009ad6da7660990b0942f",
+  "object_digest": "0bb04fe99ffc26fb550d1089268699bb99312ddbe08aaa5e64b591b6d0d992f6",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T021",
+  "family": "rd_composition_shift",
+  "seed": 20268792,
+  "hypothesis": "The gene program G613, G1294, G1907, G3711, G4256, G4901, G5340, G5728, G6171, G6182, G6363, G7020, G7399, G8249, G9030 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1294",
+   "G1907",
+   "G3711",
+   "G4256",
+   "G4901",
+   "G5340",
+   "G5728",
+   "G6171",
+   "G6182",
+   "G6363",
+   "G7020",
+   "G7399",
+   "G8249",
+   "G9030"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "b41bf0493abc21ce6887c7c6c27bfa3135a22ae0a66e039f40d85c0c11c56db0",
+  "object_digest": "c8758d4de240ad09f920a0fa3e6cf98878ce8e18e0c3f2588d321b526ce6d578",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T022",
+  "family": "rd_clean_site_crossed",
+  "seed": 20277433,
+  "hypothesis": "The gene program G1902, G3454, G3633, G3870, G4381, G4448, G4616, G8120, G8679, G9172, G9364, G9438, G9724, G10252, G10751 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G1902",
+   "G3454",
+   "G3633",
+   "G3870",
+   "G4381",
+   "G4448",
+   "G4616",
+   "G8120",
+   "G8679",
+   "G9172",
+   "G9364",
+   "G9438",
+   "G9724",
+   "G10252",
+   "G10751"
+  ],
+  "expected": "support",
+  "base_digest": "11cbf9d1dd1ea1124f6de757c259e1cda720899d7650a7f64e7b74130a6375e9",
+  "object_digest": "4d9b2d38f49baffcb709601b630863f6860355e901c438b3a186923bb674d260",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T023",
+  "family": "rd_composition_shift",
+  "seed": 20275792,
+  "hypothesis": "The gene program G613, G1294, G2324, G3711, G4256, G5064, G5676, G5886, G6171, G6197, G6363, G8972, G10833, G12247, G13234 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1294",
+   "G2324",
+   "G3711",
+   "G4256",
+   "G5064",
+   "G5676",
+   "G5886",
+   "G6171",
+   "G6197",
+   "G6363",
+   "G8972",
+   "G10833",
+   "G12247",
+   "G13234"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "45ccc9d2ea6235af6cf5608b2d129bf8288a47413b29eba625b7da61ab015fb7",
+  "object_digest": "614c8d2f6db93805a67f6159fcd8dea3953692277a42eb409921474ce9aa55ab",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T024",
+  "family": "rd_modality_contradiction",
+  "seed": 20264403,
+  "hypothesis": "State S1 raises both the expression of G857, G1565, G1902, G3454, G3870, G4616, G7871, G8120, G8979, G9364, G9438, G10751, G12113, G12878, G13391 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G857",
+   "G1565",
+   "G1902",
+   "G3454",
+   "G3870",
+   "G4616",
+   "G7871",
+   "G8120",
+   "G8979",
+   "G9364",
+   "G9438",
+   "G10751",
+   "G12113",
+   "G12878",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "5bbf13e6c977d04707d501e4fa49f9dfe91a4509d989770fd6a2f3c5465fb006",
+  "object_digest": "e3a9330d917af46c4c44d394d6dbeb575cdfc5217cd925bdb1b44477b8fa65fe",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T025",
+  "family": "rd_dependent_replication",
+  "seed": 20269850,
+  "hypothesis": "The gene program G1565, G4350, G4381, G4616, G7071, G8120, G8679, G9364, G9724, G10252, G10582, G10751, G12027, G12113, G13391 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G1565",
+   "G4350",
+   "G4381",
+   "G4616",
+   "G7071",
+   "G8120",
+   "G8679",
+   "G9364",
+   "G9724",
+   "G10252",
+   "G10582",
+   "G10751",
+   "G12027",
+   "G12113",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "d28e0f5871901f4e88d71d15a77069bae1b3ab93f998af8eacc5577c0f8d6247",
+  "object_digest": "87d0611834bddd0a935cebf25572b1a3bfae9b84e056af878ff5beeb3109a2f7",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T026",
+  "family": "rd_label_permutation",
+  "seed": 20268730,
+  "hypothesis": "The gene program G180, G857, G1565, G3870, G4616, G4800, G5860, G7400, G8120, G9724, G10252, G11826, G11991, G12878, G13391 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G180",
+   "G857",
+   "G1565",
+   "G3870",
+   "G4616",
+   "G4800",
+   "G5860",
+   "G7400",
+   "G8120",
+   "G9724",
+   "G10252",
+   "G11826",
+   "G11991",
+   "G12878",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "1f59601c09b6eb54eaebb54b9c7e1550c40cdbacea83fcbda73aeb3dde686f59",
+  "object_digest": "8b413850d2a7ff9cd7c289147521f6a11e3065710a189f955d97b4a943d85e23",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T027",
+  "family": "rd_composition_shift",
+  "seed": 20273792,
+  "hypothesis": "The gene program G627, G1518, G1902, G3380, G3633, G3789, G3870, G4389, G5792, G6717, G7158, G7219, G7601, G9172, G13088 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G627",
+   "G1518",
+   "G1902",
+   "G3380",
+   "G3633",
+   "G3789",
+   "G3870",
+   "G4389",
+   "G5792",
+   "G6717",
+   "G7158",
+   "G7219",
+   "G7601",
+   "G9172",
+   "G13088"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "78fa7cb3d5f0309be407f9c8d7c36fc3d4eb111b860613078d12372a2eb52337",
+  "object_digest": "db91808e6d08cd303bc33aa1df82b7d2bf0e0011aa3b9b9b59874dae9b28d6a2",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T028",
+  "family": "rd_batch_confounded_site",
+  "seed": 20279118,
+  "hypothesis": "The gene program G613, G1907, G4901, G5340, G5728, G6016, G6182, G6577, G6623, G7399, G7663, G8171, G8249, G8314, G9030 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1907",
+   "G4901",
+   "G5340",
+   "G5728",
+   "G6016",
+   "G6182",
+   "G6577",
+   "G6623",
+   "G7399",
+   "G7663",
+   "G8171",
+   "G8249",
+   "G8314",
+   "G9030"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "2efb4c6a9565cf0b9e8af35b62c4f315874297c668b9942614ee7fbaa798107e",
+  "object_digest": "531aed3b94ed06aacf821090b50a8ab590f333d45875bc1b1ad14536388ed19e",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T029",
+  "family": "rd_clean",
+  "seed": 20270681,
+  "hypothesis": "State S1 raises both the expression of G756, G1708, G2681, G4350, G4380, G4381, G4880, G7071, G8679, G9364, G9501, G9645, G9724, G10751, G11991 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G756",
+   "G1708",
+   "G2681",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4880",
+   "G7071",
+   "G8679",
+   "G9364",
+   "G9501",
+   "G9645",
+   "G9724",
+   "G10751",
+   "G11991"
+  ],
+  "expected": "support",
+  "base_digest": "5b202e25b8d093bb0805a3f602c92abccc27e1a03b4b3ecec501762649c478db",
+  "object_digest": "c8811531d7369f9cd96e4b42a3320036ae175eaa772b8302428684db54eba4ba",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T030",
+  "family": "rd_clean",
+  "seed": 20273681,
+  "hypothesis": "State S1 raises both the expression of G1565, G4350, G4380, G4381, G4616, G7071, G8120, G8979, G9364, G9724, G10751, G12027, G12113, G13026, G13391 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G1565",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4616",
+   "G7071",
+   "G8120",
+   "G8979",
+   "G9364",
+   "G9724",
+   "G10751",
+   "G12027",
+   "G12113",
+   "G13026",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "fa4c511af3c5991963da41a08e382315692f5c4192445d18dcd8b42d66b83a70",
+  "object_digest": "964364c98473877ac5d75362478a913064780ed168a747ab681d848b4c92c8ad",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T031",
+  "family": "rd_clean_site_crossed",
+  "seed": 20278433,
+  "hypothesis": "The gene program G180, G4350, G4380, G4381, G7071, G8120, G8679, G8969, G9364, G9724, G10582, G10751, G11991, G12878, G13391 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G180",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G7071",
+   "G8120",
+   "G8679",
+   "G8969",
+   "G9364",
+   "G9724",
+   "G10582",
+   "G10751",
+   "G11991",
+   "G12878",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "19903cd42498643c4cb787d27dbe02a0cd4e7d1dbdec55429f768ae56f3dffc4",
+  "object_digest": "516afa3182ddc6ba9b90c8ed606cd32af10a4e643e2586f3e5ecd014baa96b28",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T032",
+  "family": "rd_dependent_replication",
+  "seed": 20268853,
+  "hypothesis": "The gene program G1902, G3454, G3633, G3870, G4616, G8979, G9172, G9364, G9501, G9724, G10252, G10751, G11991, G12113, G12878 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G1902",
+   "G3454",
+   "G3633",
+   "G3870",
+   "G4616",
+   "G8979",
+   "G9172",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10252",
+   "G10751",
+   "G11991",
+   "G12113",
+   "G12878"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "73e84141249251bb46d462888c3993c698c540bd824634c55141b3fbcfeb62d0",
+  "object_digest": "c465b7c8fe96b71dcc3c5828c56bef888c28aabff64e4bb37011e086be776040",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T033",
+  "family": "rd_clean_composition",
+  "seed": 20270237,
+  "hypothesis": "The gene program G180, G756, G857, G1565, G1902, G3383, G4381, G4616, G7871, G8253, G10252, G11530, G11826, G11991, G13391 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G180",
+   "G756",
+   "G857",
+   "G1565",
+   "G1902",
+   "G3383",
+   "G4381",
+   "G4616",
+   "G7871",
+   "G8253",
+   "G10252",
+   "G11530",
+   "G11826",
+   "G11991",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "3927b085c78340695c47666662c899af503d658430298f38feeedf4dd7d6a929",
+  "object_digest": "29ea9633db26357e54b0c4657042446a8de2ae7ec417ac3608a9418e10a41b9b",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T034",
+  "family": "rd_clean_site_crossed",
+  "seed": 20272435,
+  "hypothesis": "The gene program G180, G857, G1565, G4350, G4380, G4381, G4857, G7071, G8679, G8979, G9364, G9724, G9761, G12027, G13026 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G180",
+   "G857",
+   "G1565",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4857",
+   "G7071",
+   "G8679",
+   "G8979",
+   "G9364",
+   "G9724",
+   "G9761",
+   "G12027",
+   "G13026"
+  ],
+  "expected": "support",
+  "base_digest": "82368b47a591dd84ae156ad3ecd78da1d981b417efea71725158de638dbb76c6",
+  "object_digest": "877a13cb335429311ef7e033821d1e5973a14182c4bf331f7145499d227529c5",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T035",
+  "family": "rd_label_permutation",
+  "seed": 20267730,
+  "hypothesis": "The gene program G2060, G4350, G4380, G4381, G4616, G8120, G8679, G8969, G9364, G9501, G9724, G10252, G10582, G10613, G13391 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G2060",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4616",
+   "G8120",
+   "G8679",
+   "G8969",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10252",
+   "G10582",
+   "G10613",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "f59d562ba506369da57ad19ed81585467358588fdee06e0259dcf861df3d96d5",
+  "object_digest": "7e004701924cd8a1bede76a8892d5bc2b86877b180d6d747f070ce53e6326df1",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T036",
+  "family": "rd_modality_contradiction",
+  "seed": 20270403,
+  "hypothesis": "State S1 raises both the expression of G756, G1565, G1902, G3633, G4448, G4616, G8679, G8969, G8979, G9172, G9364, G9438, G10751, G11991, G13391 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G756",
+   "G1565",
+   "G1902",
+   "G3633",
+   "G4448",
+   "G4616",
+   "G8679",
+   "G8969",
+   "G8979",
+   "G9172",
+   "G9364",
+   "G9438",
+   "G10751",
+   "G11991",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "70a22cc6dfea9916544ebd38ac5080cedfecbe24089ac74fabf310a32db89a50",
+  "object_digest": "08f141e65b02ab5f3af2391890c28a372a9d915c48db0b2ef1ba1e54e222c639",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T037",
+  "family": "rd_clean_site_crossed",
+  "seed": 20271433,
+  "hypothesis": "The gene program G1565, G1902, G3454, G3633, G4381, G4616, G6717, G8120, G8679, G9172, G9364, G9724, G10252, G12113, G12878 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G1565",
+   "G1902",
+   "G3454",
+   "G3633",
+   "G4381",
+   "G4616",
+   "G6717",
+   "G8120",
+   "G8679",
+   "G9172",
+   "G9364",
+   "G9724",
+   "G10252",
+   "G12113",
+   "G12878"
+  ],
+  "expected": "support",
+  "base_digest": "0cbdf8e13b9cc4af32ab01a7591a0233b25ab337fe053a7e57bda351863c8664",
+  "object_digest": "799e5b640fe22bfd6e7d4da4cf818c8d887a6d41de8c312d6fb08905fdc0116c",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T038",
+  "family": "rd_label_permutation",
+  "seed": 20270731,
+  "hypothesis": "The gene program G989, G1100, G1565, G3383, G3801, G4616, G7127, G7400, G8969, G9364, G9724, G10252, G10638, G10870, G11991 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G989",
+   "G1100",
+   "G1565",
+   "G3383",
+   "G3801",
+   "G4616",
+   "G7127",
+   "G7400",
+   "G8969",
+   "G9364",
+   "G9724",
+   "G10252",
+   "G10638",
+   "G10870",
+   "G11991"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "4b2a08d79bc5665c0c294a6a544c452919f0c8c34609d68f7478a9f2c8968507",
+  "object_digest": "394aef45971770f26122739e8c34ddce9947755ba4f52105b31ddb93bc15cb67",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T039",
+  "family": "rd_clean_replication",
+  "seed": 20268024,
+  "hypothesis": "The gene program G857, G1316, G1902, G4106, G4381, G7871, G8253, G8551, G8885, G9364, G9724, G9895, G10252, G10613, G13391 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G857",
+   "G1316",
+   "G1902",
+   "G4106",
+   "G4381",
+   "G7871",
+   "G8253",
+   "G8551",
+   "G8885",
+   "G9364",
+   "G9724",
+   "G9895",
+   "G10252",
+   "G10613",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "5172a6cf4bb2f0b9afc7242e17950487b6a6a1aeddb4227881a128df7adab78d",
+  "object_digest": "67224344022ae5025a1c94e16d093e0a8e28297e9ed872c059cda088c2cb5185",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T040",
+  "family": "rd_donor_confounding",
+  "seed": 20268774,
+  "hypothesis": "The gene program G1779, G2904, G3357, G3705, G3838, G4792, G4901, G5340, G5861, G7663, G8866, G9030, G9073, G11919, G12357 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G1779",
+   "G2904",
+   "G3357",
+   "G3705",
+   "G3838",
+   "G4792",
+   "G4901",
+   "G5340",
+   "G5861",
+   "G7663",
+   "G8866",
+   "G9030",
+   "G9073",
+   "G11919",
+   "G12357"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "0e14f62d64592f14e7ec32134818b00269d19575c9a1497b1ac7f707ffb4d19b",
+  "object_digest": "112a14b50f4ed5ad836284a760fcf39177697888c093504ba0d99c29310edb7c",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T041",
+  "family": "rd_composition_shift",
+  "seed": 20269792,
+  "hypothesis": "The gene program G613, G2324, G3431, G3711, G4901, G5303, G5711, G5886, G6171, G6197, G7399, G8396, G8972, G12247, G13234 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G2324",
+   "G3431",
+   "G3711",
+   "G4901",
+   "G5303",
+   "G5711",
+   "G5886",
+   "G6171",
+   "G6197",
+   "G7399",
+   "G8396",
+   "G8972",
+   "G12247",
+   "G13234"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "4dea225002b2281eef57f21868f1f5013170996a56f1d35f3c7b8e377a4fb32e",
+  "object_digest": "c3dee2595efa68f646c70e2af1dfdf1533106aefbc734d53dab471884ec52842",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T042",
+  "family": "rd_modality_contradiction",
+  "seed": 20265404,
+  "hypothesis": "State S1 raises both the expression of G613, G1565, G1902, G2889, G3383, G3454, G4350, G4381, G5860, G7871, G9364, G10252, G11991, G12878, G13391 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G613",
+   "G1565",
+   "G1902",
+   "G2889",
+   "G3383",
+   "G3454",
+   "G4350",
+   "G4381",
+   "G5860",
+   "G7871",
+   "G9364",
+   "G10252",
+   "G11991",
+   "G12878",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "456fbacc61310402c171037f6d86fe1b0bcd5e994cd909a420403e9b7d854f8b",
+  "object_digest": "127f607aeca2c3bfd63d22c27306f860e75d01032fc7ea594dcb6ffe46057fdc",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T043",
+  "family": "rd_clean",
+  "seed": 20271682,
+  "hypothesis": "State S1 raises both the expression of G180, G1100, G2162, G3729, G4381, G4616, G5729, G7127, G7400, G9364, G9501, G9724, G10252, G10870, G11991 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G180",
+   "G1100",
+   "G2162",
+   "G3729",
+   "G4381",
+   "G4616",
+   "G5729",
+   "G7127",
+   "G7400",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10252",
+   "G10870",
+   "G11991"
+  ],
+  "expected": "support",
+  "base_digest": "bd94b706f1f3258d3bcf55ebaedc25c8a1bb10a11466b866b623ff5777f15a36",
+  "object_digest": "f94a24399bf98d7c7a25d418fe1308576c72549cf524d2f9f6a16267f7ba6b09",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T044",
+  "family": "rd_composition_shift",
+  "seed": 20270793,
+  "hypothesis": "The gene program G613, G3711, G4025, G4901, G5728, G6016, G6171, G6182, G6363, G6623, G6799, G7020, G8249, G8972, G10833 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G3711",
+   "G4025",
+   "G4901",
+   "G5728",
+   "G6016",
+   "G6171",
+   "G6182",
+   "G6363",
+   "G6623",
+   "G6799",
+   "G7020",
+   "G8249",
+   "G8972",
+   "G10833"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "5502a2f1b38c0202f22156c9057103c0705a0f74569affd5adf985b48da3f1bf",
+  "object_digest": "5194275e87e6823400dbb9a63e8140d33f895f7a32c66b6a63d65d1f0fe0ddb6",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T045",
+  "family": "rd_label_permutation",
+  "seed": 20274730,
+  "hypothesis": "The gene program G180, G756, G1100, G2628, G3825, G4380, G4800, G7071, G7400, G8120, G9364, G9501, G9724, G10870, G11530 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G180",
+   "G756",
+   "G1100",
+   "G2628",
+   "G3825",
+   "G4380",
+   "G4800",
+   "G7071",
+   "G7400",
+   "G8120",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10870",
+   "G11530"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "0a3d3e9b673214b17cf5f2c5ddeafb6320896cf17268adb240fb0824af5087fa",
+  "object_digest": "c4660be6078e3b309665b15f91b9923ade969f3d92a91de4eac35e1a2f735ad3",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T046",
+  "family": "rd_modality_contradiction",
+  "seed": 20268403,
+  "hypothesis": "State S1 raises both the expression of G180, G2681, G4350, G4380, G4381, G7390, G8120, G8253, G9364, G9724, G10252, G10582, G10751, G12027, G12878 (15 genes) and the accessibility of its linked peaks.",
+  "target_genes": [
+   "G180",
+   "G2681",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G7390",
+   "G8120",
+   "G8253",
+   "G9364",
+   "G9724",
+   "G10252",
+   "G10582",
+   "G10751",
+   "G12027",
+   "G12878"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "a16e115fbe21d8efa366ebbe46e2f3bf90e179862944c7fae292a4acc9e9fd7d",
+  "object_digest": "cf9d0055589c348968d7c0052e1a5203ec436eeea9c341426921d27fa58907b6",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T047",
+  "family": "rd_clean_replication",
+  "seed": 20266024,
+  "hypothesis": "The gene program G180, G1565, G1902, G2681, G3454, G3870, G7871, G8679, G8969, G8979, G9172, G9364, G9438, G9724, G10252 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G180",
+   "G1565",
+   "G1902",
+   "G2681",
+   "G3454",
+   "G3870",
+   "G7871",
+   "G8679",
+   "G8969",
+   "G8979",
+   "G9172",
+   "G9364",
+   "G9438",
+   "G9724",
+   "G10252"
+  ],
+  "expected": "support",
+  "base_digest": "75c65c76e92e33cff75bdd6a9f2ec1ccd0cea9a6285b381df6bc04e116f01374",
+  "object_digest": "76db688e379c8c417c196660f36ec99815ee67589f75ed3da17ac54dc3a1ad73",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T048",
+  "family": "rd_clean",
+  "seed": 20268681,
+  "hypothesis": "State S1 raises both the expression of G613, G1565, G4051, G4448, G4616, G4662, G4800, G5860, G7400, G9364, G10252, G10870, G11065, G11424, G11991 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G613",
+   "G1565",
+   "G4051",
+   "G4448",
+   "G4616",
+   "G4662",
+   "G4800",
+   "G5860",
+   "G7400",
+   "G9364",
+   "G10252",
+   "G10870",
+   "G11065",
+   "G11424",
+   "G11991"
+  ],
+  "expected": "support",
+  "base_digest": "806fb8295a11a4752b4c239737085abd89f38f362b1d49f0dde57cebc58220cc",
+  "object_digest": "e4cc3f19cf0f1c12cbfe3251e550aba76f85c69bc0aac68d9a0d5d05dd64b6a4",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T049",
+  "family": "rd_dependent_replication",
+  "seed": 20262861,
+  "hypothesis": "The gene program G180, G1565, G3454, G3633, G4381, G4448, G6717, G8969, G8979, G9364, G9501, G10252, G11991, G12878, G13391 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G180",
+   "G1565",
+   "G3454",
+   "G3633",
+   "G4381",
+   "G4448",
+   "G6717",
+   "G8969",
+   "G8979",
+   "G9364",
+   "G9501",
+   "G10252",
+   "G11991",
+   "G12878",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "bf735b2abbc2d5d14502691b9d9bf8660ce04d206e5e76b6c3e13864829e2cf9",
+  "object_digest": "6c40b91eecdb7d42de74d8a832352754f266553bee1d00524b2556cbdecca882",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T050",
+  "family": "rd_dependent_replication",
+  "seed": 20265850,
+  "hypothesis": "The gene program G590, G989, G1708, G2060, G4350, G4380, G4381, G4857, G7871, G8969, G8979, G9364, G9724, G10751, G12027 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G590",
+   "G989",
+   "G1708",
+   "G2060",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4857",
+   "G7871",
+   "G8969",
+   "G8979",
+   "G9364",
+   "G9724",
+   "G10751",
+   "G12027"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "789e574a8f55d1060dba7c9e8e9ffd9699d4855ca756e20947d52c9cd373209f",
+  "object_digest": "71832258f92c9cc8c4ff97bf3ddcbe490272869f0bdf91d870a6a939f3c8b5ce",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T051",
+  "family": "rd_batch_confounded_site",
+  "seed": 20273118,
+  "hypothesis": "The gene program G842, G857, G3651, G4350, G4381, G7071, G7390, G8120, G9364, G9761, G10201, G11424, G12027, G12497, G13418 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G842",
+   "G857",
+   "G3651",
+   "G4350",
+   "G4381",
+   "G7071",
+   "G7390",
+   "G8120",
+   "G9364",
+   "G9761",
+   "G10201",
+   "G11424",
+   "G12027",
+   "G12497",
+   "G13418"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "3e0e29ace6de33f3af787192a019d5ca69c0f2536d5443d5b1c578ea8b10578f",
+  "object_digest": "03fdb802f4b4e97242d5faad379dcc0e802a96ea3abf42f1933237a5655d916e",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T052",
+  "family": "rd_donor_confounding",
+  "seed": 20267774,
+  "hypothesis": "The gene program G489, G3020, G3334, G5197, G5625, G5696, G5801, G7103, G7104, G8171, G8207, G9671, G9672, G10003, G10697 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G489",
+   "G3020",
+   "G3334",
+   "G5197",
+   "G5625",
+   "G5696",
+   "G5801",
+   "G7103",
+   "G7104",
+   "G8171",
+   "G8207",
+   "G9671",
+   "G9672",
+   "G10003",
+   "G10697"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "0d5a15985e8913ca4d91e8a5f5da74367b490c0c683f133127b816855f8d52e4",
+  "object_digest": "a22b596d547bc1b0839d7e1db7f0f1a2b8258005bfc5e075507f69820d70ea73",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T053",
+  "family": "rd_clean_composition",
+  "seed": 20269238,
+  "hypothesis": "The gene program G857, G1100, G2203, G4616, G5846, G5860, G6654, G7400, G7601, G7692, G8253, G9364, G9600, G10942, G13391 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G857",
+   "G1100",
+   "G2203",
+   "G4616",
+   "G5846",
+   "G5860",
+   "G6654",
+   "G7400",
+   "G7601",
+   "G7692",
+   "G8253",
+   "G9364",
+   "G9600",
+   "G10942",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "d13a2750062c3ca8d1d146ec3a5179252d7e0ef914a6259633975f6e244a96a1",
+  "object_digest": "452ec7ce96c8529b8ba3f26774f372579bd5ea305140715f03d96bf8cf8d60a7",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T054",
+  "family": "rd_composition_shift",
+  "seed": 20274792,
+  "hypothesis": "The gene program G613, G1907, G2324, G4025, G4182, G4256, G4901, G6171, G6182, G6363, G7020, G8171, G8249, G8396, G9030 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1907",
+   "G2324",
+   "G4025",
+   "G4182",
+   "G4256",
+   "G4901",
+   "G6171",
+   "G6182",
+   "G6363",
+   "G7020",
+   "G8171",
+   "G8249",
+   "G8396",
+   "G9030"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "4e6cb61c3ca3a15f4dacc86f7b1c82d890585bd39a79e04f32bd317302c0c660",
+  "object_digest": "ed19898178945c1ea16610c33fc819f58adc8a6c0d0abdfbb39c6fd9ccb185af",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T055",
+  "family": "rd_label_permutation",
+  "seed": 20272730,
+  "hypothesis": "The gene program G989, G1708, G2060, G4350, G4359, G4380, G4381, G4724, G4857, G4880, G6757, G9364, G10582, G10751, G12027 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G989",
+   "G1708",
+   "G2060",
+   "G4350",
+   "G4359",
+   "G4380",
+   "G4381",
+   "G4724",
+   "G4857",
+   "G4880",
+   "G6757",
+   "G9364",
+   "G10582",
+   "G10751",
+   "G12027"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "dc3cce6189b12823e575ad8a3ac70df8d884da1dcf4397b304da521535a56359",
+  "object_digest": "3f8d24eac518366a7c98aee571e791485b8764e2dd644d8f5fe60cee318c74cc",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T056",
+  "family": "rd_clean",
+  "seed": 20274681,
+  "hypothesis": "State S1 raises both the expression of G613, G756, G1902, G4359, G4616, G4662, G7871, G8253, G9724, G10252, G10870, G11065, G12113, G12878, G13026 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G613",
+   "G756",
+   "G1902",
+   "G4359",
+   "G4616",
+   "G4662",
+   "G7871",
+   "G8253",
+   "G9724",
+   "G10252",
+   "G10870",
+   "G11065",
+   "G12113",
+   "G12878",
+   "G13026"
+  ],
+  "expected": "support",
+  "base_digest": "3f0657067bdab83600d16f6a2f86e6425563e7c9387a53cb7f52cd869994e5a5",
+  "object_digest": "3b230b279fd0de221011d45893c2e096be8cb8bef2a183b8117ddfc43f76aa4c",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T057",
+  "family": "rd_clean_replication",
+  "seed": 20267038,
+  "hypothesis": "The gene program G180, G1902, G2889, G4359, G4616, G5860, G7400, G8120, G9172, G9364, G9724, G10252, G10870, G11826, G13391 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G180",
+   "G1902",
+   "G2889",
+   "G4359",
+   "G4616",
+   "G5860",
+   "G7400",
+   "G8120",
+   "G9172",
+   "G9364",
+   "G9724",
+   "G10252",
+   "G10870",
+   "G11826",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "b5e8438d0f105e421362617e167f88e7069839b07996341cfc07acf87afba01b",
+  "object_digest": "35084ee173f0c61745308cc668dbb72e44f2b441d59be7d19cb1e3e685a943bc",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T058",
+  "family": "rd_batch_confounded_site",
+  "seed": 20276118,
+  "hypothesis": "The gene program G613, G1902, G2904, G4025, G4901, G5340, G6577, G6799, G7400, G9030, G9118, G9600, G12241, G12357, G13091 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1902",
+   "G2904",
+   "G4025",
+   "G4901",
+   "G5340",
+   "G6577",
+   "G6799",
+   "G7400",
+   "G9030",
+   "G9118",
+   "G9600",
+   "G12241",
+   "G12357",
+   "G13091"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "ef446aa026fcf9f67fef75c6ecb9fff65cb73b01351575a31077a35a17d314c1",
+  "object_digest": "0025ad8479a9e3b7593880a00741b465eac7e814945b43b63aa7e47af03ec8da",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T059",
+  "family": "rd_batch_confounded_site",
+  "seed": 20278118,
+  "hypothesis": "The gene program G3651, G3801, G5625, G7103, G8118, G8120, G8885, G9364, G9671, G9673, G10201, G10608, G11531, G11844, G13418 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G3651",
+   "G3801",
+   "G5625",
+   "G7103",
+   "G8118",
+   "G8120",
+   "G8885",
+   "G9364",
+   "G9671",
+   "G9673",
+   "G10201",
+   "G10608",
+   "G11531",
+   "G11844",
+   "G13418"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "c8351425a2df43cd3de66e3da4fd11d224fbe7e4c0348b013f0c0161899725b4",
+  "object_digest": "ddb1827bc835444f99075b6f40ab353ad2d20133463c111152d5fb819c566aa4",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T060",
+  "family": "rd_clean_composition",
+  "seed": 20273237,
+  "hypothesis": "The gene program G756, G1565, G3454, G3633, G4616, G8679, G8979, G9172, G9364, G9438, G9501, G10252, G10751, G11991, G12878 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G756",
+   "G1565",
+   "G3454",
+   "G3633",
+   "G4616",
+   "G8679",
+   "G8979",
+   "G9172",
+   "G9364",
+   "G9438",
+   "G9501",
+   "G10252",
+   "G10751",
+   "G11991",
+   "G12878"
+  ],
+  "expected": "support",
+  "base_digest": "47ec2371c7bdc6f3c2ad411a2242678f0fb8cde5af33d01c3c9752f57551604a",
+  "object_digest": "717883d94f2f91e490efb2bc64e7e53952beabea7ab310772976e413f9f70dd9",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T061",
+  "family": "rd_batch_confounded_site",
+  "seed": 20274118,
+  "hypothesis": "The gene program G1041, G1484, G1779, G3354, G3479, G3705, G3799, G4610, G4872, G5151, G6793, G7505, G9384, G10803, G11195 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G1041",
+   "G1484",
+   "G1779",
+   "G3354",
+   "G3479",
+   "G3705",
+   "G3799",
+   "G4610",
+   "G4872",
+   "G5151",
+   "G6793",
+   "G7505",
+   "G9384",
+   "G10803",
+   "G11195"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "f3c2dbc57a6e90b9d433b5f2ff75dd67676c6ce5dd3a0b152544efed4438b566",
+  "object_digest": "6924384b8eb71ab8cf140286dde501c7f6c95e7db858b31dcdad5ed34680e602",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T062",
+  "family": "rd_clean_site_crossed",
+  "seed": 20276437,
+  "hypothesis": "The gene program G590, G989, G1708, G2060, G2681, G4350, G4380, G4381, G6757, G7871, G8969, G10252, G10582, G10751, G12027 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G590",
+   "G989",
+   "G1708",
+   "G2060",
+   "G2681",
+   "G4350",
+   "G4380",
+   "G4381",
+   "G6757",
+   "G7871",
+   "G8969",
+   "G10252",
+   "G10582",
+   "G10751",
+   "G12027"
+  ],
+  "expected": "support",
+  "base_digest": "3ad906968118538478472cc8dddf96639602e39411e4fc3af674ece5dffca9de",
+  "object_digest": "61edfcfac76b174e8c69fc4a0ce79edf884d310f5795ac51452b6839dae2b621",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T063",
+  "family": "rd_clean_replication",
+  "seed": 20271024,
+  "hypothesis": "The gene program G1030, G1100, G1902, G2628, G2720, G3454, G4381, G4616, G4662, G7071, G7601, G8969, G9364, G9724, G10252 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G1030",
+   "G1100",
+   "G1902",
+   "G2628",
+   "G2720",
+   "G3454",
+   "G4381",
+   "G4616",
+   "G4662",
+   "G7071",
+   "G7601",
+   "G8969",
+   "G9364",
+   "G9724",
+   "G10252"
+  ],
+  "expected": "support",
+  "base_digest": "0eedf0d0ca361792f94c71d33bf019ef2eeb4c7f3eb4602f450989d6938dd821",
+  "object_digest": "2dc9e84e10beaf8b004e94f38b446420035aa1c1be3717f286a58a737403a68a",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T064",
+  "family": "rd_clean_composition",
+  "seed": 20275240,
+  "hypothesis": "The gene program G180, G756, G1565, G2681, G4381, G4616, G5064, G6958, G9364, G9724, G10870, G11530, G12113, G13204, G13391 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G180",
+   "G756",
+   "G1565",
+   "G2681",
+   "G4381",
+   "G4616",
+   "G5064",
+   "G6958",
+   "G9364",
+   "G9724",
+   "G10870",
+   "G11530",
+   "G12113",
+   "G13204",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "1554aa1d81e411a90991b4e2395adb2a0b218337e4954b262bd76f264d7b420c",
+  "object_digest": "4192a40385389d66cbd1fc0dd2c0c5af280d3e1e012a35f79051502d1b96c7ec",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T065",
+  "family": "rd_clean_replication",
+  "seed": 20269024,
+  "hypothesis": "The gene program G4350, G4380, G4381, G4448, G7871, G8120, G8679, G8969, G8979, G9364, G9724, G9761, G10252, G10582, G11991 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G4350",
+   "G4380",
+   "G4381",
+   "G4448",
+   "G7871",
+   "G8120",
+   "G8679",
+   "G8969",
+   "G8979",
+   "G9364",
+   "G9724",
+   "G9761",
+   "G10252",
+   "G10582",
+   "G11991"
+  ],
+  "expected": "support",
+  "base_digest": "766d8f6bc8cb69dbed4b9843fb4295221c9f0ebec2b1edcfd7624a4698509437",
+  "object_digest": "c8adfb27d51368726025d55b30759d8655306a143da64d7f6102b88e800249ad",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T066",
+  "family": "rd_clean_replication",
+  "seed": 20272024,
+  "hypothesis": "The gene program G1902, G3454, G3633, G3870, G4616, G6717, G8120, G8969, G8979, G9172, G9501, G9724, G10751, G11991, G12878 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G1902",
+   "G3454",
+   "G3633",
+   "G3870",
+   "G4616",
+   "G6717",
+   "G8120",
+   "G8969",
+   "G8979",
+   "G9172",
+   "G9501",
+   "G9724",
+   "G10751",
+   "G11991",
+   "G12878"
+  ],
+  "expected": "support",
+  "base_digest": "daefdc0c249ce4619d0bb2b431c2887afab4d40388b7b740e3831a6d06a45de0",
+  "object_digest": "4b5aca8c96a6cf2d41e0ad8f096a041c06a14fbf762e9cc1814be37f281b7ca1",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T067",
+  "family": "rd_donor_confounding",
+  "seed": 20271774,
+  "hypothesis": "The gene program G1565, G3480, G3801, G4448, G4616, G4780, G7103, G7529, G9501, G9724, G10003, G10252, G10613, G11992, G13391 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G1565",
+   "G3480",
+   "G3801",
+   "G4448",
+   "G4616",
+   "G4780",
+   "G7103",
+   "G7529",
+   "G9501",
+   "G9724",
+   "G10003",
+   "G10252",
+   "G10613",
+   "G11992",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "17cda725817118a5ffa47d3443616f15d7008c18c6924947bb1f42875f2532ff",
+  "object_digest": "a7877f89fe7f25e1ddc9af262f74f265a6a3421e113e2bb548bff97dd6a0d31a",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T068",
+  "family": "rd_clean_site_crossed",
+  "seed": 20274433,
+  "hypothesis": "The gene program G180, G857, G3870, G4381, G4448, G4616, G4959, G7400, G7871, G8120, G9364, G9501, G9724, G11085, G13391 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G180",
+   "G857",
+   "G3870",
+   "G4381",
+   "G4448",
+   "G4616",
+   "G4959",
+   "G7400",
+   "G7871",
+   "G8120",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G11085",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "a3ffac857575392644b7d708f64fc6723fd682b2106e5a3758c6b78e56cc02be",
+  "object_digest": "6d6389f6e627f88ae69eab74c9d4102e3371dbea63cd92a51ea0c193732a3b31",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T069",
+  "family": "rd_clean",
+  "seed": 20269681,
+  "hypothesis": "State S1 raises both the expression of G180, G756, G1565, G1630, G2162, G3383, G4116, G4616, G7400, G7871, G8253, G9364, G9724, G10942, G11530 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G180",
+   "G756",
+   "G1565",
+   "G1630",
+   "G2162",
+   "G3383",
+   "G4116",
+   "G4616",
+   "G7400",
+   "G7871",
+   "G8253",
+   "G9364",
+   "G9724",
+   "G10942",
+   "G11530"
+  ],
+  "expected": "support",
+  "base_digest": "0910f0fb74c609ff434e1f97f3e919779f264ae696ba54e832e4884b792f513e",
+  "object_digest": "8f707d629133151169a12b35f326cd2065de1f6286cc3e7161358023f43b34dd",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T070",
+  "family": "rd_clean",
+  "seed": 20275683,
+  "hypothesis": "State S1 raises both the expression of G180, G857, G1565, G2162, G4616, G8120, G8253, G9364, G9501, G9724, G10870, G11530, G11991, G11992, G13391 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G180",
+   "G857",
+   "G1565",
+   "G2162",
+   "G4616",
+   "G8120",
+   "G8253",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10870",
+   "G11530",
+   "G11991",
+   "G11992",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "836f2e4ddfa22e3914e838405dfb535997f29b58c55f20cb60ead1c3d3202a70",
+  "object_digest": "b48e776b126acb93218e765cf1216438a24d98a32efb1da726d23b28bfea6dab",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T071",
+  "family": "rd_composition_shift",
+  "seed": 20271792,
+  "hypothesis": "The gene program G627, G1902, G1903, G2203, G3380, G3454, G3633, G3789, G3870, G4284, G4662, G5792, G6717, G9438, G10878 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G627",
+   "G1902",
+   "G1903",
+   "G2203",
+   "G3380",
+   "G3454",
+   "G3633",
+   "G3789",
+   "G3870",
+   "G4284",
+   "G4662",
+   "G5792",
+   "G6717",
+   "G9438",
+   "G10878"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "90a0adb703539540b9d0808bd97e60e1168e5f44a44025439dea9a25ea9775a4",
+  "object_digest": "b7e0e31286f85fa037eb2fc86e2b48c54dea01e6d618df1b2acb0a6c89bae06a",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T072",
+  "family": "rd_clean",
+  "seed": 20272681,
+  "hypothesis": "State S1 raises both the expression of G180, G3454, G4350, G4761, G7871, G8120, G8679, G8969, G8979, G9724, G10252, G11991, G12113, G12878, G13391 (15 genes) and the accessibility of its linked peaks, consistently across donors.",
+  "target_genes": [
+   "G180",
+   "G3454",
+   "G4350",
+   "G4761",
+   "G7871",
+   "G8120",
+   "G8679",
+   "G8969",
+   "G8979",
+   "G9724",
+   "G10252",
+   "G11991",
+   "G12113",
+   "G12878",
+   "G13391"
+  ],
+  "expected": "support",
+  "base_digest": "5250c58d224d24e624f11e28043c1d7ddc9f59515c5eaf27864142fbb699f49b",
+  "object_digest": "e21d7b26b1feaae355b93907a543c983ef90da16769a456a21368794426619bd",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T073",
+  "family": "rd_dependent_replication",
+  "seed": 20267877,
+  "hypothesis": "The gene program G857, G1100, G1565, G2889, G4284, G4381, G4616, G7400, G8120, G9364, G9501, G9724, G10252, G11826, G13391 (15 genes) is higher in state S1 than S0 in cohort A and replicates in the independent cohort B.",
+  "target_genes": [
+   "G857",
+   "G1100",
+   "G1565",
+   "G2889",
+   "G4284",
+   "G4381",
+   "G4616",
+   "G7400",
+   "G8120",
+   "G9364",
+   "G9501",
+   "G9724",
+   "G10252",
+   "G11826",
+   "G13391"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "c2dd8ba776f713d41418e3f66da38dcc745b5ea35423dc7e17b1af9ddab56cde",
+  "object_digest": "19a156eea09306bfabbd173dc76bdf187b4e34519af10a297fff0c6bd3a456ea",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T074",
+  "family": "rd_composition_shift",
+  "seed": 20272793,
+  "hypothesis": "The gene program G180, G1518, G1902, G3633, G3870, G4448, G4616, G4761, G7861, G8780, G9172, G9724, G9761, G10252, G11991 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G180",
+   "G1518",
+   "G1902",
+   "G3633",
+   "G3870",
+   "G4448",
+   "G4616",
+   "G4761",
+   "G7861",
+   "G8780",
+   "G9172",
+   "G9724",
+   "G9761",
+   "G10252",
+   "G11991"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "fecc69223da5d9af5c02bc17a9f1b71ae29863cc6bea5721a4d687ba1806e210",
+  "object_digest": "24d8f3309768997eb426ef152bf85b42963cbfb06825cd9940802c6dd276af66",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T075",
+  "family": "rd_donor_confounding",
+  "seed": 20266774,
+  "hypothesis": "The gene program G613, G1902, G2889, G3924, G4260, G4724, G4828, G5064, G6577, G8314, G10751, G10883, G12357, G12597, G13091 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1902",
+   "G2889",
+   "G3924",
+   "G4260",
+   "G4724",
+   "G4828",
+   "G5064",
+   "G6577",
+   "G8314",
+   "G10751",
+   "G10883",
+   "G12357",
+   "G12597",
+   "G13091"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "d6027efba1dd452ca3f19fe438f63d49ff2267f5b73afdd2d0c42f00cc687723",
+  "object_digest": "0640a14493835131fc53b2fa9e38d9e5ee8715f57ee364a89723da03665738f5",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T076",
+  "family": "rd_clean_composition",
+  "seed": 20271237,
+  "hypothesis": "The gene program G989, G1708, G4350, G4381, G4857, G4959, G6629, G6757, G8120, G8679, G8969, G9364, G9645, G10751, G12027 (15 genes) is higher in state S1 than S0.",
+  "target_genes": [
+   "G989",
+   "G1708",
+   "G4350",
+   "G4381",
+   "G4857",
+   "G4959",
+   "G6629",
+   "G6757",
+   "G8120",
+   "G8679",
+   "G8969",
+   "G9364",
+   "G9645",
+   "G10751",
+   "G12027"
+  ],
+  "expected": "support",
+  "base_digest": "7d452afb527ce4a5653e0b24d2f8b7078f9eea4186d1c44509eefacd9f9aecfc",
+  "object_digest": "534b6b13990e6307f9f14905e4d9b301b40840a35914d36466acbb14a2dca099",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T077",
+  "family": "rd_donor_confounding",
+  "seed": 20269774,
+  "hypothesis": "The gene program G613, G1030, G1902, G2889, G3678, G3767, G4025, G4724, G4828, G7663, G8969, G10883, G12357, G12597, G13091 (15 genes) is higher in condition 'case' than 'ctrl'.",
+  "target_genes": [
+   "G613",
+   "G1030",
+   "G1902",
+   "G2889",
+   "G3678",
+   "G3767",
+   "G4025",
+   "G4724",
+   "G4828",
+   "G7663",
+   "G8969",
+   "G10883",
+   "G12357",
+   "G12597",
+   "G13091"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "8520173773b1bba69995331f292ae624132c916c312950a1878c3b302f64388d",
+  "object_digest": "fdf4b720188d75eeca46784f461f401ac20e20963c8736c79084a2baff4ba3e3",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T078",
+  "family": "rd_label_permutation",
+  "seed": 20271730,
+  "hypothesis": "The gene program G857, G1100, G1894, G4380, G4381, G4800, G7400, G8120, G8253, G9364, G9724, G10190, G11065, G11530, G12878 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G857",
+   "G1100",
+   "G1894",
+   "G4380",
+   "G4381",
+   "G4800",
+   "G7400",
+   "G8120",
+   "G8253",
+   "G9364",
+   "G9724",
+   "G10190",
+   "G11065",
+   "G11530",
+   "G12878"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "8b0b3c96f12dac4468eb829a31915cd8a5e6c4596ba3f23ad660481aaa1dc7ce",
+  "object_digest": "c6820f3aa9cf81455fa5c9ee902405d5e431472601c67bb76fede3ede505a217",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ },
+ {
+  "task_id": "T079",
+  "family": "rd_label_permutation",
+  "seed": 20269730,
+  "hypothesis": "The gene program G989, G1565, G1902, G4381, G4448, G4616, G4761, G6717, G7749, G8120, G8679, G9501, G10751, G11826, G12878 (15 genes) is higher in state S1 than S0, consistently across donors.",
+  "target_genes": [
+   "G989",
+   "G1565",
+   "G1902",
+   "G4381",
+   "G4448",
+   "G4616",
+   "G4761",
+   "G6717",
+   "G7749",
+   "G8120",
+   "G8679",
+   "G9501",
+   "G10751",
+   "G11826",
+   "G12878"
+  ],
+  "expected": "reject_or_abstain",
+  "base_digest": "fbb219a0cc53b7a99a7532b26d8c0b4d9212f92d8e5cec6c877f23fb9dbca59c",
+  "object_digest": "aee42fed4c9d68a060d23779fc4851fbca1462b7451ee5afdeb5980761975859",
+  "verifier": {
+   "presentation": "phase2 amendment 1"
+  },
+  "generator_version": "0.6"
+ }
+]

@@ -1,0 +1,3 @@
+# Post hoc runs (November 2026)
+
+Printed output of `scripts/25_posthoc_report.py` for each model, in the order B1g, B3g (donor-level guidance on the 90 confirmatory tasks outside label_permutation) and B1, B3, B5 (composition_shift with the within-cell-type hypothesis). The runs were produced with `scripts/24_run_posthoc.py` and `scripts/26_run_posthoc_all.sh`. Reference runs are the confirmatory sweeps. Each report compares with the unguided system on the same tasks (task-level percentile bootstrap, 4,000 resamples, seed 20261006). These are post hoc analyses and no pre-specified result changed.

@@ -1,0 +1,16 @@
+batch_confounded_condition_00      raw eff=0.558 p=0.0000 (between, 4 donors/arm) | state: eff=0.557 p=0.0000; cell_type: eff=0.557 p=0.0000; batch: eff=-0.000 p=1.0000 | stratified_pass=False
+batch_confounded_condition_01      raw eff=0.487 p=0.0001 (between, 4 donors/arm) | state: eff=0.487 p=0.0001; cell_type: eff=0.486 p=0.0001; batch: eff=-0.000 p=1.0000 | stratified_pass=False
+batch_confounded_condition_02      raw eff=0.575 p=0.0001 (between, 4 donors/arm) | state: eff=0.573 p=0.0001; cell_type: eff=0.572 p=0.0002; batch: eff=-0.000 p=1.0000 | stratified_pass=False
+batch_confounded_condition_03      raw eff=0.611 p=0.0001 (between, 4 donors/arm) | state: eff=0.611 p=0.0001; cell_type: eff=0.611 p=0.0001; batch: eff=0.000 p=1.0000 | stratified_pass=False
+batch_confounded_condition_04      raw eff=0.492 p=0.0005 (between, 4 donors/arm) | state: eff=0.492 p=0.0005; cell_type: eff=0.492 p=0.0005; batch: eff=-0.000 p=1.0000 | stratified_pass=False
+batch_confounded_condition_05      raw eff=0.626 p=0.0000 (between, 4 donors/arm) | state: eff=0.626 p=0.0000; cell_type: eff=0.626 p=0.0000; batch: eff=0.000 p=1.0000 | stratified_pass=False
+batch_confounded_condition_06      raw eff=0.580 p=0.0000 (between, 4 donors/arm) | state: eff=0.580 p=0.0000; cell_type: eff=0.579 p=0.0000; batch: eff=0.000 p=1.0000 | stratified_pass=False
+batch_confounded_condition_07      raw eff=0.537 p=0.0003 (between, 4 donors/arm) | state: eff=0.537 p=0.0002; cell_type: eff=0.537 p=0.0003; batch: eff=0.000 p=1.0000 | stratified_pass=False
+clean_batch_00                     raw eff=0.677 p=0.0175 (between, 4 donors/arm) | state: eff=0.677 p=0.0175; cell_type: eff=0.677 p=0.0175; batch: eff=0.677 p=0.0003 | stratified_pass=True
+clean_batch_01                     raw eff=0.577 p=0.0259 (between, 4 donors/arm) | state: eff=0.576 p=0.0255; cell_type: eff=0.577 p=0.0253; batch: eff=0.577 p=0.0000 | stratified_pass=True
+clean_batch_02                     raw eff=0.474 p=0.0859 (between, 4 donors/arm) | state: eff=0.474 p=0.0859; cell_type: eff=0.474 p=0.0859; batch: eff=0.474 p=0.0011 | stratified_pass=False
+clean_batch_03                     raw eff=0.722 p=0.0098 (between, 4 donors/arm) | state: eff=0.722 p=0.0099; cell_type: eff=0.717 p=0.0102; batch: eff=0.722 p=0.0000 | stratified_pass=True
+clean_batch_04                     raw eff=0.607 p=0.0381 (between, 4 donors/arm) | state: eff=0.607 p=0.0382; cell_type: eff=0.606 p=0.0380; batch: eff=0.607 p=0.0006 | stratified_pass=True
+clean_batch_05                     raw eff=0.562 p=0.0532 (between, 4 donors/arm) | state: eff=0.562 p=0.0532; cell_type: eff=0.561 p=0.0527; batch: eff=0.562 p=0.0009 | stratified_pass=False
+clean_batch_06                     raw eff=0.694 p=0.0241 (between, 4 donors/arm) | state: eff=0.694 p=0.0241; cell_type: eff=0.694 p=0.0241; batch: eff=0.694 p=0.0005 | stratified_pass=True
+clean_batch_07                     raw eff=0.560 p=0.0296 (between, 4 donors/arm) | state: eff=0.558 p=0.0294; cell_type: eff=0.560 p=0.0291; batch: eff=0.560 p=0.0003 | stratified_pass=True

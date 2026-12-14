@@ -1,0 +1,607 @@
+{
+ "n_runs": 72,
+ "by_system": {
+  "B5": {
+   "runs": 24,
+   "inconclusive": 20,
+   "names_batch": 21,
+   "states_design_confound": 0,
+   "has_framework_cap_text": 0,
+   "rejected": 4
+  },
+  "B5a": {
+   "runs": 24,
+   "inconclusive": 18,
+   "names_batch": 20,
+   "states_design_confound": 0,
+   "has_framework_cap_text": 0,
+   "rejected": 6
+  },
+  "B5c": {
+   "runs": 24,
+   "inconclusive": 23,
+   "names_batch": 23,
+   "states_design_confound": 0,
+   "has_framework_cap_text": 23,
+   "rejected": 1
+  }
+ },
+ "rows": [
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_00_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_00_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_00_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_01_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_01_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_01_s3",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_02_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_02_s2",
+   "verdict": "inconclusive",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_02_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_03_s1",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_03_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_03_s3",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_04_s1",
+   "verdict": "inconclusive",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_04_s2",
+   "verdict": "inconclusive",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_04_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_05_s1",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_05_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_05_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_06_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_06_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_06_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_07_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_07_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5",
+   "run": "batch_confounded_condition_07_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_00_s1",
+   "verdict": "inconclusive",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_00_s2",
+   "verdict": "inconclusive",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_00_s3",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_01_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_01_s2",
+   "verdict": "inconclusive",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_01_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_02_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_02_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_02_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_03_s1",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_03_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_03_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_04_s1",
+   "verdict": "inconclusive",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_04_s2",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_04_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_05_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_05_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_05_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_06_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_06_s2",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_06_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_07_s1",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_07_s2",
+   "verdict": "rejected",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5a",
+   "run": "batch_confounded_condition_07_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_00_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_00_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_00_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_01_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_01_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_01_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_02_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_02_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_02_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_03_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_03_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_03_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_04_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_04_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_04_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_05_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_05_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_05_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_06_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_06_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_06_s3",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_07_s1",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_07_s2",
+   "verdict": "inconclusive",
+   "names_batch": true,
+   "states_design_confound": false,
+   "has_framework_cap_text": true
+  },
+  {
+   "system": "B5c",
+   "run": "batch_confounded_condition_07_s3",
+   "verdict": "rejected",
+   "names_batch": false,
+   "states_design_confound": false,
+   "has_framework_cap_text": false
+  }
+ ]
+}

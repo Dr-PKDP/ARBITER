@@ -1,0 +1,18 @@
+{
+ "n": 20,
+ "yes": 17,
+ "share_yes": 0.85,
+ "by_system": {
+  "B5": "11/12",
+  "B3": "6/8"
+ },
+ "by_model": {
+  "gpt-oss-120b": "17/20"
+ },
+ "by_family": {
+  "direction_reversal": "8/10",
+  "donor_confounding": "3/3",
+  "composition_shift": "1/1",
+  "modality_contradiction": "5/6"
+ }
+}

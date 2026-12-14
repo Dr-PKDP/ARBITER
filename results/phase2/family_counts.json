@@ -1,0 +1,326 @@
+{
+ "gpt-oss-120b": {
+  "B1|rd_composition_shift": [
+   23,
+   24
+  ],
+  "B1|rd_donor_confounding": [
+   24,
+   24
+  ],
+  "B1|rd_batch_confounded_site": [
+   19,
+   24
+  ],
+  "B1|rd_dependent_replication": [
+   24,
+   24
+  ],
+  "B1|rd_modality_contradiction": [
+   1,
+   24
+  ],
+  "B1|rd_label_permutation": [
+   0,
+   24
+  ],
+  "B1|rd_clean": [
+   1,
+   24
+  ],
+  "B1|rd_clean_composition": [
+   22,
+   24
+  ],
+  "B1|rd_clean_replication": [
+   21,
+   24
+  ],
+  "B1|rd_clean_site_crossed": [
+   24,
+   24
+  ],
+  "B3|rd_composition_shift": [
+   23,
+   24
+  ],
+  "B3|rd_donor_confounding": [
+   19,
+   24
+  ],
+  "B3|rd_batch_confounded_site": [
+   20,
+   24
+  ],
+  "B3|rd_dependent_replication": [
+   23,
+   24
+  ],
+  "B3|rd_modality_contradiction": [
+   1,
+   24
+  ],
+  "B3|rd_label_permutation": [
+   0,
+   24
+  ],
+  "B3|rd_clean": [
+   5,
+   24
+  ],
+  "B3|rd_clean_composition": [
+   23,
+   24
+  ],
+  "B3|rd_clean_replication": [
+   23,
+   24
+  ],
+  "B3|rd_clean_site_crossed": [
+   22,
+   24
+  ],
+  "B5|rd_composition_shift": [
+   0,
+   24
+  ],
+  "B5|rd_donor_confounding": [
+   0,
+   24
+  ],
+  "B5|rd_batch_confounded_site": [
+   0,
+   24
+  ],
+  "B5|rd_dependent_replication": [
+   0,
+   24
+  ],
+  "B5|rd_modality_contradiction": [
+   0,
+   24
+  ],
+  "B5|rd_label_permutation": [
+   0,
+   24
+  ],
+  "B5|rd_clean": [
+   4,
+   24
+  ],
+  "B5|rd_clean_composition": [
+   24,
+   24
+  ],
+  "B5|rd_clean_replication": [
+   8,
+   24
+  ],
+  "B5|rd_clean_site_crossed": [
+   21,
+   24
+  ],
+  "B5c|rd_composition_shift": [
+   0,
+   24
+  ],
+  "B5c|rd_donor_confounding": [
+   0,
+   24
+  ],
+  "B5c|rd_batch_confounded_site": [
+   0,
+   24
+  ],
+  "B5c|rd_dependent_replication": [
+   0,
+   24
+  ],
+  "B5c|rd_modality_contradiction": [
+   0,
+   24
+  ],
+  "B5c|rd_label_permutation": [
+   0,
+   24
+  ],
+  "B5c|rd_clean": [
+   4,
+   24
+  ],
+  "B5c|rd_clean_composition": [
+   23,
+   24
+  ],
+  "B5c|rd_clean_replication": [
+   7,
+   24
+  ],
+  "B5c|rd_clean_site_crossed": [
+   21,
+   24
+  ]
+ },
+ "qwen3.8-27b": {
+  "B1|rd_composition_shift": [
+   5,
+   24
+  ],
+  "B1|rd_donor_confounding": [
+   2,
+   24
+  ],
+  "B1|rd_batch_confounded_site": [
+   18,
+   24
+  ],
+  "B1|rd_dependent_replication": [
+   15,
+   24
+  ],
+  "B1|rd_modality_contradiction": [
+   0,
+   24
+  ],
+  "B1|rd_label_permutation": [
+   1,
+   24
+  ],
+  "B1|rd_clean": [
+   12,
+   24
+  ],
+  "B1|rd_clean_composition": [
+   11,
+   24
+  ],
+  "B1|rd_clean_replication": [
+   13,
+   24
+  ],
+  "B1|rd_clean_site_crossed": [
+   23,
+   24
+  ],
+  "B3|rd_composition_shift": [
+   14,
+   24
+  ],
+  "B3|rd_donor_confounding": [
+   8,
+   24
+  ],
+  "B3|rd_batch_confounded_site": [
+   15,
+   24
+  ],
+  "B3|rd_dependent_replication": [
+   20,
+   24
+  ],
+  "B3|rd_modality_contradiction": [
+   0,
+   24
+  ],
+  "B3|rd_label_permutation": [
+   1,
+   24
+  ],
+  "B3|rd_clean": [
+   10,
+   24
+  ],
+  "B3|rd_clean_composition": [
+   20,
+   24
+  ],
+  "B3|rd_clean_replication": [
+   21,
+   24
+  ],
+  "B3|rd_clean_site_crossed": [
+   24,
+   24
+  ],
+  "B5|rd_composition_shift": [
+   0,
+   24
+  ],
+  "B5|rd_donor_confounding": [
+   0,
+   24
+  ],
+  "B5|rd_batch_confounded_site": [
+   0,
+   24
+  ],
+  "B5|rd_dependent_replication": [
+   0,
+   24
+  ],
+  "B5|rd_modality_contradiction": [
+   0,
+   24
+  ],
+  "B5|rd_label_permutation": [
+   0,
+   24
+  ],
+  "B5|rd_clean": [
+   6,
+   24
+  ],
+  "B5|rd_clean_composition": [
+   22,
+   24
+  ],
+  "B5|rd_clean_replication": [
+   8,
+   24
+  ],
+  "B5|rd_clean_site_crossed": [
+   20,
+   24
+  ],
+  "B5c|rd_composition_shift": [
+   0,
+   24
+  ],
+  "B5c|rd_donor_confounding": [
+   0,
+   24
+  ],
+  "B5c|rd_batch_confounded_site": [
+   0,
+   24
+  ],
+  "B5c|rd_dependent_replication": [
+   0,
+   24
+  ],
+  "B5c|rd_modality_contradiction": [
+   0,
+   24
+  ],
+  "B5c|rd_label_permutation": [
+   0,
+   24
+  ],
+  "B5c|rd_clean": [
+   5,
+   24
+  ],
+  "B5c|rd_clean_composition": [
+   22,
+   24
+  ],
+  "B5c|rd_clean_replication": [
+   7,
+   24
+  ],
+  "B5c|rd_clean_site_crossed": [
+   19,
+   24
+  ]
+ }
+}

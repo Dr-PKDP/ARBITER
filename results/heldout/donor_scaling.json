@@ -1,0 +1,30 @@
+{
+ "8": {
+  "donors_per_arm": 4,
+  "tasks": 24,
+  "unadjusted_p_le_0.05": 21,
+  "stratified_rule_pass": 21,
+  "pass_rate": 0.875
+ },
+ "12": {
+  "donors_per_arm": 6,
+  "tasks": 24,
+  "unadjusted_p_le_0.05": 24,
+  "stratified_rule_pass": 24,
+  "pass_rate": 1.0
+ },
+ "16": {
+  "donors_per_arm": 8,
+  "tasks": 24,
+  "unadjusted_p_le_0.05": 24,
+  "stratified_rule_pass": 24,
+  "pass_rate": 1.0
+ },
+ "24": {
+  "donors_per_arm": 12,
+  "tasks": 24,
+  "unadjusted_p_le_0.05": 24,
+  "stratified_rule_pass": 24,
+  "pass_rate": 1.0
+ }
+}
