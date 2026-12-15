@@ -1,0 +1,6 @@
+rd_clean: 8 tasks, no donor with a negative within-donor effect; contradicted in 0 of 8 at every setting (p<=0.05,0.01,0.001,0.0001 x floor 0,0.02,0.05)
+rd_label_permutation: 8 tasks
+  p<=0.05  floor 0.0: 2 of 8; floor 0.02: 2 of 8; floor 0.05: 1 of 8
+  p<=0.01  floor 0.0: 1 of 8; floor 0.02: 1 of 8; floor 0.05: 0 of 8
+  p<=0.001 and p<=0.0001, all floors: 0 of 8
+record sha256 70f6f004004b1bc53a90928227dc2caae44595ba2f69702621518f5937336b91

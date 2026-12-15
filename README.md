@@ -46,7 +46,7 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `23_build_composition_within.py` to `28_verdict_mix_and_tiers.py` | post hoc analyses: guided baselines B1g and B3g, within-cell-type composition shift, analysts without a language model, verdict mix and tiers |
 | `30_inspect_realdata_object.py` to `35_freeze_phase2.py` | Phase 2 benchmark: inspection of the GSE194122 object, build, state-balance check, specification seal, freeze |
 | `36_run_phase2.sh`, `37_make_phase2_manifest.py`, `40_freeze_phase2_v2.py`, `41_phase2_smoke_seal.py` | Phase 2 run wrapper, run manifest, second freeze, smoke-test seal |
-| `38_phase2_g1_checks.py`, `39_phase2_stub_checks.py`, `42_phase2_exposure_scan.py`, `53_phase2_exposure_scan_extended.py`, `43_phase2_presentation_audit.py`, `44_phase2_oracle_accessibility_report.py` | Phase 2 benchmark checks, exposure scan, presentation audit, oracle report |
+| `38_phase2_g1_checks.py`, `39_phase2_stub_checks.py`, `42_phase2_exposure_scan.py`, `52_phase2_contradiction_sensitivity.py`, `53_phase2_exposure_scan_extended.py`, `43_phase2_presentation_audit.py`, `44_phase2_oracle_accessibility_report.py` | Phase 2 benchmark checks, exposure scan, presentation audit, oracle report |
 | `45_phase2_analysis.py`, `46_phase2_monitor.py`, `47_phase2_references.py`, `48_phase2_attainability.py`, `49_make_pairs.py`, `50_make_exposure_lists.py`, `51_phase2_recompute_framework.py` | Phase 2 analysis, run monitor, reference solutions, attainability, pairing, exposure lists, recomputation of stored framework verdicts |
 
 ## Install and test
