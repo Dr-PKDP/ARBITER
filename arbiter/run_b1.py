@@ -66,7 +66,7 @@ def main(argv=None) -> int:
     tag = a.model if a.system == "B1" else f"{a.model}__{a.system}"
     runs_dir = out / "runs" / tag; runs_dir.mkdir(parents=True, exist_ok=True)
     cfg = AgentConfig(max_turns=a.max_turns)
-    jobs = [(r, s) for r in tasks for s in a.seeds if not (runs_dir / f"{r['task_id']}_s{s}.json").exists()]
+    jobs = [(r, s) for r in tasks for s in a.seeds if not finished(runs_dir / f"{r['task_id']}_s{s}.json")]
     print(f"{len(tasks)} tasks x {len(a.seeds)} seeds = {len(tasks) * len(a.seeds)} runs; {len(jobs)} to do (rest already on disk)")
 
     def one(rec, s):
@@ -94,6 +94,16 @@ def main(argv=None) -> int:
     summarize(runs_dir, {r["task_id"]: r for r in manifest})
     print(f"wall {time.time() - t0:.0f}s")
     return 0
+
+
+def finished(path: Path) -> bool:
+    """A run counts as done when its file exists and did not end on a failed model call."""
+    if not path.exists():
+        return False
+    try:
+        return json.loads(path.read_text()).get("status") != "llm_error"
+    except (OSError, ValueError):
+        return False
 
 
 def summarize(runs_dir: Path, by_id: dict) -> None:

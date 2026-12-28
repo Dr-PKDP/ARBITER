@@ -30,9 +30,12 @@ for SYS in B1 B3; do
   echo; echo "################ $SYS  $(date '+%H:%M:%S')"
   LOG="$OUT/log_sweep_${SYS}_$(date +%Y%m%d_%H%M%S).txt"
   $CLEAN env PYTHONPATH=$CODE $PY "$CODE/scripts/05_run_b1.py" --system $SYS --closed --bench "$KEY" --tasks-dir "$TASKS" --out "$OUT" --model "$MODEL" \
-         --base-url "$URL" --per-family 8 --seeds 1 2 3 --workers "$WORKERS" >> "$LOG" 2>&1
+         --base-url "$URL" --keyfile "$SK" --per-family 8 --seeds 1 2 3 --workers "$WORKERS" >> "$LOG" 2>&1
   RC=$?; tail -14 "$LOG" | cut -c1-200
   [ $RC -eq 0 ] || { echo "!! $SYS FAILED (exit $RC); run the same command again (finished runs are kept)"; exit 1; }
+  RD=$OUT/runs/$MODEL; [ "$SYS" = "B1" ] || RD=$OUT/runs/${MODEL}__$SYS
+  NERR=$($CLEAN $PY -I -c "import json,glob; print(sum(json.load(open(f)).get('status')=='llm_error' for f in glob.glob('$RD/*.json')))")
+  [ "$NERR" = "0" ] || { echo "!! $SYS: $NERR runs ended on a failed model call; nothing is valid yet. Run the same command again after fixing the cause."; exit 1; }
   D="$OUT/runs/$MODEL"; [ "$SYS" = B1 ] || D="${D}__$SYS"
   NF=$(ls "$D" 2>/dev/null | grep -c '\.json$'); echo "   -> $NF run files in $D (expected 240)"
   [ "$NF" -eq 240 ] || { echo "!! $SYS holds $NF run files, not 240; run the same command again"; exit 1; }

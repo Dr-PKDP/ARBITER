@@ -43,3 +43,15 @@ def test_closed_layout_inside_code_root(tmp_path):
         assert res.stdout.strip() == "DENIED", (label, res.stdout, res.stderr[-200:])
     res = _probe(tmp_path, "from arbiter.agent_runtime import load\no = load()\nprint(o.rna.shape[0], len(o.gene_sets), len(o.meta))", tasks / "T000.npz", root, deny)
     assert res.ok and res.stdout.split() == [str(obj.rna.shape[0]), "0", "0"], (res.stdout, res.stderr[-300:])
+
+
+def test_failed_model_calls_are_not_finished_runs(tmp_path):
+    import json
+    from arbiter.run_b1 import finished
+    ok = tmp_path / "a.json"; ok.write_text(json.dumps({"status": "verdict"}))
+    bad = tmp_path / "b.json"; bad.write_text(json.dumps({"status": "llm_error"}))
+    torn = tmp_path / "c.json"; torn.write_text("{")
+    assert finished(ok)
+    assert not finished(bad)
+    assert not finished(torn)
+    assert not finished(tmp_path / "missing.json")
