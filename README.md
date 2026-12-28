@@ -53,6 +53,7 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `56_independent_adjudication.py` | reference verdicts from a joint donor-level model that imports no framework code |
 | `57_phase2_donor_disjoint_program.py`, `59_phase2_build_selection.py` | Phase 2: gene program selected on one cohort's donors only; draws accepted and rejected by the verifiers |
 | `61_prepare_closed_benchmark.py`, `62_access_control_test.py` | closed-runner layout (task files with empty `gene_sets` and `meta` under neutral names, manifest and key in a separate folder) and its access-control test; `05_run_b1.py --closed --bench KEY --tasks-dir TASKS` confines agent code with Landlock; not used in the reported sweeps |
+| `65_prepare_closed_layout.sh`, `65_run_phase2_closed.sh` | closed layout of the second phase (code copy, task folder, manifest folder) and the B1 and B3 sweeps run in it; not used in the reported sweeps |
 | `63_depth_adjusted_controls.py`, `64_replication_transfer_all_draws.py` | Phase 2: depth association and two depth adjustments of the released tasks; transfer of a program selected in one cohort over every candidate draw of the replication family |
 
 ## Install and test
