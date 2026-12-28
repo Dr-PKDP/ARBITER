@@ -32,20 +32,35 @@ HI, LO = fam.STATE_LEVELS
 
 
 def build_module():
-    path = HERE / "31_build_realdata_benchmark.py"
+    name = "31_build_realdata_benchmark.py"
+    path = HERE / name if (HERE / name).exists() else HERE.parent / name
     spec = importlib.util.spec_from_file_location("build31", path)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     return m
 
 
 def draws(build):
-    man = json.loads((Path(build) / "task_manifest.json").read_text())
-    rej = json.loads((Path(build) / "rejected_draws.json").read_text())
-    out = [{"status": "released", "seed": r["seed"], "pair": r["build"]["cell_types"], "id": r["task_id"],
-            "cohorts": (set(map(str, r["build"]["cohort_a_donors"])), set(map(str, r["build"]["cohort_b_donors"])))}
-           for r in man if r["family"] == "rd_clean_replication"]
-    out += [{"status": "rejected", "seed": r["seed"], "pair": r["pair"], "id": f"rejected_{r['task']}_{r['attempt']}", "cohorts": None}
-            for r in rej if r["family"] == "rd_clean_replication" and r.get("pair") and not r.get("error") and "pair_not_state_eligible" not in r.get("failures", [])]
+    """Candidate draws of rd_clean_replication. A released row keeps its seed, cell types and cohorts under 'build'; a rejected row
+    keeps seed and pair at the top level, or, in older logs, only task and attempt, from which the seed is rebuilt as
+    base + 1000 * task + attempt with the base taken from the released rows, and the pair is that of the released task of the same index."""
+    man = [r for r in json.loads((Path(build) / "task_manifest.json").read_text()) if r["family"] == "rd_clean_replication"]
+    rej = [r for r in json.loads((Path(build) / "rejected_draws.json").read_text()) if r["family"] == "rd_clean_replication"]
+    out = [{"status": "released", "seed": int(r["build"]["seed"]), "pair": list(r["build"]["cell_types"]), "id": r["task_id"],
+            "cohorts": (set(map(str, r["build"]["cohort_a_donors"])), set(map(str, r["build"]["cohort_b_donors"])))} for r in man]
+    base = {r["build"]["seed"] - 1000 * r["task_index"] - r["attempt"] for r in man}
+    pair_of = {r["task_index"]: list(r["build"]["cell_types"]) for r in man}
+    for r in rej:
+        if r.get("error") or "pair_not_state_eligible" in r.get("failures", []):
+            continue
+        seed = r.get("seed")
+        if seed is None:
+            if len(base) != 1:
+                raise SystemExit("rejected draws carry no seed and the base seed cannot be rebuilt from the released rows")
+            seed = next(iter(base)) + 1000 * r["task"] + r["attempt"]
+        pair = r.get("pair") or pair_of.get(r["task"])
+        if pair is None:
+            raise SystemExit(f"rejected draw {r['task']}/{r['attempt']} has no cell-type pair")
+        out.append({"status": "rejected", "seed": int(seed), "pair": list(pair), "id": f"rejected_{r['task']}_{r['attempt']}", "cohorts": None})
     return out
 
 
