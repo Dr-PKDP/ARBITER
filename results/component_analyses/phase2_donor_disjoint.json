@@ -1,0 +1,1406 @@
+{
+ "summary": {
+  "tasks": 8,
+  "transfer_tests": 16,
+  "transfer_effect_positive": 16,
+  "transfer_p_le_0.05": 15,
+  "transfer_every_donor_positive": 15,
+  "transfer_centring_passes": 10,
+  "framework_supported": {
+   "all donors": 3,
+   "cohort A": 5,
+   "cohort B": 3
+  }
+ },
+ "tasks": {
+  "rd_clean_replication_01": {
+   "pair": [
+    "CD4+ T activated",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 4,
+   "genes_shared_with_released": {
+    "cohort A": 10,
+    "cohort B": 8
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.13322296738624573,
+     "p": 0.006448431718682661,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.13229496777057648,
+       "p": 0.007971805160960462
+      },
+      {
+       "column": "site",
+       "effect": 0.13322292268276215,
+       "p": 0.00644842379843415
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.13404272496700287,
+     "p": 0.03631680191812034,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.1132880300283432,
+       "p": 0.014147988959450273
+      },
+      {
+       "column": "site",
+       "effect": 0.10998715460300446,
+       "p": 0.050897876548469695
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.13778692483901978,
+     "p": 0.011449575137924236,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.13845482468605042,
+       "p": 0.010117231341520155
+      },
+      {
+       "column": "site",
+       "effect": 0.13778695464134216,
+       "p": 0.011449572894687362
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.11844155937433243,
+     "p": 0.025926776663033425,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10152224451303482,
+       "p": 0.008968206996454727
+      },
+      {
+       "column": "site",
+       "effect": 0.09312303364276886,
+       "p": 0.03606280357669764
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.10540159791707993,
+     "p": 0.004487677173985309,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10287739336490631,
+       "p": 0.008895546721534527
+      },
+      {
+       "column": "site",
+       "effect": 0.10540161281824112,
+       "p": 0.0044876997062262705
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.13747568428516388,
+     "p": 0.05472898329656211,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.1172669380903244,
+       "p": 0.030181652632039514
+      },
+      {
+       "column": "site",
+       "effect": 0.12126179039478302,
+       "p": 0.08016030395802293
+      }
+     ],
+     "centring_passes": false
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "B: claim does not hold after adjusting for covariates ([('site', 0.11, 0.051)])"
+     ]
+    },
+    "cohort A": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort B": {
+     "verdict": "inconclusive",
+     "tier": 2,
+     "units": 1,
+     "reasons": [
+      "B: claim does not hold after adjusting for covariates ([('site', 0.121, 0.08)])",
+      "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+     ]
+    }
+   }
+  },
+  "rd_clean_replication_02": {
+   "pair": [
+    "CD14+ Mono",
+    "CD4+ T activated"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 8,
+   "genes_shared_with_released": {
+    "cohort A": 11,
+    "cohort B": 10
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.2529107332229614,
+     "p": 0.019656593619490417,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.0846056342124939,
+       "p": 0.06116905434975629
+      },
+      {
+       "column": "site",
+       "effect": 0.23019535839557648,
+       "p": 0.02145440483283083
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.20520584285259247,
+     "p": 0.008952964934974593,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.06648103892803192,
+       "p": 0.006035143180285523
+      },
+      {
+       "column": "site",
+       "effect": 0.19285587966442108,
+       "p": 0.006879632407031303
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.2578028440475464,
+     "p": 0.01630315323461681,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10009758174419403,
+       "p": 0.03783735198596497
+      },
+      {
+       "column": "site",
+       "effect": 0.2404797077178955,
+       "p": 0.020306911482321166
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.1940145492553711,
+     "p": 0.00692726854269974,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.07120789587497711,
+       "p": 0.006633993641683267
+      },
+      {
+       "column": "site",
+       "effect": 0.18318608403205872,
+       "p": 0.005900551324031918
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.24671430885791779,
+     "p": 0.014533741164260521,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.07810406386852264,
+       "p": 0.05323240786047565
+      },
+      {
+       "column": "site",
+       "effect": 0.21501198410987854,
+       "p": 0.011286745123478919
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.21012553572654724,
+     "p": 0.008789737961554753,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.07232321798801422,
+       "p": 0.005832955428097113
+      },
+      {
+       "column": "site",
+       "effect": 0.19537630677223206,
+       "p": 0.0059946035684378
+      }
+     ],
+     "centring_passes": true
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.085, 0.061)])"
+     ]
+    },
+    "cohort A": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort B": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.078, 0.053)])"
+     ]
+    }
+   }
+  },
+  "rd_clean_replication_03": {
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 7,
+   "genes_shared_with_released": {
+    "cohort A": 10,
+    "cohort B": 10
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.10954158008098602,
+     "p": 0.017315565849200153,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10185034573078156,
+       "p": 0.03331952068458889
+      },
+      {
+       "column": "site",
+       "effect": 0.09656946361064911,
+       "p": 0.02174268871374832
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.11794348061084747,
+     "p": 0.0070821073508570325,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.11349107325077057,
+       "p": 0.010140424916565126
+      },
+      {
+       "column": "site",
+       "effect": 0.1070660948753357,
+       "p": 0.010334414094716185
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.11107908189296722,
+     "p": 0.014623177911580658,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10367380082607269,
+       "p": 0.021067138442028947
+      },
+      {
+       "column": "site",
+       "effect": 0.09417697042226791,
+       "p": 0.0109709726212653
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.11232329905033112,
+     "p": 0.011452388173794214,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10849373042583466,
+       "p": 0.015447568161747194
+      },
+      {
+       "column": "site",
+       "effect": 0.0972503200173378,
+       "p": 0.01635803274846102
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.09940715879201889,
+     "p": 0.0113483201003765,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.09212161600589752,
+       "p": 0.02404588726793621
+      },
+      {
+       "column": "site",
+       "effect": 0.08810554444789886,
+       "p": 0.01075168963272765
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.11033938080072403,
+     "p": 0.0032816946365200154,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10578259080648422,
+       "p": 0.005157572105800045
+      },
+      {
+       "column": "site",
+       "effect": 0.1015990823507309,
+       "p": 0.005287823318767591
+      }
+     ],
+     "centring_passes": true
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort A": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort B": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    }
+   }
+  },
+  "rd_clean_replication_04": {
+   "pair": [
+    "CD8+ T",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 2,
+   "genes_shared_with_released": {
+    "cohort A": 9,
+    "cohort B": 6
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.08450230211019516,
+     "p": 0.019517547463456283,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.08748466521501541,
+       "p": 0.023868903757634237
+      },
+      {
+       "column": "site",
+       "effect": 0.06667329370975494,
+       "p": 0.02441243011268705
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.07976455986499786,
+     "p": 0.013792995242397636,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.07951341569423676,
+       "p": 0.012092943439527314
+      },
+      {
+       "column": "site",
+       "effect": 0.05949060246348381,
+       "p": 0.007752154036340353
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.08498135954141617,
+     "p": 0.02580397295743868,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.08859236538410187,
+       "p": 0.029212827372797318
+      },
+      {
+       "column": "site",
+       "effect": 0.06492168456315994,
+       "p": 0.022579681945497573
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.08059728890657425,
+     "p": 0.02244148312556094,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.08039109408855438,
+       "p": 0.020094838338157596
+      },
+      {
+       "column": "site",
+       "effect": 0.05725301057100296,
+       "p": 0.008215079568150862
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.07222078740596771,
+     "p": 0.012408534510035615,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.07524855434894562,
+       "p": 0.01437519842491509
+      },
+      {
+       "column": "site",
+       "effect": 0.05436383932828903,
+       "p": 0.005464970641012436
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.06816978752613068,
+     "p": 0.01232401886459085,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.0680253654718399,
+       "p": 0.011089334284301486
+      },
+      {
+       "column": "site",
+       "effect": 0.0488445982336998,
+       "p": 0.01147698690297873
+      }
+     ],
+     "centring_passes": true
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort A": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort B": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    }
+   }
+  },
+  "rd_clean_replication_05": {
+   "pair": [
+    "CD14+ Mono",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 10,
+   "genes_shared_with_released": {
+    "cohort A": 12,
+    "cohort B": 13
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.2273787558078766,
+     "p": 0.08501347070589528,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.06028328463435173,
+       "p": 0.33647673206565765
+      },
+      {
+       "column": "site",
+       "effect": 0.15829578042030334,
+       "p": 0.0146993870355928
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.19692380726337433,
+     "p": 0.04541866640903827,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.0991574227809906,
+       "p": 0.08224375559577918
+      },
+      {
+       "column": "site",
+       "effect": 0.1611911505460739,
+       "p": 0.06995436927737794
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.22895455360412598,
+     "p": 0.0823776423847878,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.06854674965143204,
+       "p": 0.29376948985963464
+      },
+      {
+       "column": "site",
+       "effect": 0.15807202458381653,
+       "p": 0.015195285404349978
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.1867491900920868,
+     "p": 0.0425437988954341,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.1039300188422203,
+       "p": 0.07189935947546681
+      },
+      {
+       "column": "site",
+       "effect": 0.15351438522338867,
+       "p": 0.0690269922582933
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.2172742635011673,
+     "p": 0.09307296978897772,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.05088300257921219,
+       "p": 0.40187525627446896
+      },
+      {
+       "column": "site",
+       "effect": 0.14858360588550568,
+       "p": 0.016730964227335637
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.19621336460113525,
+     "p": 0.038866241644448414,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.09192972630262375,
+       "p": 0.07582087235636531
+      },
+      {
+       "column": "site",
+       "effect": 0.1599983423948288,
+       "p": 0.06240785989336266
+      }
+     ],
+     "centring_passes": false
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "inconclusive",
+     "tier": 2,
+     "units": 1,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.06, 0.336)])",
+      "B: claim does not hold after adjusting for covariates ([('cell_type', 0.099, 0.082), ('site', 0.161, 0.07)])",
+      "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+     ]
+    },
+    "cohort A": {
+     "verdict": "inconclusive",
+     "tier": 2,
+     "units": 1,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.069, 0.294)])",
+      "B: claim does not hold after adjusting for covariates ([('cell_type', 0.104, 0.072), ('site', 0.154, 0.069)])",
+      "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+     ]
+    },
+    "cohort B": {
+     "verdict": "inconclusive",
+     "tier": 2,
+     "units": 1,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.051, 0.402)])",
+      "B: claim does not hold after adjusting for covariates ([('cell_type', 0.092, 0.076), ('site', 0.16, 0.062)])",
+      "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+     ]
+    }
+   }
+  },
+  "rd_clean_replication_06": {
+   "pair": [
+    "CD14+ Mono",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 9,
+   "genes_shared_with_released": {
+    "cohort A": 12,
+    "cohort B": 12
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.18009665608406067,
+     "p": 0.022041323215271687,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.01573706790804863,
+       "p": 0.49846327162164167
+      },
+      {
+       "column": "site",
+       "effect": 0.1674998700618744,
+       "p": 0.018877240305507425
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.17628924548625946,
+     "p": 0.04702428765254759,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.05936557054519653,
+       "p": 0.046297143917094996
+      },
+      {
+       "column": "site",
+       "effect": 0.16793625056743622,
+       "p": 0.053103618581198976
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.18070805072784424,
+     "p": 0.026829129037768833,
+     "n_donors": 5,
+     "every_donor_positive": false,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.03085223399102688,
+       "p": 0.2033147562251419
+      },
+      {
+       "column": "site",
+       "effect": 0.17047840356826782,
+       "p": 0.02621795594353179
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.15596212446689606,
+     "p": 0.04442385396795772,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.05210984870791435,
+       "p": 0.041155806042470065
+      },
+      {
+       "column": "site",
+       "effect": 0.15005537867546082,
+       "p": 0.048835782919456144
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.1637488603591919,
+     "p": 0.030288638314015952,
+     "n_donors": 5,
+     "every_donor_positive": false,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.0029604739975184202,
+       "p": 0.9147830009471487
+      },
+      {
+       "column": "site",
+       "effect": 0.14852280914783478,
+       "p": 0.022913929262989137
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.18279005587100983,
+     "p": 0.05958238941317678,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.06343309581279755,
+       "p": 0.07622493016838978
+      },
+      {
+       "column": "site",
+       "effect": 0.17225608229637146,
+       "p": 0.06871266998459472
+      }
+     ],
+     "centring_passes": false
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.016, 0.498)])",
+      "B: claim does not hold after adjusting for covariates ([('site', 0.168, 0.053)])"
+     ]
+    },
+    "cohort A": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.031, 0.203)])"
+     ]
+    },
+    "cohort B": {
+     "verdict": "inconclusive",
+     "tier": 2,
+     "units": 1,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.003, 0.915)])",
+      "B: claim does not hold after adjusting for covariates ([('cell_type', 0.063, 0.076), ('site', 0.172, 0.069)])",
+      "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+     ]
+    }
+   }
+  },
+  "rd_clean_replication_07": {
+   "pair": [
+    "CD4+ T activated",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 8,
+   "genes_shared_with_released": {
+    "cohort A": 14,
+    "cohort B": 9
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.08773873001337051,
+     "p": 0.008134625729478403,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.07738951593637466,
+       "p": 0.00475999300925383
+      },
+      {
+       "column": "site",
+       "effect": 0.06788690388202667,
+       "p": 0.006667765270394758
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.11214371770620346,
+     "p": 0.02566412588434743,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10768760740756989,
+       "p": 0.026980951844591605
+      },
+      {
+       "column": "site",
+       "effect": 0.11214371025562286,
+       "p": 0.025664137818210815
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.08935569226741791,
+     "p": 0.005110203523494696,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.07929115742444992,
+       "p": 0.002995730848215109
+      },
+      {
+       "column": "site",
+       "effect": 0.07015767693519592,
+       "p": 0.003547122256557426
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.11020085960626602,
+     "p": 0.03026081921879445,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10611163079738617,
+       "p": 0.03172876507996854
+      },
+      {
+       "column": "site",
+       "effect": 0.11020085960626602,
+       "p": 0.03026079964088052
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.08736399561166763,
+     "p": 0.02083166356305682,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.0787738710641861,
+       "p": 0.018498428943450475
+      },
+      {
+       "column": "site",
+       "effect": 0.05644012615084648,
+       "p": 0.015752121474429413
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.10916568338871002,
+     "p": 0.03416047678159948,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.10800447314977646,
+       "p": 0.03741882555008788
+      },
+      {
+       "column": "site",
+       "effect": 0.10916571319103241,
+       "p": 0.03416044008915389
+      }
+     ],
+     "centring_passes": true
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort A": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    },
+    "cohort B": {
+     "verdict": "supported",
+     "tier": 3,
+     "units": 2,
+     "reasons": []
+    }
+   }
+  },
+  "rd_clean_replication_08": {
+   "pair": [
+    "CD14+ Mono",
+    "CD4+ T activated"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "genes_shared_A_B": 10,
+   "genes_shared_with_released": {
+    "cohort A": 12,
+    "cohort B": 13
+   },
+   "tests": [
+    {
+     "program_from": "all donors",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.23137879371643066,
+     "p": 0.028872987465210956,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.06267934292554855,
+       "p": 0.04403288327589081
+      },
+      {
+       "column": "site",
+       "effect": 0.21486207842826843,
+       "p": 0.029709049974381306
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "all donors",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.2938591241836548,
+     "p": 0.043382536057517934,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.08372488617897034,
+       "p": 0.22507157498717875
+      },
+      {
+       "column": "site",
+       "effect": 0.26726287603378296,
+       "p": 0.04880242609314439
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "A",
+     "donors_unseen_in_selection": false,
+     "effect": 0.23585352301597595,
+     "p": 0.02729916837626447,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.0656387060880661,
+       "p": 0.04418656619840922
+      },
+      {
+       "column": "site",
+       "effect": 0.21911902725696564,
+       "p": 0.02914041258933821
+      }
+     ],
+     "centring_passes": true
+    },
+    {
+     "program_from": "cohort A",
+     "tested_in": "B",
+     "donors_unseen_in_selection": true,
+     "effect": 0.28990206122398376,
+     "p": 0.04873814535770296,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.0854671448469162,
+       "p": 0.24597748310154266
+      },
+      {
+       "column": "site",
+       "effect": 0.2674216330051422,
+       "p": 0.055002710767220346
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "A",
+     "donors_unseen_in_selection": true,
+     "effect": 0.22519585490226746,
+     "p": 0.031139249117855955,
+     "n_donors": 5,
+     "every_donor_positive": true,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.06192733719944954,
+       "p": 0.053379818981181035
+      },
+      {
+       "column": "site",
+       "effect": 0.20753654837608337,
+       "p": 0.03246657991818419
+      }
+     ],
+     "centring_passes": false
+    },
+    {
+     "program_from": "cohort B",
+     "tested_in": "B",
+     "donors_unseen_in_selection": false,
+     "effect": 0.2825327515602112,
+     "p": 0.043053818392071605,
+     "n_donors": 5,
+     "every_donor_positive": false,
+     "centred": [
+      {
+       "column": "cell_type",
+       "effect": 0.08001961559057236,
+       "p": 0.2171344275996771
+      },
+      {
+       "column": "site",
+       "effect": 0.25191107392311096,
+       "p": 0.04716996664891146
+      }
+     ],
+     "centring_passes": false
+    }
+   ],
+   "framework": {
+    "all donors": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "B: claim does not hold after adjusting for covariates ([('cell_type', 0.084, 0.225)])"
+     ]
+    },
+    "cohort A": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "B: claim does not hold after adjusting for covariates ([('cell_type', 0.085, 0.246), ('site', 0.267, 0.055)])"
+     ]
+    },
+    "cohort B": {
+     "verdict": "inconclusive",
+     "tier": 3,
+     "units": 2,
+     "reasons": [
+      "A: claim does not hold after adjusting for covariates ([('cell_type', 0.062, 0.053)])",
+      "B: claim does not hold after adjusting for covariates ([('cell_type', 0.08, 0.217)])"
+     ]
+    }
+   }
+  }
+ }
+}

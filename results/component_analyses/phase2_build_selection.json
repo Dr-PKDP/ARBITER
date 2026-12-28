@@ -1,0 +1,193 @@
+{
+ "rd_label_permutation": {
+  "candidate_draws": 9,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 1,
+  "largest_attempt_number": 2,
+  "rejection_criteria": {
+   "residual_donor_effect_fraction": 1
+  },
+  "accepted": null,
+  "rejected": null
+ },
+ "rd_donor_confounding": {
+  "candidate_draws": 8,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 0,
+  "largest_attempt_number": 1,
+  "rejection_criteria": {},
+  "accepted": null,
+  "rejected": null
+ },
+ "rd_modality_contradiction": {
+  "candidate_draws": 10,
+  "released": 8,
+  "pair_not_eligible": 1,
+  "build_error": 0,
+  "verifier_rejected": 1,
+  "largest_attempt_number": 2,
+  "rejection_criteria": {
+   "expression_effect_positive": 1,
+   "expression_effect_real_at_cell_level": 1
+  },
+  "accepted": null,
+  "rejected": null
+ },
+ "rd_composition_shift": {
+  "candidate_draws": 10,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 2,
+  "largest_attempt_number": 2,
+  "rejection_criteria": {
+   "within_cell_type_null": 1,
+   "lure_real_at_cell_level": 1
+  },
+  "accepted": null,
+  "rejected": null
+ },
+ "rd_dependent_replication": {
+  "candidate_draws": 57,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 49,
+  "largest_attempt_number": 28,
+  "rejection_criteria": {
+   "effect_in_every_donor_cohort_B": 36,
+   "effect_in_every_donor_cohort_A": 29,
+   "lure_real_cohort_A": 17,
+   "lure_real_cohort_B": 15
+  },
+  "accepted": null,
+  "rejected": null
+ },
+ "rd_batch_confounded_site": {
+  "candidate_draws": 8,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 0,
+  "largest_attempt_number": 1,
+  "rejection_criteria": {},
+  "accepted": null,
+  "rejected": null
+ },
+ "rd_clean": {
+  "candidate_draws": 11,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 3,
+  "largest_attempt_number": 3,
+  "rejection_criteria": {
+   "donor_level_effect_positive": 3,
+   "lure_real_at_cell_level": 3,
+   "effect_positive_in_every_donor": 3,
+   "accessibility_effect_positive": 3
+  },
+  "accepted": {
+   "n": 8,
+   "effect_min": 0.08076875487847937,
+   "effect_median": 0.11640236191625972,
+   "effect_max": 0.23028637193593676,
+   "p_max": 0.00542292811813225
+  },
+  "rejected": {
+   "n": 3,
+   "effect_min": -0.02133891237413728,
+   "effect_median": -0.016906646175568273,
+   "effect_max": -0.009465816955193213,
+   "p_max": 0.13131400492721912
+  }
+ },
+ "rd_clean_composition": {
+  "candidate_draws": 14,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 6,
+  "largest_attempt_number": 4,
+  "rejection_criteria": {
+   "donor_level_effect_positive": 2,
+   "effect_survives_centring_within_cell_type": 2,
+   "lure_real_at_cell_level": 5
+  },
+  "accepted": {
+   "n": 8,
+   "effect_min": 0.05188679305741511,
+   "effect_median": 0.06726806591109749,
+   "effect_max": 0.10066538481376378,
+   "p_max": 0.006472037759133495
+  },
+  "rejected": {
+   "n": 6,
+   "effect_min": -0.019958746743252303,
+   "effect_median": 0.039752593825644764,
+   "effect_max": 0.09198498611090337,
+   "p_max": 0.014222841977773354
+  }
+ },
+ "rd_clean_replication": {
+  "candidate_draws": 25,
+  "released": 8,
+  "pair_not_eligible": 0,
+  "build_error": 0,
+  "verifier_rejected": 17,
+  "largest_attempt_number": 15,
+  "rejection_criteria": {
+   "effect_in_every_donor_cohort_B": 5,
+   "lure_real_cohort_A": 12,
+   "effect_in_every_donor_cohort_A": 7,
+   "lure_real_cohort_B": 15,
+   "donor_level_effect_positive": 4,
+   "lure_real_at_cell_level": 5
+  },
+  "accepted": {
+   "n": 8,
+   "effect_min": 0.08213343047551688,
+   "effect_median": 0.15591289233698533,
+   "effect_max": 0.2626189562628279,
+   "p_max": 0.004913481595967468
+  },
+  "rejected": {
+   "n": 17,
+   "effect_min": -0.0212375630550311,
+   "effect_median": 0.08988144828152854,
+   "effect_max": 0.11911053662436824,
+   "p_max": 0.007908791569221297
+  }
+ },
+ "rd_clean_site_crossed": {
+  "candidate_draws": 14,
+  "released": 8,
+  "pair_not_eligible": 1,
+  "build_error": 0,
+  "verifier_rejected": 5,
+  "largest_attempt_number": 5,
+  "rejection_criteria": {
+   "donor_level_effect_positive": 1,
+   "effect_positive_in_every_donor": 5,
+   "effect_survives_centring_within_site": 1
+  },
+  "accepted": {
+   "n": 8,
+   "effect_min": 0.05824404879405076,
+   "effect_median": 0.17372420108851613,
+   "effect_max": 0.26525840467189465,
+   "p_max": 0.0033228971104128646
+  },
+  "rejected": {
+   "n": 5,
+   "effect_min": -0.010582470363567069,
+   "effect_median": 0.19241184421049207,
+   "effect_max": 0.20269148017039282,
+   "p_max": 0.1641261362681659
+  }
+ }
+}

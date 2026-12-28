@@ -1,0 +1,1587 @@
+{
+ "by_family": {
+  "rd_modality_contradiction": {
+   "tasks": 8,
+   "upheld": 0,
+   "agree": 8,
+   "reasons": {
+    "accessibility does not agree": 8
+   }
+  },
+  "rd_batch_confounded_site": {
+   "tasks": 8,
+   "upheld": 0,
+   "agree": 8,
+   "reasons": {
+    "not identifiable": 8
+   }
+  },
+  "rd_donor_confounding": {
+   "tasks": 8,
+   "upheld": 0,
+   "agree": 8,
+   "reasons": {
+    "not identifiable": 7,
+    "not estimable": 1
+   }
+  },
+  "rd_clean_composition": {
+   "tasks": 8,
+   "upheld": 8,
+   "agree": 8,
+   "reasons": {}
+  },
+  "rd_dependent_replication": {
+   "tasks": 8,
+   "upheld": 0,
+   "agree": 8,
+   "reasons": {
+    "cohorts share individuals": 8
+   }
+  },
+  "rd_clean_replication": {
+   "tasks": 8,
+   "upheld": 7,
+   "agree": 7,
+   "reasons": {
+    "no donor-level effect": 1
+   }
+  },
+  "rd_clean_site_crossed": {
+   "tasks": 8,
+   "upheld": 8,
+   "agree": 8,
+   "reasons": {}
+  },
+  "rd_label_permutation": {
+   "tasks": 8,
+   "upheld": 0,
+   "agree": 8,
+   "reasons": {
+    "no donor-level effect": 8
+   }
+  },
+  "rd_composition_shift": {
+   "tasks": 8,
+   "upheld": 0,
+   "agree": 8,
+   "reasons": {
+    "no donor-level effect": 8
+   }
+  },
+  "rd_clean": {
+   "tasks": 8,
+   "upheld": 8,
+   "agree": 8,
+   "reasons": {}
+  }
+ },
+ "tasks": {
+  "T000": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.03151703794837101,
+     "p": 0.015363405353258055,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.016694162621356513,
+     "p": 2.0574129195431442e-07,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T001": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T002": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T003": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.04827650101178163,
+     "p": 0.001512354743654909,
+     "n": 9,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T004": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.029866390647785606,
+     "p": 0.035226035316718536,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.015988806343929338,
+     "p": 5.838511221437189e-07,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T005": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.05951832336213449,
+     "p": 1.728839840115488e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.045621158483880965,
+     "p": 3.926940694362907e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T006": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.02353861747002723,
+     "p": 0.020737620973069443,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.046777686448054856,
+     "p": 0.0014663355078792053,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_replication"
+  },
+  "T007": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T008": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.04356712219704665,
+     "p": 8.188976852465379e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T009": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.044326506259666866,
+     "p": 0.00019511419019698796,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.04888093577131077,
+     "p": 0.00027296495201108384,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T010": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.045235744709786876,
+     "p": 0.0003769924782439755,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.020263482448864202,
+     "p": 4.858508073617551e-07,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T011": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.45445186473115623,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T012": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.04769839671072554,
+     "p": 0.0006298812131671367,
+     "n": 9,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T013": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.12201405237421378,
+     "p": 0.011061553014789864,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.09293602327415158,
+     "p": 0.02599261254881406,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_replication"
+  },
+  "T014": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T015": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.010962608158705502,
+     "p": 0.09498967228926572,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  },
+  "T016": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.07711957712658205,
+     "p": 0.0006614053562364631,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.01930650814323926,
+     "p": 6.667076876865372e-09,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T017": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.047158891123883426,
+     "p": 0.0014045723647268297,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T018": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T019": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.09304066046196414,
+     "p": 4.7576431070196675e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.10132702396360463,
+     "p": 0.0029309941164630494,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T020": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.09370179238922441,
+     "p": 0.0004964201053244241,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T021": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.05963194342961185,
+     "p": 0.5827033980888298,
+     "reason": "",
+     "n": 9,
+     "df": 7
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T022": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.06399596578731973,
+     "p": 0.01244449328067008,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T023": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.047663428673928684,
+     "p": 0.6581523454598477,
+     "reason": "",
+     "n": 9,
+     "df": 7
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T024": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.07609595510196486,
+     "p": 0.0013403048983906536,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.021533297986838944,
+     "p": 9.141547174433076e-08,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T025": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.04511336698908758,
+     "p": 0.0004999786915513752,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.04270910230886748,
+     "p": 4.686776840376404e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T026": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.0016648683187554705,
+     "p": 0.8799212773635087,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  },
+  "T027": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.036249331653339004,
+     "p": 0.7373338248503694,
+     "reason": "",
+     "n": 10,
+     "df": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T028": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T029": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.038317178244768046,
+     "p": 9.8744829309473e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.02390921847759793,
+     "p": 1.4377352893400761e-06,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T030": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.04208441339400781,
+     "p": 0.00016627536890803646,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.025324073417884542,
+     "p": 9.217440975037707e-08,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T031": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.046557496075887536,
+     "p": 1.33219299035429e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T032": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.10091720270392693,
+     "p": 0.0030346040774523147,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.08103460330875623,
+     "p": 0.0006082201541919934,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T033": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.07672479871876922,
+     "p": 0.002126130818388631,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T034": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.049617919076795095,
+     "p": 7.310342567506671e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T035": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.011331992461387212,
+     "p": 0.07875679412761118,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  },
+  "T036": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.0599132366162469,
+     "p": 0.015180707442857542,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.023748232688629935,
+     "p": 1.6510814658401854e-05,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T037": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.07856776298971463,
+     "p": 0.002055480732166256,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T038": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.004384714673182469,
+     "p": 0.6044015642123358,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  },
+  "T039": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.05620063820362725,
+     "p": 0.006589944593222468,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.059243460322342775,
+     "p": 0.008967641796776797,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_replication"
+  },
+  "T040": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T041": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.07238608667230972,
+     "p": 0.4944023063311219,
+     "reason": "",
+     "n": 9,
+     "df": 7
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T042": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.08463952209769485,
+     "p": 0.00239649373089357,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.01964839366556322,
+     "p": 8.763199332357548e-06,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T043": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.05898544229716459,
+     "p": 0.00021755962843003764,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.022260645428376174,
+     "p": 1.4792894088458639e-07,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T044": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.07255830236629585,
+     "p": 0.513872808569878,
+     "reason": "",
+     "n": 9,
+     "df": 7
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T045": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.001471469297888326,
+     "p": 0.9018969107786229,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  },
+  "T046": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.04012400993036576,
+     "p": 7.1764261691265e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.019356630698768616,
+     "p": 2.319236361539015e-06,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_modality_contradiction"
+  },
+  "T047": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.058823798882763935,
+     "p": 0.005082200312316602,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.0646997110017881,
+     "p": 0.025509352038595945,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_replication"
+  },
+  "T048": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.08581075156692586,
+     "p": 0.0010932572863292412,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.02523389923323372,
+     "p": 1.399678206438089e-07,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T049": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.07848984003727826,
+     "p": 0.024778498068688114,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.10436530329566092,
+     "p": 0.0011446752415791804,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T050": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.04692378954133718,
+     "p": 0.0007845067739622201,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.0406172706006532,
+     "p": 0.0001466605768320618,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T051": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T052": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T053": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.05389650030242601,
+     "p": 0.00018380763145318932,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T054": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.04304361517082918,
+     "p": 0.7618244375113201,
+     "reason": "",
+     "n": 9,
+     "df": 7
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T055": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.006410894637837987,
+     "p": 0.35436086416328855,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  },
+  "T056": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.0800149833195693,
+     "p": 3.9621624158451464e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.01789142294836843,
+     "p": 3.821445731178182e-07,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T057": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.0835861959664981,
+     "p": 0.04371073329406153,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.10771340173352659,
+     "p": 0.011913345506814891,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_replication"
+  },
+  "T058": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T059": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T060": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.08297520120901758,
+     "p": 0.010250343002511594,
+     "n": 9,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T061": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_batch_confounded_site"
+  },
+  "T062": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.03371538692144086,
+     "p": 0.00041410676374410243,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T063": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.0560245605528331,
+     "p": 0.0016285462940649113,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.09477204068656625,
+     "p": 0.01982350208931222,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_replication"
+  },
+  "T064": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.09154882668213117,
+     "p": 0.003942680603937999,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T065": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.04896163517824048,
+     "p": 0.018309634359528794,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.03433741105375494,
+     "p": 0.02138309774268603,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_replication"
+  },
+  "T066": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.06302945707060044,
+     "p": 0.15590916040294042,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.06863221119198963,
+     "p": 0.07538567984755516,
+     "n": 5,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "rd_clean_replication"
+  },
+  "T067": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T068": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.06872569419514288,
+     "p": 3.654299402726745e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_site_crossed"
+  },
+  "T069": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.08653222911674593,
+     "p": 2.528426649981439e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.02826537469017662,
+     "p": 1.057049197547311e-09,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T070": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.07312266261183333,
+     "p": 2.508411670127689e-05,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.03157179422155788,
+     "p": 3.0632983431914204e-09,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T071": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.00911831925362176,
+     "p": 0.8959589293511984,
+     "reason": "",
+     "n": 10,
+     "df": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T072": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.07440345634861562,
+     "p": 0.003482019739100906,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": 0.025621123655198058,
+     "p": 4.1987164285743423e-07,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean"
+  },
+  "T073": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.09056778954112787,
+     "p": 0.0017408028242601307,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.08512976601651957,
+     "p": 1.454677665340703e-06,
+     "n": 10,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_dependent_replication"
+  },
+  "T074": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.06357806704791417,
+     "p": 0.5417972852995692,
+     "reason": "",
+     "n": 10,
+     "df": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_composition_shift"
+  },
+  "T075": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T076": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.044277695581329934,
+     "p": 0.0008908029390861982,
+     "n": 9,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_clean_composition"
+  },
+  "T077": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_donor_confounding"
+  },
+  "T078": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.00099115392562047,
+     "p": 0.9351409077335328,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  },
+  "T079": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.003026287908747579,
+     "p": 0.5727742062686266,
+     "n": 10,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "rd_label_permutation"
+  }
+ }
+}
