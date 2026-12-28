@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import collections
 import json
+import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -33,13 +34,28 @@ def main(argv=None) -> int:
     ap.add_argument("--temperature", type=float, default=DEFAULT_TEMPERATURE)
     ap.add_argument("--deny", nargs="*", default=["/data"], help="roots agent code may not read (unless allowed below)")
     ap.add_argument("--allow", nargs="*", default=[])
+    ap.add_argument("--tasks-dir", help="directory holding the task files the agents open; default --bench. With --closed this is the only task folder agent code can see")
+    ap.add_argument("--closed", action="store_true",
+                    help="confine agent code with Landlock to the interpreter, the arbiter package, its working folder and its own task file; "
+                         "the benchmark manifest and everything else stay unreadable; refuses to start if Landlock is unavailable")
     a = ap.parse_args(argv)
 
     bench, out = Path(a.bench).resolve(), Path(a.out).resolve()
     key = Path(a.keyfile).read_text().strip() if Path(a.keyfile).exists() else "none"
     project_root = str(Path(__file__).resolve().parent.parent)
     print(f"code root: {project_root}")                 # provenance: which copy of the package produced these runs
-    allow = [sys.prefix, sys.base_prefix, project_root, str(bench)] + a.allow
+    tasks_dir = Path(a.tasks_dir).resolve() if a.tasks_dir else bench
+    if a.closed:
+        from . import landlock
+        if landlock.abi_version() < 1:
+            raise SystemExit("--closed needs Landlock (Linux 5.13 or later, `landlock` in /sys/kernel/security/lsm); nothing was run")
+        if bench == tasks_dir or tasks_dir in bench.parents or bench in tasks_dir.parents:
+            raise SystemExit("--closed needs the manifest folder (--bench) and the task folder (--tasks-dir) to be separate, neither inside the other")
+        os.environ["ARBITER_CONFINE"] = "landlock"
+        allow = [sys.prefix, sys.base_prefix, str(Path(project_root) / "arbiter")] + a.allow
+        a.deny = [*a.deny, str(bench), str(Path(project_root) / "scripts")]
+    else:
+        allow = [sys.prefix, sys.base_prefix, project_root, str(bench)] + a.allow
     manifest = json.loads((bench / "manifest.json").read_text())
     seen = collections.Counter(); tasks = []
     for rec in manifest:
@@ -56,7 +72,7 @@ def main(argv=None) -> int:
     def one(rec, s):
         llm = LLMClient(a.base_url, key, a.model, max_tokens=a.max_tokens, temperature=a.temperature,
                         trace_path=str(out / "traces" / f"{tag}.jsonl"))
-        args = (llm, rec["task_id"], str(bench / f"{rec['task_id']}.npz"), rec["hypothesis"],
+        args = (llm, rec["task_id"], str(tasks_dir / f"{rec['task_id']}.npz"), rec["hypothesis"],
                 out / "work" / tag / f"{rec['task_id']}_s{s}", cfg, a.deny, allow, project_root)
         if a.system == "B1":
             res = run_task(*args, seed=s)

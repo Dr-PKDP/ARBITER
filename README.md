@@ -52,14 +52,15 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `55_framework_sensitivity.py` | framework verdicts with added metadata columns, altered depth, sparsity, cell numbers and links, 3 to 12 donors, and chains of overlapping cohorts |
 | `56_independent_adjudication.py` | reference verdicts from a joint donor-level model that imports no framework code |
 | `57_phase2_donor_disjoint_program.py`, `59_phase2_build_selection.py` | Phase 2: gene program selected on one cohort's donors only; draws accepted and rejected by the verifiers |
-| `58_run_isolated.py` | runner that closes the benchmark folder, and with it the manifest, to agent code; not used in the reported sweeps |
+| `61_prepare_closed_benchmark.py`, `62_access_control_test.py` | closed-runner layout (task files with empty `gene_sets` and `meta` under neutral names, manifest and key in a separate folder) and its access-control test; `05_run_b1.py --closed --bench KEY --tasks-dir TASKS` confines agent code with Landlock; not used in the reported sweeps |
+| `63_depth_adjusted_controls.py`, `64_replication_transfer_all_draws.py` | Phase 2: depth association and two depth adjustments of the released tasks; transfer of a program selected in one cohort over every candidate draw of the replication family |
 
 ## Install and test
 
 ```
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements-pinned.txt && pip install -r requirements-bio.txt && pip install -e .
-python -m pytest -q          # expect 243 passed (about 2 minutes on a shared host)
+python -m pytest -q          # expect 243 passed (the confinement test is skipped on kernels without Landlock) (about 2 minutes on a shared host)
 ```
 
 `requirements-pinned.txt` fixes the three libraries (with Python 3.11.16) that determine the benchmark manifest hashes; other versions generate a different benchmark and a different hash. Run the tests from inside the repository folder. Run from a parent folder, an installed older copy of `arbiter` can be imported instead.
