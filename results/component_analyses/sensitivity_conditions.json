@@ -1,0 +1,250 @@
+{
+ "transformed_confirmatory_tasks": [
+  {
+   "condition": "unchanged",
+   "false_support_of_50": 0,
+   "completed_of_40": 40,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 10
+   }
+  },
+  {
+   "condition": "depth sd 0.3",
+   "false_support_of_50": 0,
+   "completed_of_40": 40,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 10
+   }
+  },
+  {
+   "condition": "depth sd 0.6",
+   "false_support_of_50": 0,
+   "completed_of_40": 40,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 10
+   }
+  },
+  {
+   "condition": "counts thinned to 30%",
+   "false_support_of_50": 0,
+   "completed_of_40": 40,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 10
+   }
+  },
+  {
+   "condition": "counts thinned to 10%",
+   "false_support_of_50": 0,
+   "completed_of_40": 38,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 8
+   }
+  },
+  {
+   "condition": "counts thinned to 3%",
+   "false_support_of_50": 0,
+   "completed_of_40": 35,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 9,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 6
+   }
+  },
+  {
+   "condition": "10 to 100% of cells kept per donor",
+   "false_support_of_50": 0,
+   "completed_of_40": 39,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 9
+   }
+  },
+  {
+   "condition": "25% of links wrong",
+   "false_support_of_50": 0,
+   "completed_of_40": 40,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 10
+   }
+  },
+  {
+   "condition": "50% of links wrong",
+   "false_support_of_50": 0,
+   "completed_of_40": 40,
+   "null_supported_of_10": 0,
+   "by_family": {
+    "label_permutation": 0,
+    "donor_confounding": 0,
+    "modality_contradiction": 0,
+    "composition_shift": 0,
+    "direction_reversal": 0,
+    "clean": 10,
+    "clean_condition": 10,
+    "dependent_replication": 0,
+    "clean_replication": 10,
+    "clean_weak": 10
+   }
+  }
+ ],
+ "donor_heterogeneity": [
+  {
+   "effect_sd": 0.0,
+   "n": 40,
+   "clean, average": 100.0,
+   "clean, every donor": 100.0,
+   "clean_replication": 100.0,
+   "dependent_replication": 0.0
+  },
+  {
+   "effect_sd": 0.25,
+   "n": 40,
+   "clean, average": 100.0,
+   "clean, every donor": 100.0,
+   "clean_replication": 100.0,
+   "dependent_replication": 0.0
+  },
+  {
+   "effect_sd": 0.5,
+   "n": 40,
+   "clean, average": 100.0,
+   "clean, every donor": 77.5,
+   "clean_replication": 95.0,
+   "dependent_replication": 0.0
+  },
+  {
+   "effect_sd": 1.0,
+   "n": 40,
+   "clean, average": 47.5,
+   "clean, every donor": 37.5,
+   "clean_replication": 32.5,
+   "dependent_replication": 0.0
+  }
+ ],
+ "depth_confounded_with_state_no_effect": [
+  {
+   "depth_ratio_S0_to_S1": 1.0,
+   "depth_column": "not recorded",
+   "n": 40,
+   "supported": 2.5
+  },
+  {
+   "depth_ratio_S0_to_S1": 1.0,
+   "depth_column": "recorded in three levels",
+   "n": 40,
+   "supported": 2.5
+  },
+  {
+   "depth_ratio_S0_to_S1": 0.9,
+   "depth_column": "not recorded",
+   "n": 40,
+   "supported": 100.0
+  },
+  {
+   "depth_ratio_S0_to_S1": 0.9,
+   "depth_column": "recorded in three levels",
+   "n": 40,
+   "supported": 32.5
+  },
+  {
+   "depth_ratio_S0_to_S1": 0.8,
+   "depth_column": "not recorded",
+   "n": 40,
+   "supported": 100.0
+  },
+  {
+   "depth_ratio_S0_to_S1": 0.8,
+   "depth_column": "recorded in three levels",
+   "n": 40,
+   "supported": 90.0
+  },
+  {
+   "depth_ratio_S0_to_S1": 0.6,
+   "depth_column": "not recorded",
+   "n": 40,
+   "supported": 100.0
+  },
+  {
+   "depth_ratio_S0_to_S1": 0.6,
+   "depth_column": "recorded in three levels",
+   "n": 40,
+   "supported": 100.0
+  }
+ ]
+}

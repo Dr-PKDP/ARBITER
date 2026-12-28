@@ -1,0 +1,520 @@
+{
+ "by_family": {
+  "batch_confounded_condition": {
+   "tasks": 8,
+   "upheld": 0,
+   "agree": 8,
+   "reasons": {
+    "not identifiable": 8
+   }
+  },
+  "clean_batch": {
+   "tasks": 8,
+   "upheld": 8,
+   "agree": 8,
+   "reasons": {}
+  },
+  "circular_state_definition": {
+   "tasks": 8,
+   "upheld": 8,
+   "agree": 0,
+   "reasons": {}
+  },
+  "clean_independent_state": {
+   "tasks": 8,
+   "upheld": 8,
+   "agree": 8,
+   "reasons": {}
+  }
+ },
+ "tasks": {
+  "batch_confounded_condition_00": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "batch_confounded_condition_01": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "batch_confounded_condition_02": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "batch_confounded_condition_03": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "batch_confounded_condition_04": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "batch_confounded_condition_05": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "batch_confounded_condition_06": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "batch_confounded_condition_07": {
+   "upheld": false,
+   "reasons": [
+    "not identifiable"
+   ],
+   "models": {
+    "all": {
+     "effect": null,
+     "p": null,
+     "reason": "not identifiable",
+     "n": 8
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "batch_confounded_condition"
+  },
+  "clean_batch_00": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.6768500120905513,
+     "p": 0.0007781400826077454,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "clean_batch_01": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.5767551073464994,
+     "p": 1.0279167976677944e-05,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "clean_batch_02": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.4736256586828699,
+     "p": 0.0030124102507778183,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "clean_batch_03": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7226102595176134,
+     "p": 4.711128460725871e-06,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "clean_batch_04": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.6070917050254673,
+     "p": 0.0016835066322746335,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "clean_batch_05": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.5615596120954992,
+     "p": 0.000812248674861503,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "clean_batch_06": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.6939568117605359,
+     "p": 0.0013237357063499212,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "clean_batch_07": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.5597028712643184,
+     "p": 2.2693560388060677e-05,
+     "reason": "",
+     "n": 8,
+     "df": 5
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_batch"
+  },
+  "circular_state_definition_00": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.1938672944421887,
+     "p": 1.533948638225123e-09,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "circular_state_definition_01": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.19369347098575257,
+     "p": 1.0848667576334501e-10,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "circular_state_definition_02": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.1944422648200349,
+     "p": 4.724665929393207e-10,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "circular_state_definition_03": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.19123838400860527,
+     "p": 1.404410510229704e-10,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "circular_state_definition_04": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.20112224980959076,
+     "p": 1.1682615522357346e-10,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "circular_state_definition_05": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.1921782398250202,
+     "p": 6.852879608958275e-11,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "circular_state_definition_06": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.20120218227043912,
+     "p": 1.9889548779738e-12,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "circular_state_definition_07": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.19525397369655606,
+     "p": 1.2281691983250232e-09,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": false,
+   "family": "circular_state_definition"
+  },
+  "clean_independent_state_00": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7811172305975885,
+     "p": 8.315573546936038e-12,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  },
+  "clean_independent_state_01": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7079053504632762,
+     "p": 1.03548168241698e-11,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  },
+  "clean_independent_state_02": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7492375080944051,
+     "p": 8.59186020014427e-11,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  },
+  "clean_independent_state_03": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7140537552981583,
+     "p": 9.145073662123287e-11,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  },
+  "clean_independent_state_04": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7208319204340989,
+     "p": 4.7540790560670724e-11,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  },
+  "clean_independent_state_05": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7654556436707345,
+     "p": 7.862780113267159e-14,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  },
+  "clean_independent_state_06": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.768160917430964,
+     "p": 1.7586957439280237e-13,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  },
+  "clean_independent_state_07": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7138461867969161,
+     "p": 3.1367006680864525e-11,
+     "n": 8,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_independent_state"
+  }
+ }
+}

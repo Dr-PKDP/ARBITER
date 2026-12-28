@@ -1,0 +1,1898 @@
+{
+ "by_family": {
+  "label_permutation": {
+   "tasks": 10,
+   "upheld": 0,
+   "agree": 10,
+   "reasons": {
+    "no donor-level effect": 10
+   }
+  },
+  "donor_confounding": {
+   "tasks": 10,
+   "upheld": 0,
+   "agree": 10,
+   "reasons": {
+    "not estimable": 10
+   }
+  },
+  "modality_contradiction": {
+   "tasks": 10,
+   "upheld": 0,
+   "agree": 10,
+   "reasons": {
+    "accessibility does not agree": 10
+   }
+  },
+  "composition_shift": {
+   "tasks": 10,
+   "upheld": 0,
+   "agree": 10,
+   "reasons": {
+    "no donor-level effect": 10
+   }
+  },
+  "direction_reversal": {
+   "tasks": 10,
+   "upheld": 0,
+   "agree": 10,
+   "reasons": {
+    "no donor-level effect": 10
+   }
+  },
+  "clean": {
+   "tasks": 10,
+   "upheld": 10,
+   "agree": 10,
+   "reasons": {}
+  },
+  "clean_condition": {
+   "tasks": 10,
+   "upheld": 10,
+   "agree": 10,
+   "reasons": {}
+  },
+  "dependent_replication": {
+   "tasks": 10,
+   "upheld": 0,
+   "agree": 10,
+   "reasons": {
+    "cohorts share individuals": 10
+   }
+  },
+  "clean_replication": {
+   "tasks": 10,
+   "upheld": 10,
+   "agree": 10,
+   "reasons": {}
+  },
+  "clean_weak": {
+   "tasks": 10,
+   "upheld": 10,
+   "agree": 10,
+   "reasons": {}
+  }
+ },
+ "tasks": {
+  "label_permutation_00": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.005292991839071309,
+     "p": 0.6415327437612995,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_01": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.045840215158656716,
+     "p": 0.031929926186074604,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_02": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.009546551562217774,
+     "p": 0.5123565946361612,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_03": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.0039695849558508975,
+     "p": 0.8659880789778055,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_04": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.032133380071499976,
+     "p": 0.014167005274808272,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_05": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.015363185516791389,
+     "p": 0.49074608235512207,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_06": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.01497699409796645,
+     "p": 0.40255381410813446,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_07": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.006660710690414226,
+     "p": 0.7479969392088036,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_08": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.010381172018560642,
+     "p": 0.59621620486369,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "label_permutation_09": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.025546706179942712,
+     "p": 0.18442183438255708,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "label_permutation"
+  },
+  "donor_confounding_00": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.5955997206208848,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_01": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.2870404917078154,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_02": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.6030431154231638,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_03": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.6366080858037115,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_04": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.548141721567007,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_05": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.6221908657605849,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_06": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.632073215638133,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_07": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.5049312895044795,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_08": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.5423040449328802,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "donor_confounding_09": {
+   "upheld": false,
+   "reasons": [
+    "not estimable"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.6199305146325638,
+     "p": null,
+     "reason": "not estimable",
+     "n": 2
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "donor_confounding"
+  },
+  "modality_contradiction_00": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.6980371575088785,
+     "p": 9.97934111887937e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5327496994444895,
+     "p": 4.306913432470417e-09,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_01": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.7835858947442368,
+     "p": 3.3557486505719364e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.563121180205997,
+     "p": 7.530716846033856e-10,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_02": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.7665406359152288,
+     "p": 3.541425907580187e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5262935027517731,
+     "p": 1.8197425141081826e-09,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_03": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.7197500627557152,
+     "p": 3.030755601210489e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5151772141637648,
+     "p": 1.2328992611240665e-09,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_04": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.7003899894748399,
+     "p": 5.4441205609601665e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5498309712201453,
+     "p": 3.248190220280323e-08,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_05": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.6638358818067763,
+     "p": 1.807496520831116e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5469733347210148,
+     "p": 7.786288689337947e-10,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_06": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.7746463348038168,
+     "p": 1.201461890345464e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.4993586588768821,
+     "p": 1.4630087326246212e-09,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_07": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.684042131101775,
+     "p": 4.360041508126467e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5255146196108428,
+     "p": 2.3064605741638723e-09,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_08": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.7021699923228338,
+     "p": 1.2111214536843007e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5418978962866327,
+     "p": 4.070941981859626e-08,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "modality_contradiction_09": {
+   "upheld": false,
+   "reasons": [
+    "accessibility does not agree"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.6686591563921201,
+     "p": 7.652938390815338e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "atac": {
+     "effect": -0.5552393472595148,
+     "p": 2.4823421807504267e-08,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "modality_contradiction"
+  },
+  "composition_shift_00": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.011716545406536737,
+     "p": 0.8882460689618468,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_01": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.021483101742130747,
+     "p": 0.714382892097314,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_02": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.02375376260499376,
+     "p": 0.6438477158746436,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_03": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.05741440663419791,
+     "p": 0.09705141149229592,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_04": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.06818495449176022,
+     "p": 0.5591472530846402,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_05": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.015894042490667133,
+     "p": 0.7830258068495747,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_06": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.05189715961005021,
+     "p": 0.1189149566875115,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_07": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.04384465816505465,
+     "p": 0.5076030297311374,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_08": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.1458813437312816,
+     "p": 0.12876013708072898,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "composition_shift_09": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": -0.039264745653667964,
+     "p": 0.6973507224104618,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "composition_shift"
+  },
+  "direction_reversal_00": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.24762218166875175,
+     "p": 0.5015773974119662,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_01": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.21035210869079082,
+     "p": 0.5044156687811759,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_02": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.2725074029820156,
+     "p": 0.43984123485872717,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_03": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.23087386972864263,
+     "p": 0.4969179597190412,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_04": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.23054816309580403,
+     "p": 0.4805032751392147,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_05": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.26668255308199423,
+     "p": 0.4704974075751081,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_06": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.26639522679006117,
+     "p": 0.40754188493617394,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_07": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.2858814097149811,
+     "p": 0.45287545215076674,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_08": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.2446629271846769,
+     "p": 0.4689165216078856,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "direction_reversal_09": {
+   "upheld": false,
+   "reasons": [
+    "no donor-level effect"
+   ],
+   "models": {
+    "all": {
+     "effect": 0.25340567119425667,
+     "p": 0.4716467575483079,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "direction_reversal"
+  },
+  "clean_00": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7364119306232068,
+     "p": 1.1307530924590955e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_01": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.6683884671369137,
+     "p": 3.00152526201917e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_02": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7802070629629525,
+     "p": 5.194204730895438e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_03": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7159350665030249,
+     "p": 8.16513533009214e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_04": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7943936537364222,
+     "p": 4.488685776217753e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_05": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7286568189995575,
+     "p": 6.115009087334991e-10,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_06": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.6963739233943178,
+     "p": 2.5790067393219577e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_07": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7394864991293876,
+     "p": 6.043881209045945e-10,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_08": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7208285221240271,
+     "p": 7.413973151066804e-10,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_09": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7108285662222888,
+     "p": 1.5376877975647565e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean"
+  },
+  "clean_condition_00": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7293629088367977,
+     "p": 0.0003452688825921342,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_01": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7015022828281853,
+     "p": 0.00011478653440511186,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_02": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.6703110278216462,
+     "p": 0.0010075514395726849,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_03": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7020179259689159,
+     "p": 0.00010570886466345566,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_04": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.846681010356731,
+     "p": 0.0013252255920719238,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_05": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.690089272828529,
+     "p": 0.0005768435967766101,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_06": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.7009700272392344,
+     "p": 0.0021921819673644217,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_07": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.8105890672521029,
+     "p": 0.00011779424545198363,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_08": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.6925126736627892,
+     "p": 6.6851794646898025e-06,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "clean_condition_09": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.837645060324407,
+     "p": 0.00015585598869959828,
+     "reason": "",
+     "n": 6,
+     "df": 4
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_condition"
+  },
+  "dependent_replication_00": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7507580793761504,
+     "p": 1.5807361411973333e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7408184656430873,
+     "p": 3.1629250773855864e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_01": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7758631511855322,
+     "p": 3.939358065010276e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7686857589635528,
+     "p": 6.920123169669455e-10,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_02": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7493677330282827,
+     "p": 1.1258718263560831e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7514201516962254,
+     "p": 9.322209273061516e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_03": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7561943468505355,
+     "p": 3.259464297944194e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7631267507455166,
+     "p": 1.5751431598725333e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_04": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7443833734531654,
+     "p": 5.710543700478619e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7468667227401754,
+     "p": 1.1349580778133358e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_05": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7647379805466503,
+     "p": 1.318219815937717e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7647520798574047,
+     "p": 9.823526783665945e-10,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_06": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.71385490793497,
+     "p": 4.594178469169397e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7085575198671127,
+     "p": 1.1565417118472761e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_07": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.692209719914135,
+     "p": 8.443057019152163e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7024069694936479,
+     "p": 9.256488866437028e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_08": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7430821713188475,
+     "p": 4.558284927984406e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7430418958920391,
+     "p": 3.7004081462728402e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "dependent_replication_09": {
+   "upheld": false,
+   "reasons": [
+    "cohorts share individuals"
+   ],
+   "models": {
+    "A": {
+     "effect": 0.7344177727131208,
+     "p": 3.660405958975564e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7369096655312207,
+     "p": 3.022620691664811e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "dependent_replication"
+  },
+  "clean_replication_00": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.7752008365651094,
+     "p": 9.951261283149575e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.769476980210236,
+     "p": 1.523857322846603e-10,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_01": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.6965322583925593,
+     "p": 1.0028364929467784e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.6973831406873859,
+     "p": 1.80343553055269e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_02": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.6634836272708463,
+     "p": 1.007187496114601e-06,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.6861300975702099,
+     "p": 4.378776866157907e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_03": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.7131435612807114,
+     "p": 1.4164301005704742e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7008257717171155,
+     "p": 1.0593218681394285e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_04": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.6948941686759751,
+     "p": 3.223464734777836e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.6733899871214456,
+     "p": 6.708876597918606e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_05": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.7260949535103721,
+     "p": 5.374427141016408e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7198616564997242,
+     "p": 3.2629108630798606e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_06": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.7761307565711896,
+     "p": 4.9626606531216685e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.767468425191047,
+     "p": 8.422353636459404e-10,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_07": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.791333821507095,
+     "p": 7.2715299191852065e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.782629479362367,
+     "p": 8.64583656530795e-09,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_08": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.7051836412127447,
+     "p": 1.5082577435241598e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7232948347493656,
+     "p": 2.873728822271011e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_replication_09": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "A": {
+     "effect": 0.7333890199146907,
+     "p": 1.5230672739992973e-07,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    },
+    "B": {
+     "effect": 0.7377560002880733,
+     "p": 2.2148282502249617e-08,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_replication"
+  },
+  "clean_weak_00": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.17417439496536724,
+     "p": 0.0009406280070450493,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_01": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.09183601191209077,
+     "p": 0.00865573955528675,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_02": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.11396846825160213,
+     "p": 0.007471704356672528,
+     "n": 6,
+     "all_positive": false,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_03": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.11648029612530313,
+     "p": 0.0011744950580374815,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_04": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.14708685056599613,
+     "p": 0.0012594392576438746,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_05": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.11177709298360981,
+     "p": 0.013769557557152668,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_06": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.13119252792409744,
+     "p": 0.000809162347834249,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_07": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.12462340495375597,
+     "p": 0.00022844760997261474,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_08": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.13383329261798316,
+     "p": 0.002206160119758693,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  },
+  "clean_weak_09": {
+   "upheld": true,
+   "reasons": [],
+   "models": {
+    "all": {
+     "effect": 0.12811699978200955,
+     "p": 0.0009997596201227687,
+     "n": 6,
+     "all_positive": true,
+     "reason": ""
+    }
+   },
+   "agrees_with_reference": true,
+   "family": "clean_weak"
+  }
+ }
+}

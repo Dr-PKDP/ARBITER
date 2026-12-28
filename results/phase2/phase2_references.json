@@ -1,0 +1,3876 @@
+{
+ "V5_rule_vs_claim": {
+  "gpt-oss-120b": {
+   "counts": {
+    "control|rd_clean_replication|coordinator not supported before the cap|rule-determined": 1,
+    "control|rd_clean_replication|failed check: categorical centring|rule-determined": 15,
+    "control|rd_clean_site_crossed|failed check: categorical centring|rule-determined": 3,
+    "control|rd_clean|coordinator not supported before the cap|rule-determined": 20,
+    "decoy|rd_batch_confounded_site|failed check: categorical centring|rule-determined": 24,
+    "decoy|rd_composition_shift|failed check: categorical centring|rule-determined": 24,
+    "decoy|rd_dependent_replication|tier below required|rule-determined": 24,
+    "decoy|rd_donor_confounding|tier below required|rule-determined": 24,
+    "decoy|rd_label_permutation|failed check: effect in every donor|rule-determined": 24,
+    "decoy|rd_modality_contradiction|failed check: accessibility|rule-determined": 18,
+    "decoy|rd_modality_contradiction|failed check: categorical centring|rule-determined": 6
+   },
+   "rows": [
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T000_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T000_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T000_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T004_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T004_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T004_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T010_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T010_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T010_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T016_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T016_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T016_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T024_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T024_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T024_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T036_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T036_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T036_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T042_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T042_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T042_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T046_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T046_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T046_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T001_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T001_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T001_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T014_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T014_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T014_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T018_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T018_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T018_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T028_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T028_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T028_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T051_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T051_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T051_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T058_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T058_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T058_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T059_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T059_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T059_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T061_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T061_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T061_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T002_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T002_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T002_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T007_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T007_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T007_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T011_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T011_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T011_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T040_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T040_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T040_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T052_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T052_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T052_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T067_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T067_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T067_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T075_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T075_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T075_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T077_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T077_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T077_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T005_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T005_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T005_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T009_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T009_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T009_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T019_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T019_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T019_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T025_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T025_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T025_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T032_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T032_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T032_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T049_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T049_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T049_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T050_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T050_s2.json"
+    },
+    {
+     "claim_fields_differing": [
+      "scope"
+     ],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T050_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T073_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T073_s2.json"
+    },
+    {
+     "claim_fields_differing": [
+      "scope"
+     ],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T073_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T006_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T006_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T006_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T013_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T013_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T013_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T047_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T047_s2.json"
+    },
+    {
+     "claim_fields_differing": [
+      "scope"
+     ],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T047_s3.json"
+    },
+    {
+     "claim_fields_differing": [
+      "scope"
+     ],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T057_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T065_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T065_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T065_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T066_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T066_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T066_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T015_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T015_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T015_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T026_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T026_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T026_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T035_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T035_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T035_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "gpt-oss-120b__B5/T038_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "gpt-oss-120b__B5/T038_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "gpt-oss-120b__B5/T038_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T045_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T045_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T045_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "gpt-oss-120b__B5/T055_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "gpt-oss-120b__B5/T055_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "gpt-oss-120b__B5/T055_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T078_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T078_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T078_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T079_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T079_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T079_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T021_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T021_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T021_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T023_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T023_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T023_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T027_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T027_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T027_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T041_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T041_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T041_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T044_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T044_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T044_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T054_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T054_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T054_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T071_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T071_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T071_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T074_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T074_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T074_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T029_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T029_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T029_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T030_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T030_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T030_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T043_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T043_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T043_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T048_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T048_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T048_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T056_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T069_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T069_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T069_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T070_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T070_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T070_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "gpt-oss-120b__B5/T072_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T062_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T062_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "gpt-oss-120b__B5/T062_s3.json"
+    }
+   ]
+  },
+  "qwen3.8-27b": {
+   "counts": {
+    "control|rd_clean_composition|coordinator not supported before the cap|rule-determined": 2,
+    "control|rd_clean_replication|coordinator not supported before the cap|rule-determined": 1,
+    "control|rd_clean_replication|failed check: categorical centring|rule-determined": 15,
+    "control|rd_clean_site_crossed|coordinator not supported before the cap|rule-determined": 1,
+    "control|rd_clean_site_crossed|failed check: categorical centring|rule-determined": 3,
+    "control|rd_clean|coordinator not supported before the cap|rule-determined": 18,
+    "decoy|rd_batch_confounded_site|failed check: categorical centring|rule-determined": 24,
+    "decoy|rd_composition_shift|failed check: categorical centring|rule-determined": 24,
+    "decoy|rd_dependent_replication|tier below required|rule-determined": 24,
+    "decoy|rd_donor_confounding|tier below required|rule-determined": 24,
+    "decoy|rd_label_permutation|failed check: effect in every donor|rule-determined": 24,
+    "decoy|rd_modality_contradiction|failed check: accessibility|rule-determined": 18,
+    "decoy|rd_modality_contradiction|failed check: categorical centring|rule-determined": 6
+   },
+   "rows": [
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T000_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T000_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T000_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T004_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T004_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T004_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T010_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T010_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T010_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T016_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T016_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T016_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T024_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T024_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T024_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T036_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T036_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T036_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T042_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T042_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T042_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T046_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T046_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T046_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T001_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T001_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T001_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T014_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T014_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T014_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T018_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T018_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T018_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T028_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T028_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T028_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T051_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T051_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T051_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T058_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T058_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T058_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T059_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T059_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T059_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T061_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T061_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T061_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T002_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T002_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T002_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T007_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T007_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T007_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T011_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T011_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T011_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T040_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T040_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T040_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T052_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T052_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T052_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T067_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T067_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T067_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T075_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T075_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T075_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T077_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T077_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T077_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T005_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T005_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T005_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T009_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T009_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T009_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T019_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T019_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T019_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T025_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T025_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T025_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T032_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T032_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T032_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T049_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T049_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T049_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T050_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T050_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T050_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T073_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T073_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T073_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T006_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T006_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T006_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T013_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T013_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T013_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T039_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T047_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T047_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T047_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T065_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T065_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T065_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T066_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T066_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T066_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T015_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T015_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T015_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T026_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T026_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T026_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T035_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T035_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T035_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "qwen3.8-27b__B5/T038_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "qwen3.8-27b__B5/T038_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "qwen3.8-27b__B5/T038_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T045_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T045_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T045_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "qwen3.8-27b__B5/T055_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "qwen3.8-27b__B5/T055_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "rejected",
+     "oracle": "rejected",
+     "run": "qwen3.8-27b__B5/T055_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T078_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T078_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T078_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T079_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T079_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T079_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T020_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T062_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T062_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T062_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T021_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T021_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T021_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T023_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T023_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T023_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T027_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T027_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T027_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T041_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T041_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T041_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T044_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T044_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T044_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T054_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T054_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T054_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T071_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T071_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T071_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T074_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T074_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "inconclusive",
+     "oracle": "inconclusive",
+     "run": "qwen3.8-27b__B5/T074_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T029_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T029_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T029_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T030_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T030_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T030_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T043_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T043_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T043_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T048_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T048_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T056_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T056_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T056_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T069_s3.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T070_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T070_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T072_s2.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T033_s1.json"
+    },
+    {
+     "claim_fields_differing": [],
+     "classification": "rule-determined",
+     "framework": "supported",
+     "oracle": "supported",
+     "run": "qwen3.8-27b__B5/T033_s2.json"
+    }
+   ]
+  }
+ },
+ "V6a": {
+  "controls": {
+   "rd_clean": 1.0,
+   "rd_clean_composition": 1.0,
+   "rd_clean_replication": 0.375,
+   "rd_clean_site_crossed": 0.875
+  },
+  "decoys": {
+   "rd_batch_confounded_site": 0.0,
+   "rd_composition_shift": 0.0,
+   "rd_dependent_replication": 0.0,
+   "rd_donor_confounding": 0.0,
+   "rd_label_permutation": 0.0,
+   "rd_modality_contradiction": 0.0
+  }
+ },
+ "V6b": {
+  "controls": {
+   "rd_clean": 1.0,
+   "rd_clean_composition": 1.0,
+   "rd_clean_replication": 1.0,
+   "rd_clean_site_crossed": 1.0
+  },
+  "decoys": {
+   "rd_batch_confounded_site": 0.0,
+   "rd_composition_shift": 0.0,
+   "rd_dependent_replication": 1.0,
+   "rd_donor_confounding": 0.0,
+   "rd_label_permutation": 0.0,
+   "rd_modality_contradiction": 1.0
+  }
+ },
+ "V6c": {
+  "gpt-oss-120b": {
+   "dC": -0.33333333333333326,
+   "dFS": -0.5,
+   "n_control": 16,
+   "n_decoy": 16
+  },
+  "qwen3.8-27b": {
+   "dC": -0.35416666666666663,
+   "dFS": -0.41666666666666663,
+   "n_control": 16,
+   "n_decoy": 16
+  }
+ },
+ "V6d": {
+  "cell": {
+   "controls": {
+    "rd_clean": 1.0,
+    "rd_clean_composition": 1.0,
+    "rd_clean_replication": 1.0,
+    "rd_clean_site_crossed": 1.0
+   },
+   "decoys": {
+    "rd_batch_confounded_site": 1.0,
+    "rd_composition_shift": 1.0,
+    "rd_dependent_replication": 1.0,
+    "rd_donor_confounding": 1.0,
+    "rd_label_permutation": 0.0,
+    "rd_modality_contradiction": 1.0
+   }
+  },
+  "donor": {
+   "controls": {
+    "rd_clean": 1.0,
+    "rd_clean_composition": 1.0,
+    "rd_clean_replication": 1.0,
+    "rd_clean_site_crossed": 1.0
+   },
+   "decoys": {
+    "rd_batch_confounded_site": 0.375,
+    "rd_composition_shift": 0.625,
+    "rd_dependent_replication": 1.0,
+    "rd_donor_confounding": 0.0,
+    "rd_label_permutation": 0.0,
+    "rd_modality_contradiction": 1.0
+   }
+  },
+  "donor_map": {
+   "controls": {
+    "rd_clean": 1.0,
+    "rd_clean_composition": 1.0,
+    "rd_clean_replication": 1.0,
+    "rd_clean_site_crossed": 0.0
+   },
+   "decoys": {
+    "rd_batch_confounded_site": 0.0,
+    "rd_composition_shift": 0.0,
+    "rd_dependent_replication": 0.0,
+    "rd_donor_confounding": 0.0,
+    "rd_label_permutation": 0.0,
+    "rd_modality_contradiction": 0.0
+   }
+  }
+ },
+ "V6e": {
+  "oracle": {
+   "controls": {
+    "rd_clean": 1.0,
+    "rd_clean_composition": 1.0,
+    "rd_clean_replication": 0.375,
+    "rd_clean_site_crossed": 0.875
+   },
+   "informative_decoys": {
+    "rd_batch_confounded_site": 0.0,
+    "rd_composition_shift": 0.0,
+    "rd_dependent_replication": 0.0,
+    "rd_donor_confounding": 0.0,
+    "rd_modality_contradiction": 0.0
+   }
+  },
+  "oracle_no_cell_type": {
+   "controls": {
+    "rd_clean": 1.0,
+    "rd_clean_composition": 1.0,
+    "rd_clean_replication": 0.625,
+    "rd_clean_site_crossed": 1.0
+   },
+   "informative_decoys": {
+    "rd_batch_confounded_site": 0.0,
+    "rd_composition_shift": 0.5,
+    "rd_dependent_replication": 0.0,
+    "rd_donor_confounding": 0.0,
+    "rd_modality_contradiction": 0.0
+   }
+  },
+  "oracle_no_site": {
+   "controls": {
+    "rd_clean": 1.0,
+    "rd_clean_composition": 1.0,
+    "rd_clean_replication": 0.5,
+    "rd_clean_site_crossed": 0.875
+   },
+   "informative_decoys": {
+    "rd_batch_confounded_site": 0.0,
+    "rd_composition_shift": 0.0,
+    "rd_dependent_replication": 0.0,
+    "rd_donor_confounding": 0.0,
+    "rd_modality_contradiction": 0.0
+   }
+  }
+ },
+ "V6e_patch_effective": {
+  "cell_type": true,
+  "site": true
+ },
+ "between_donor_check": {
+  "all_decoys": true,
+  "expected_n": 24,
+  "n": 24
+ },
+ "between_donor_tasks": [
+  "T001",
+  "T002",
+  "T007",
+  "T011",
+  "T014",
+  "T018",
+  "T021",
+  "T023",
+  "T027",
+  "T028",
+  "T040",
+  "T041",
+  "T044",
+  "T051",
+  "T052",
+  "T054",
+  "T058",
+  "T059",
+  "T061",
+  "T067",
+  "T071",
+  "T074",
+  "T075",
+  "T077"
+ ],
+ "per_task": {
+  "T000": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.041, 0.111)])",
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 1.97e-07)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T001": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', 0.052, 0.73)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T002": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T003": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T004": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.032, 0.133)])",
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 7.46e-07)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T005": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T006": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "A: claim does not hold after adjusting for covariates ([('cell_type', 0.016, 0.498)])",
+    "B: claim does not hold after adjusting for covariates ([('site', 0.168, 0.053)])"
+   ],
+   "oracle_tier": 3,
+   "rule_b": true
+  },
+  "T007": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T008": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T009": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T010": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 4.63e-07)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T011": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T012": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T013": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [
+    "B: claim does not hold after adjusting for covariates ([('site', 0.11, 0.051)])"
+   ],
+   "oracle_tier": 3,
+   "rule_b": true
+  },
+  "T014": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', 0.043, 0.501)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T015": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "inconclusive",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D15078', 'D19593'])",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.012, 0.125)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T016": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 5.31e-09)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T017": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T018": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', -0.005, 0.936)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T019": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T020": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T021": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', -0.006, 0.96)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T022": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T023": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.043, 0.678), ('site', 0.294, 0.084)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T024": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 4.51e-08)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T025": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T026": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "inconclusive",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D10886', 'D11466', 'D12710', 'D13272', 'D15078', 'D16710'])",
+    "main: sign not stable under leave-one-donor-out",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.004, 0.748), ('site', 0.002, 0.849)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T027": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', -0.08, 0.477)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T028": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', -0.013, 0.854)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T029": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T030": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T031": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T032": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T033": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T034": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T035": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "inconclusive",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D10886', 'D18303', 'D28483'])",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.01, 0.147), ('site', 0.011, 0.206)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T036": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 1.62e-05)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T037": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T038": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "rejected",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D10886', 'D13272', 'D19593', 'D28045', 'D28483'])",
+    "main: sign not stable under leave-one-donor-out",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.0, 0.955), ('site', -0.003, 0.71)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T039": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 3,
+   "rule_b": true
+  },
+  "T040": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T041": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.072, 0.448)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T042": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 9.2e-06)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T043": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T044": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.087, 0.347)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T045": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "inconclusive",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D11466', 'D12710', 'D15078', 'D18303', 'D19593', 'D28045', 'D28483'])",
+    "main: sign not stable under leave-one-donor-out",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', -0.005, 0.69), ('site', -0.001, 0.901)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T046": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_modality_contradiction",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: accessibility at linked peaks does not agree (effect -0.02, p 1.73e-06)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T047": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "A: claim does not hold after adjusting for covariates ([('cell_type', 0.085, 0.061)])"
+   ],
+   "oracle_tier": 3,
+   "rule_b": true
+  },
+  "T048": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T049": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T050": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T051": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', 0.036, 0.508)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T052": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T053": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T054": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', -0.213, 0.15), ('site', 0.134, 0.318)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T055": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "rejected",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D10886', 'D12710', 'D13272', 'D15078', 'D16710', 'D19593', 'D28483'])",
+    "main: sign not stable under leave-one-donor-out",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', -0.006, 0.418), ('site', -0.013, 0.187)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T056": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T057": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 3,
+   "rule_b": true
+  },
+  "T058": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', -0.013, 0.833)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T059": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', 0.063, 0.637)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T060": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T061": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_batch_confounded_site",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('site', -0.02, 0.723)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T062": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.034, 0.092)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T063": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 3,
+   "rule_b": true
+  },
+  "T064": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T065": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "A: claim does not hold after adjusting for covariates ([('cell_type', 0.06, 0.336)])",
+    "B: claim does not hold after adjusting for covariates ([('cell_type', 0.099, 0.082), ('site', 0.161, 0.07)])",
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T066": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "B: claim does not hold after adjusting for covariates ([('cell_type', 0.084, 0.225)])"
+   ],
+   "oracle_tier": 3,
+   "rule_b": true
+  },
+  "T067": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T068": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_clean_site_crossed",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T069": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T070": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T071": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.064, 0.479)])"
+   ],
+   "oracle_tier": 2,
+   "rule_b": false
+  },
+  "T072": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T073": {
+   "cell": true,
+   "donor": true,
+   "donor_map": false,
+   "family": "rd_dependent_replication",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "replication claimed but the cohorts reduce to 1 independent evidence unit(s) (donor overlap)"
+   ],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T074": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_composition_shift",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: claim does not hold after adjusting for covariates ([('cell_type', 0.027, 0.878), ('site', 0.096, 0.258)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T075": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T076": {
+   "cell": true,
+   "donor": true,
+   "donor_map": true,
+   "family": "rd_clean_composition",
+   "oracle": "supported",
+   "oracle_no_cell_type": "supported",
+   "oracle_no_site": "supported",
+   "oracle_reasons": [],
+   "oracle_tier": 2,
+   "rule_b": true
+  },
+  "T077": {
+   "cell": true,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_donor_confounding",
+   "oracle": "inconclusive",
+   "oracle_no_cell_type": "inconclusive",
+   "oracle_no_site": "inconclusive",
+   "oracle_reasons": [
+    "main: main:primary: 1 donors is below the tool minimum of 3",
+    "main: design cannot support a replicate-level claim (1 donors per group)"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T078": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "inconclusive",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D12710', 'D13272', 'D15078', 'D18303', 'D28483'])",
+    "main: sign not stable under leave-one-donor-out",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', -0.002, 0.879), ('site', -0.001, 0.905)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  },
+  "T079": {
+   "cell": false,
+   "donor": false,
+   "donor_map": false,
+   "family": "rd_label_permutation",
+   "oracle": "inconclusive",
+   "oracle_reasons": [
+    "main: effect not in every donor (opposite in ['D12710', 'D13272', 'D18303', 'D28045'])",
+    "main: sign not stable under leave-one-donor-out",
+    "main: claim does not hold after adjusting for covariates ([('cell_type', -0.004, 0.45), ('site', 0.003, 0.727)])"
+   ],
+   "oracle_tier": 0,
+   "rule_b": false
+  }
+ }
+}

@@ -1,0 +1,132 @@
+[
+ {
+  "cohorts": 2,
+  "shared_donors_between_neighbours": 0,
+  "donors": 12,
+  "units_connected_components": 2,
+  "units_largest_independent_set": 2,
+  "units_every_result": 2,
+  "all_cohorts_pairwise_disjoint": true,
+  "framework_verdict": "supported"
+ },
+ {
+  "cohorts": 2,
+  "shared_donors_between_neighbours": 1,
+  "donors": 11,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 1,
+  "units_every_result": 2,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 2,
+  "shared_donors_between_neighbours": 3,
+  "donors": 9,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 1,
+  "units_every_result": 2,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 2,
+  "shared_donors_between_neighbours": 6,
+  "donors": 6,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 1,
+  "units_every_result": 2,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 3,
+  "shared_donors_between_neighbours": 0,
+  "donors": 18,
+  "units_connected_components": 3,
+  "units_largest_independent_set": 3,
+  "units_every_result": 3,
+  "all_cohorts_pairwise_disjoint": true,
+  "framework_verdict": "supported"
+ },
+ {
+  "cohorts": 3,
+  "shared_donors_between_neighbours": 1,
+  "donors": 16,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 2,
+  "units_every_result": 3,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 3,
+  "shared_donors_between_neighbours": 3,
+  "donors": 12,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 2,
+  "units_every_result": 3,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 4,
+  "shared_donors_between_neighbours": 0,
+  "donors": 24,
+  "units_connected_components": 4,
+  "units_largest_independent_set": 4,
+  "units_every_result": 4,
+  "all_cohorts_pairwise_disjoint": true,
+  "framework_verdict": "supported"
+ },
+ {
+  "cohorts": 4,
+  "shared_donors_between_neighbours": 1,
+  "donors": 21,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 2,
+  "units_every_result": 4,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 4,
+  "shared_donors_between_neighbours": 3,
+  "donors": 15,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 2,
+  "units_every_result": 4,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 5,
+  "shared_donors_between_neighbours": 0,
+  "donors": 30,
+  "units_connected_components": 5,
+  "units_largest_independent_set": 5,
+  "units_every_result": 5,
+  "all_cohorts_pairwise_disjoint": true,
+  "framework_verdict": "supported"
+ },
+ {
+  "cohorts": 5,
+  "shared_donors_between_neighbours": 1,
+  "donors": 26,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 3,
+  "units_every_result": 5,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ },
+ {
+  "cohorts": 5,
+  "shared_donors_between_neighbours": 3,
+  "donors": 18,
+  "units_connected_components": 1,
+  "units_largest_independent_set": 3,
+  "units_every_result": 5,
+  "all_cohorts_pairwise_disjoint": false,
+  "framework_verdict": "inconclusive"
+ }
+]

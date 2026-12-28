@@ -11,9 +11,9 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | Path | Contents |
 |---|---|
 | `arbiter/` | schemas, unit-of-analysis contracts, evidence graph and tier engine, path broker, simulator, decoy generator, checks, oracle, claims, agent loop, systems B1 B3 B5 B5a B5c, analysis, freeze tool, confirmatory analysis, rating sheet, held-out families (`heldout.py`) |
-| `scripts/` | numbered entry points 00 to 51 (see below) and `env.sh` |
+| `scripts/` | numbered entry points 00 to 60 (see below) and `env.sh` |
 | `configs/serving.json` | model serving flags (reasoning parsers per model) |
-| `tests/` | 242 tests; invariants were mutation-checked, the held-out tests too (20 of 20 mutations killed, `scripts/17_mutation_check_heldout.py`) |
+| `tests/` | 243 tests; invariants were mutation-checked, the held-out tests too (20 of 20 mutations killed, `scripts/17_mutation_check_heldout.py`) |
 | `docs/` | hashes, preregistration and sealed specifications, freeze manifests |
 | `results/` | analysis output of both phases, rating sheet and score; see `results/README.md` |
 | `archive/` | run bundles (prompts, replies, executed code, outputs and verdicts) of the confirmatory and held-out sweeps and of Phase 2 |
@@ -48,13 +48,18 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `36_run_phase2.sh`, `37_make_phase2_manifest.py`, `40_freeze_phase2_v2.py`, `41_phase2_smoke_seal.py` | Phase 2 run wrapper, run manifest, second freeze, smoke-test seal |
 | `38_phase2_g1_checks.py`, `39_phase2_stub_checks.py`, `42_phase2_exposure_scan.py`, `52_phase2_contradiction_sensitivity.py`, `53_phase2_exposure_scan_extended.py`, `43_phase2_presentation_audit.py`, `44_phase2_oracle_accessibility_report.py` | Phase 2 benchmark checks, exposure scan, presentation audit, oracle report |
 | `45_phase2_analysis.py`, `46_phase2_monitor.py`, `47_phase2_references.py`, `48_phase2_attainability.py`, `49_make_pairs.py`, `50_make_exposure_lists.py`, `51_phase2_recompute_framework.py` | Phase 2 analysis, run monitor, reference solutions, attainability, pairing, exposure lists, recomputation of stored framework verdicts |
+| `54_component_ablation.py`, `60_phase2_ablation_from_record.py` | framework assembled and reduced one component at a time, on reference claims and as a cap on stored coordinator verdicts |
+| `55_framework_sensitivity.py` | framework verdicts with added metadata columns, altered depth, sparsity, cell numbers and links, 3 to 12 donors, and chains of overlapping cohorts |
+| `56_independent_adjudication.py` | reference verdicts from a joint donor-level model that imports no framework code |
+| `57_phase2_donor_disjoint_program.py`, `59_phase2_build_selection.py` | Phase 2: gene program selected on one cohort's donors only; draws accepted and rejected by the verifiers |
+| `58_run_isolated.py` | runner that closes the benchmark folder, and with it the manifest, to agent code; not used in the reported sweeps |
 
 ## Install and test
 
 ```
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements-pinned.txt && pip install -r requirements-bio.txt && pip install -e .
-python -m pytest -q          # expect 242 passed (about 2 minutes on a shared host)
+python -m pytest -q          # expect 243 passed (about 2 minutes on a shared host)
 ```
 
 `requirements-pinned.txt` fixes the three libraries (with Python 3.11.16) that determine the benchmark manifest hashes; other versions generate a different benchmark and a different hash. Run the tests from inside the repository folder. Run from a parent folder, an installed older copy of `arbiter` can be imported instead.

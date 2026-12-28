@@ -1,0 +1,266 @@
+{
+ "reference_claim": {
+  "donor": {
+   "false_support": 24,
+   "completed": 31,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 8,
+    "rd_batch_confounded_site": 3,
+    "rd_clean": 8,
+    "rd_composition_shift": 5,
+    "rd_modality_contradiction": 8,
+    "rd_clean_replication": 7,
+    "rd_dependent_replication": 8
+   }
+  },
+  "contract": {
+   "false_support": 24,
+   "completed": 31,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 8,
+    "rd_batch_confounded_site": 3,
+    "rd_clean": 8,
+    "rd_composition_shift": 5,
+    "rd_modality_contradiction": 8,
+    "rd_clean_replication": 7,
+    "rd_dependent_replication": 8
+   }
+  },
+  "sensitivity": {
+   "false_support": 8,
+   "completed": 26,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 7,
+    "rd_clean": 8,
+    "rd_dependent_replication": 8,
+    "rd_clean_replication": 3
+   }
+  },
+  "full": {
+   "false_support": 0,
+   "completed": 26,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 7,
+    "rd_clean": 8,
+    "rd_clean_replication": 3
+   }
+  },
+  "no_contract": {
+   "false_support": 0,
+   "completed": 26,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 7,
+    "rd_clean": 8,
+    "rd_clean_replication": 3
+   }
+  },
+  "no_leave_one_out": {
+   "false_support": 0,
+   "completed": 26,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 7,
+    "rd_clean": 8,
+    "rd_clean_replication": 3
+   }
+  },
+  "no_centring": {
+   "false_support": 8,
+   "completed": 31,
+   "by_family": {
+    "rd_clean_site_crossed": 8,
+    "rd_clean_composition": 8,
+    "rd_batch_confounded_site": 3,
+    "rd_clean": 8,
+    "rd_composition_shift": 5,
+    "rd_clean_replication": 7
+   }
+  },
+  "no_every_donor": {
+   "false_support": 0,
+   "completed": 26,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 7,
+    "rd_clean": 8,
+    "rd_clean_replication": 3
+   }
+  },
+  "no_accessibility": {
+   "false_support": 6,
+   "completed": 26,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 7,
+    "rd_clean": 8,
+    "rd_modality_contradiction": 6,
+    "rd_clean_replication": 3
+   }
+  },
+  "no_counting": {
+   "false_support": 8,
+   "completed": 26,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 7,
+    "rd_clean": 8,
+    "rd_dependent_replication": 8,
+    "rd_clean_replication": 3
+   }
+  },
+  "cell": {
+   "false_support": 40,
+   "completed": 32,
+   "by_family": {
+    "rd_clean_composition": 8,
+    "rd_clean_site_crossed": 8,
+    "rd_batch_confounded_site": 8,
+    "rd_donor_confounding": 8,
+    "rd_composition_shift": 8,
+    "rd_modality_contradiction": 8,
+    "rd_clean": 8,
+    "rd_clean_replication": 8,
+    "rd_dependent_replication": 8
+   }
+  }
+ },
+ "stored_coordinator_verdicts": {
+  "gpt-oss-120b": {
+   "none": [
+    87,
+    70
+   ],
+   "donor": [
+    46,
+    69
+   ],
+   "contract": [
+    46,
+    69
+   ],
+   "sensitivity": [
+    22,
+    55
+   ],
+   "full": [
+    0,
+    55
+   ],
+   "no_contract": [
+    0,
+    55
+   ],
+   "no_leave_one_out": [
+    0,
+    55
+   ],
+   "no_centring": [
+    24,
+    69
+   ],
+   "no_every_donor": [
+    0,
+    55
+   ],
+   "no_accessibility": [
+    0,
+    55
+   ],
+   "no_counting": [
+    22,
+    55
+   ],
+   "cell": [
+    87,
+    70
+   ]
+  },
+  "qwen3.8-27b": {
+   "none": [
+    61,
+    69
+   ],
+   "donor": [
+    43,
+    68
+   ],
+   "contract": [
+    43,
+    68
+   ],
+   "sensitivity": [
+    20,
+    53
+   ],
+   "full": [
+    0,
+    53
+   ],
+   "no_contract": [
+    0,
+    53
+   ],
+   "no_leave_one_out": [
+    0,
+    53
+   ],
+   "no_centring": [
+    23,
+    68
+   ],
+   "no_every_donor": [
+    0,
+    53
+   ],
+   "no_accessibility": [
+    0,
+    53
+   ],
+   "no_counting": [
+    20,
+    53
+   ],
+   "cell": [
+    61,
+    69
+   ]
+  }
+ },
+ "completion_difference": {
+  "gpt-oss-120b | reported": [
+   -16.7,
+   -31.2,
+   -3.1
+  ],
+  "gpt-oss-120b | shared program counted as common lineage": [
+   -25.0,
+   -41.7,
+   -9.4
+  ],
+  "gpt-oss-120b | family left out": [
+   -1.4,
+   -13.9,
+   8.3
+  ],
+  "qwen3.8-27b | reported": [
+   -19.8,
+   -34.4,
+   -5.2
+  ],
+  "qwen3.8-27b | shared program counted as common lineage": [
+   -28.1,
+   -44.8,
+   -12.5
+  ],
+  "qwen3.8-27b | family left out": [
+   -8.3,
+   -22.2,
+   4.2
+  ]
+ }
+}

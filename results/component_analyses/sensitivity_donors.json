@@ -1,0 +1,218 @@
+[
+ {
+  "family": "clean",
+  "donors": 3,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean",
+  "donors": 4,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean",
+  "donors": 5,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean",
+  "donors": 6,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean",
+  "donors": 8,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean",
+  "donors": 12,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_weak",
+  "donors": 3,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 29.0,
+  "verifier_accepts": 30.0,
+  "supported_among_accepted": 96.7
+ },
+ {
+  "family": "clean_weak",
+  "donors": 4,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 63.0,
+  "verifier_accepts": 63.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_weak",
+  "donors": 5,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 83.0,
+  "verifier_accepts": 82.0,
+  "supported_among_accepted": 98.8
+ },
+ {
+  "family": "clean_weak",
+  "donors": 6,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 94.0,
+  "verifier_accepts": 94.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_weak",
+  "donors": 8,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 96.0,
+  "verifier_accepts": 96.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_weak",
+  "donors": 12,
+  "donor_count_is": "per object",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_condition",
+  "donors": 3,
+  "donor_count_is": "per condition",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_condition",
+  "donors": 4,
+  "donor_count_is": "per condition",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_condition",
+  "donors": 5,
+  "donor_count_is": "per condition",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_condition",
+  "donors": 6,
+  "donor_count_is": "per condition",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_condition",
+  "donors": 8,
+  "donor_count_is": "per condition",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_condition",
+  "donors": 12,
+  "donor_count_is": "per condition",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_replication",
+  "donors": 3,
+  "donor_count_is": "per cohort",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_replication",
+  "donors": 4,
+  "donor_count_is": "per cohort",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_replication",
+  "donors": 5,
+  "donor_count_is": "per cohort",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_replication",
+  "donors": 6,
+  "donor_count_is": "per cohort",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_replication",
+  "donors": 8,
+  "donor_count_is": "per cohort",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ },
+ {
+  "family": "clean_replication",
+  "donors": 12,
+  "donor_count_is": "per cohort",
+  "n": 100,
+  "supported_all_draws": 100.0,
+  "verifier_accepts": 100.0,
+  "supported_among_accepted": 100.0
+ }
+]
