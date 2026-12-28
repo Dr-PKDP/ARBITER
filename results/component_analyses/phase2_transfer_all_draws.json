@@ -1,0 +1,846 @@
+{
+ "summary": {
+  "all_draws": {
+   "draws": 25,
+   "tests": 50,
+   "tests_without_program": 0,
+   "effect_positive": 42,
+   "p_le_0.05_positive": 38,
+   "every_donor_positive": 38,
+   "effect_median": 0.0871792621910572,
+   "effect_q25_q75": [
+    0.06542396917939186,
+    0.11350110173225403
+   ]
+  },
+  "released": {
+   "draws": 8,
+   "tests": 16,
+   "tests_without_program": 0,
+   "effect_positive": 16,
+   "p_le_0.05_positive": 15,
+   "every_donor_positive": 15,
+   "effect_median": 0.13720184192061424,
+   "effect_q25_q75": [
+    0.10390298813581467,
+    0.19982947781682014
+   ]
+  },
+  "rejected": {
+   "draws": 17,
+   "tests": 34,
+   "tests_without_program": 0,
+   "effect_positive": 26,
+   "p_le_0.05_positive": 23,
+   "every_donor_positive": 23,
+   "effect_median": 0.07347528636455536,
+   "effect_q25_q75": [
+    0.04741300456225872,
+    0.09097278863191605
+   ]
+  },
+  "skipped": 0
+ },
+ "draws": [
+  {
+   "id": "rd_clean_replication_01",
+   "status": "released",
+   "pair": [
+    "CD4+ T activated",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.11844155937433243,
+     "p": 0.025926776663033425,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.10540159791707993,
+     "p": 0.004487677173985309,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rd_clean_replication_02",
+   "status": "released",
+   "pair": [
+    "CD14+ Mono",
+    "CD4+ T activated"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.1940145492553711,
+     "p": 0.00692726854269974,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.24671430885791779,
+     "p": 0.014533741164260521,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rd_clean_replication_03",
+   "status": "released",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.11232329905033112,
+     "p": 0.011452388173794214,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.09940715879201889,
+     "p": 0.0113483201003765,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rd_clean_replication_04",
+   "status": "released",
+   "pair": [
+    "CD8+ T",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.08059728890657425,
+     "p": 0.02244148312556094,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.07222078740596771,
+     "p": 0.012408534510035615,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rd_clean_replication_05",
+   "status": "released",
+   "pair": [
+    "CD14+ Mono",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.1867491900920868,
+     "p": 0.0425437988954341,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.2172742635011673,
+     "p": 0.09307296978897772,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rd_clean_replication_06",
+   "status": "released",
+   "pair": [
+    "CD14+ Mono",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.15596212446689606,
+     "p": 0.04442385396795772,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.1637488603591919,
+     "p": 0.030288638314015952,
+     "n_donors": 5,
+     "share_donors_positive": 0.8,
+     "every_donor_positive": false,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rd_clean_replication_07",
+   "status": "released",
+   "pair": [
+    "CD4+ T activated",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.11020085960626602,
+     "p": 0.03026081921879445,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.08736399561166763,
+     "p": 0.02083166356305682,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rd_clean_replication_08",
+   "status": "released",
+   "pair": [
+    "CD14+ Mono",
+    "CD4+ T activated"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.28990206122398376,
+     "p": 0.04873814535770296,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.22519585490226746,
+     "p": 0.031139249117855955,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_1_1",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.12235267460346222,
+     "p": 0.031944136835406756,
+     "n_donors": 5,
+     "share_donors_positive": 0.8,
+     "every_donor_positive": false,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.09131108224391937,
+     "p": 0.02869155619222125,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_1_2",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.11740446090698242,
+     "p": 0.0005717926730275729,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.0756559744477272,
+     "p": 0.03531393945899585,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_1_3",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "NK"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.11389370262622833,
+     "p": 0.016470594636640815,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.10666445642709732,
+     "p": 0.05223528293656154,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rejected_3_1",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.10381217300891876,
+     "p": 0.02025775207298766,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.06536555290222168,
+     "p": 0.01544625778253344,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_3_2",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.07478903979063034,
+     "p": 0.008318447778990727,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.06566600501537323,
+     "p": 0.0017307902206693507,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_3_3",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.08699452877044678,
+     "p": 0.03272992619479935,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.06756886839866638,
+     "p": 0.003545306951420499,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_3_4",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.06003086641430855,
+     "p": 0.030075566979658876,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.06399571150541306,
+     "p": 0.13614048109131824,
+     "n_donors": 5,
+     "share_donors_positive": 0.8,
+     "every_donor_positive": false,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rejected_3_5",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.07216153293848038,
+     "p": 0.0032850293163500257,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.08995790779590607,
+     "p": 0.00642888727586223,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_3_6",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": -0.023087212815880775,
+     "p": 0.05420626734614289,
+     "n_donors": 5,
+     "share_donors_positive": 0.2,
+     "every_donor_positive": false,
+     "supported": false
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": -0.014949711039662361,
+     "p": 0.004010024637752067,
+     "n_donors": 5,
+     "share_donors_positive": 0.0,
+     "every_donor_positive": false,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rejected_3_7",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": -0.019947998225688934,
+     "p": 0.09722065263791489,
+     "n_donors": 5,
+     "share_donors_positive": 0.0,
+     "every_donor_positive": false,
+     "supported": false
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": -0.017958838492631912,
+     "p": 0.021201276036191263,
+     "n_donors": 5,
+     "share_donors_positive": 0.0,
+     "every_donor_positive": false,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rejected_3_8",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.08132360875606537,
+     "p": 0.04418086359809201,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.10166005790233612,
+     "p": 0.002727811385079303,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_3_9",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": -0.055636920034885406,
+     "p": 0.05852055889224511,
+     "n_donors": 5,
+     "share_donors_positive": 0.0,
+     "every_donor_positive": false,
+     "supported": false
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": -0.01562650501728058,
+     "p": 0.01797974843326066,
+     "n_donors": 5,
+     "share_donors_positive": 0.0,
+     "every_donor_positive": false,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rejected_3_10",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.07555343955755234,
+     "p": 0.0001713258803544559,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.0655992180109024,
+     "p": 0.035208812704343194,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_3_11",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": -0.012033184990286827,
+     "p": 0.040407107147853526,
+     "n_donors": 5,
+     "share_donors_positive": 0.0,
+     "every_donor_positive": false,
+     "supported": false
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": -0.03501378744840622,
+     "p": 0.010180692981432156,
+     "n_donors": 5,
+     "share_donors_positive": 0.0,
+     "every_donor_positive": false,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rejected_3_12",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.09315142780542374,
+     "p": 0.004582498629516741,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.1144929975271225,
+     "p": 0.019462029269086505,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  },
+  {
+   "id": "rejected_3_13",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.05303262919187546,
+     "p": 0.01774061997967364,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.045539796352386475,
+     "p": 0.15394573918628157,
+     "n_donors": 5,
+     "share_donors_positive": 0.6,
+     "every_donor_positive": false,
+     "supported": false
+    }
+   }
+  },
+  {
+   "id": "rejected_3_14",
+   "status": "rejected",
+   "pair": [
+    "CD4+ T activated",
+    "CD8+ T"
+   ],
+   "donors": {
+    "A": 5,
+    "B": 5
+   },
+   "transfer": {
+    "A->B": {
+     "genes": 15,
+     "effect": 0.08940516412258148,
+     "p": 0.012713926486369763,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    },
+    "B->A": {
+     "genes": 15,
+     "effect": 0.07622934877872467,
+     "p": 0.015536060049809484,
+     "n_donors": 5,
+     "share_donors_positive": 1.0,
+     "every_donor_positive": true,
+     "supported": true
+    }
+   }
+  }
+ ]
+}
