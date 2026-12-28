@@ -14,7 +14,7 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `scripts/` | numbered entry points 00 to 60 (see below) and `env.sh` |
 | `configs/serving.json` | model serving flags (reasoning parsers per model) |
 | `tests/` | 243 tests; invariants were mutation-checked, the held-out tests too (20 of 20 mutations killed, `scripts/17_mutation_check_heldout.py`) |
-| `docs/` | hashes, preregistration and sealed specifications, freeze manifests |
+| `docs/` | hashes, preregistration and sealed specifications, freeze manifests, literature search record (`literature_search_queries.csv`) |
 | `results/` | analysis output of both phases, rating sheet and score; see `results/README.md` |
 | `archive/` | run bundles (prompts, replies, executed code, outputs and verdicts) of the confirmatory and held-out sweeps and of Phase 2 |
 

@@ -1,0 +1,186 @@
+element,query_no,route,query,records_reviewed,run_date
+E1,1,alphaXiv discover (difficulty 8),"LLM agents commit pseudoreplication, cells vs donors, single-cell",7,2026-12-10
+E1,2,"OpenAlex keyword, 2023+","pseudoreplication AND (agent OR ""language model"" OR LLM)",22,2026-12-10
+E1,3,WebSearch extended,LLM agent pseudoreplication single-cell donors cells independent replicates audit,9,2026-12-10
+E1,4,WebSearch standard,Mehta Prajapati pseudoreplication audit NeurIPS 2026 workshop,10,2026-12-10
+E1,5,alphaXiv discover,LLM data-analysis agents produce false discoveries; statistical audits,16,2026-12-10
+E1,6,Consensus (page_size 50),LLM agents pseudoreplication non-independent observations statistical analysis errors,50,2026-12-10
+E1,7,alphaXiv discover,Claim verification / fact-checking counting non-independent or duplicated evidence as separate support,17,2026-12-10
+E1,8,alphaXiv discover,Multi-agent LLM systems assume independent voters; correlated errors inflate agreement,15,2026-12-10
+E1,9,WebSearch extended,RAG duplicate sources double counting evidence corroboration independence false support,9,2026-12-10
+E1,10,alphaXiv discover,LLM SR/meta-analysis double counting overlapping cohorts or duplicate publications,12,2026-12-10
+E1,11,alphaXiv discover,"Agents choose wrong unit of analysis, ignore clustering/nesting",9,2026-12-10
+E1,12,"OpenAlex keyword, 2024+","(LM OR LLM OR agent) AND (""double counting"" OR ""non-independent evidence"" OR ""evidence independence"" OR ""correlated evidence"")",30 of 140,2026-12-10
+E1,13,WebFetch,neurips.cc/virtual/2026/172656 (full abstract and method of Mehta and Prajapati),1,2026-12-10
+E1,14,alphaXiv discover,Agents for single-cell DE that test cells not donors / skip pseudobulk,10,2026-12-10
+E1,15,WebSearch extended,single-cell agent benchmark pseudobulk donor-level statistical validity 2026,10,2026-12-10
+E1,16,"OpenAlex semantic, 2024+",LLM chatbot statistical test study design pseudo-replication,15,2026-12-10
+E1,17,alphaXiv discover (negation),"LLMs/agents correctly handle non-independent data (mixed models, clustered SE)",10,2026-12-10
+E1,18,PubMed,large language model pseudoreplication,2,2026-12-10
+E1,19,OpenAlex title search,"original Karakoyun et al. article ""Free LLM-based chatbots can help ... avoid pseudo-replication""",2,2026-12-10
+E1,20,Lacuna semantic (paper),LLM agents count non-independent evidence as independent corroboration,15,2026-12-10
+E1,21,Elicit search_papers,same as 20,0,2026-12-10
+E1,22,SciSpace (limit 30),AI agents report false positives because they ignore dependence (cells from same donor),30,2026-12-10
+E1,23,Wiley Scholar Gateway (topN 15),Do LLM agents commit pseudoreplication / ignore non-independence in biological statistics,"15 passages, 11 articles",2026-12-10
+E1,24,Undermind search_papers,sample abstract: audit of LLM analysis agents for pseudoreplication with donor-level nulls,30,2026-12-10
+E1,25,Undermind search_papers,sample abstract: verifiers treat documents from same source as independent corroboration,30,2026-12-10
+E1,26,alphaXiv discover,Research/hypothesis-validation agents accept unsupported claims,16,2026-12-10
+E1,27,alphaXiv discover,Omics agents ignore batch effects / shared preprocessing / confounding,10,2026-12-10
+E1,28,WebSearch standard,"""evidence laundering"" deep research agents correlated sources EMNLP 2026",10,2026-12-10
+E1,29,WebFetch + alphaXiv full text,Evidence Laundering PDF; 2610.23721 full text,2,2026-12-10
+E1,30,WebSearch extended,"openreview 2026 agent ""unit of replication"" OR pseudoreplication OR ""technical replicates""",10,2026-12-10
+E1,31,alphaXiv discover,Auditing coding/analysis agents as statistical procedures with null data and planted effects,15,2026-12-10
+E1,32,"OpenAlex semantic, 2025+",LLM agents treat repeated/restated/copied evidence as independent confirmation,30,2026-12-10
+E1,33,alphaXiv discover,Agents commit double dipping / circular analysis,12,2026-12-10
+E1,34,alphaXiv discover,Agents count analyses of the same samples as independent replication,14,2026-12-10
+E1,35,Consensus (page_size 40),AI agent omics false support non-independent evidence donors provenance,40,2026-12-10
+E1,36,"alphaXiv discover, published_after 2025-12-10 (12-month window)",agents/verifiers treating non-independent evidence as independent support,15,2026-12-10
+E1,37,"OpenAlex OQL, preprints since 2025-12-10 (12-month window)",(LM/LLM/agent) AND (pseudoreplication / double count* / non-independent / evidence independence / same source / unit of analysis / copies),"50 of 2,044 (noisy)",2026-12-10
+E1,38,"OpenAlex, sources bioRxiv + medRxiv, since 2025-12-10 (12-month window)",(agent OR LM OR LLM) AND (pseudoreplication OR pseudobulk OR false discoveries OR statistical errors OR donor OR unit of replication),40 of 62,2026-12-10
+E1,39,"alphaXiv discover, published_after 2025-12-10 (12-month window)",statistical-validity audits of agents on single-cell/omics data,12,2026-12-10
+E1,40,alphaXiv discover,CONFIRM neuroimaging gating (re-verification),14,2026-12-10
+E1,41,WebSearch standard,Habeeb MAER GAVEL-X,18,2026-12-10
+E1,42,WebSearch standard,Ge executed notebook audit,10,2026-12-10
+E1,43,alphaXiv discover,"MAER, GAVEL-X, Habeeb",12,2026-12-10
+E1,44,Paper Nexus list_citing / list_references,2610.23721,0,2026-12-10
+E1,45,OpenAlex list_citations (refs + citing),2610.23721; Evidence Laundering; 2609.01873 (citing); 2611.27138 (refs),26+1+26+1+8+40,2026-12-10
+E1,46,alphaXiv discover (saturation round 1),LLMs fooled by circular reporting / citogenesis,13,2026-12-10
+E1,47,alphaXiv discover (saturation round 2),Coding agents p-hack / false positives in empirical research,12,2026-12-10
+E1,48,"alphaXiv discover, 12-month (saturation round 3)",effective number of sources / provenance-aware LLM aggregation,10,2026-12-10
+E1,49,"OpenAlex semantic, 2026 (saturation round 4)","shared upstream data, common-mode evidence counted as independent verification",25,2026-12-10
+E2,1,AX (difficulty 8),"LLM agent benchmarks for single-cell / multi-omics with decoys, negative controls, planted or permuted effects",14,2026-12-10
+E2,2,OA semantic,LLM agent single-cell benchmark negative control decoy,25,2026-12-10
+E2,3,CO,Benchmark for AI agents on single-cell multiome data with planted effects and known ground truth,20,2026-12-10
+E2,4,AX,"Null datasets, permuted labels, planted effects: false discoveries by data-analysis agents",13,2026-12-10
+E2,5,AX,"Single-cell agents with donor as replicate unit, pseudobulk, pseudoreplication",11,2026-12-10
+E2,6,CO,"Data-analysis agent benchmarks: unanswerable questions, abstention, withholding unsupported conclusions",20,2026-12-10
+E2,7,LA (paper),"Agent benchmarks: planted effect, null hypothesis, false-positive claims in scientific data analysis",15,2026-12-10
+E2,8,WS extended,Single-cell agent benchmark with negative-control or null tasks reporting false discoveries (arXiv 2026),10,2026-12-10
+E2,9,WS extended,Semi-synthetic planted signal in real omics data; AI agents with a known verdict,9,2026-12-10
+E2,10,PM + metadata,(LLM) AND agent AND single-cell AND benchmark,8,2026-12-10
+E2,11,EL,Same intent as #3,0,2026-12-10
+E2,12,UM deep search,"Deep search: agents on omics with decoy or negative-control claims, donor-level replication, null or planted-signal worlds",92 ranked (all titles reviewed; 20 abstracts read),2026-12-10
+E2,13,SS,Do agents on single-cell multiome RNA+ATAC accept unsupported claims; negative controls,30,2026-12-10
+E2,14,WI,"Negative controls, planted effects, synthetic ground truth in LLM agent omics benchmarks",15 passages / 13 articles,2026-12-10
+E2,15,OA keyword full text,"(agent) AND (single-cell OR multiome) AND benchmark AND (negative control OR decoy OR planted OR permut OR spike-in OR null), 2024+, full text",30 of 712,2026-12-10
+E2,16,AX,"Agents on multiome RNA+ATAC, peak–gene claims",17,2026-12-10
+E2,17,AX,Deliberately confounded or trap datasets where the agent should decline the claim,9,2026-12-10
+E2,18,AX,Benchmarks testing refusal or withholding of unsupported claims by scientific agents,15,2026-12-10
+E2,19,OA,"(agent OR LLM) AND (pseudoreplication OR pseudobulk OR donor-level OR replicate unit), 2025+, full text","25 of 3,617",2026-12-10
+E2,20,OA,"GSE194122 / NeurIPS 2021 multimodal / bone-marrow multiome + agent, 2025+, full text",15 of 115,2026-12-10
+E2,21,PM metadata (PMID 43026385),Shirgir et al. 2026 abstract,1,2026-12-10
+E2,22,WF,Thoracic Res Pract letter PDF,0,2026-12-10
+E2,23,AX,NEGATION: agents or LLMs that correctly handle non-independence; guardrails that fail; null results,15,2026-12-10
+E2,24,CO,NEGATION: LLMs correctly identify the unit of analysis and avoid pseudoreplication,20,2026-12-10
+E2,25,"OA (type preprint, 2025-12-10..2026-12-10)","12-month window, preprints, title/abstract keyword (agent+omics+benchmark+null/decoy)",7,2026-12-10
+E2,26,"OA (sources S4306402567, S3005729997)","12-month window, bioRxiv+medRxiv full text (agent + single-cell/multiome + null/permuted/planted/negative control/pseudoreplication)",40 of 120,2026-12-10
+E2,27,OA (source S4306400194),"12-month window, arXiv full text (same terms + benchmark)",40 of 261,2026-12-10
+E2,28,AX (published_after 2025-12-10),"12-month window, recency-ranked: agent audits on single-cell/multi-omic data, false positives, donor replication",12,2026-12-10
+E2,29,BX,"bioRxiv bioinformatics, last 30 days",30 (one day only),2026-12-10
+E2,30,OA list_citations,"Citations and references of the 3 nearest (Zhang & Li, DISCERN, scBench-Long)",5 + 0 + 5 citing; 38 + 48 refs,2026-12-10
+E2,31,PN,Citing papers of DISCERN,0,2026-12-10
+E2,32,LA,Matched clean-control and flawed-analysis pairs measuring agent false positives,15,2026-12-10
+E2,33,WS extended,"Single-cell agent benchmark with pseudobulk or pseudoreplication decoy claims, donor-level verdict",10,2026-12-10
+E2,34,SS,Semi-synthetic or spike-in real single-cell or multiome data used to test whether automated agents report false positives,25,2026-12-10
+E2,35,AX,Benchmarks where agents verify dataset-grounded claims made false by construction,12,2026-12-10
+E2,36,CO,Multi-agent coordinator + specialists on omics; false-positive claims,20,2026-12-10
+E2,37,WS,Omics claims with permuted donor labels; false support rate on multiome,10,2026-12-10
+E2,38,AX,"Real biological data with scripted transformations giving a known verdict, 12-month window",12,2026-12-10
+E2,39,AX,"Mehta & Prajapati pseudoreplication audit (known work, re-verification)",8,2026-12-10
+E3,Q1,WS extended,LLM agent evidence ledger provenance tracking claim verdict cap dependent evidence counted once,9,2026-12-10
+E3,Q2,AX,"LLM agents scientific claims, provenance, counting non-independent evidence as one unit, evidence grading with verdict cap, deterministic gates",15,2026-12-10
+E3,Q3,OA semantic,language model agent evidence provenance claim verification independence grading,25,2026-12-10
+E3,Q4,CS (40),counting non-independent evidence once: dependency-aware aggregation for LLM agents and scientific claim verification,40,2026-12-10
+E3,Q5,LC,dependency-aware evidence counting LLM agents corroboration independent sources provenance,20,2026-12-10
+E3,Q6,WS,"GRADE certainty-of-evidence rules applied to LLM agent verdicts, deterministic cap",10,2026-12-10
+E3,Q7,EL,"LLM agent framework grouping non-independent results (shared samples, preprocessing) into one evidence unit",0,2026-12-10
+E3,Q8,SS,how AI agents for scientific data analysis track provenance and avoid counting correlated results as independent,40,2026-12-10
+E3,Q9,WY,double counting from overlapping cohorts/duplicate publications in meta-analysis; can automated/LLM tools detect it,15,2026-12-10
+E3,Q10,PM,large language model agent provenance evidence grading omics,0,2026-12-10
+E3,Q11,OA keyword,"(pseudoreplication OR non-independent OR double counting) AND LLM AND agent, 2024+",24,2026-12-10
+E3,Q12,UM,evidence accounting layer; results sharing samples/sources/preprocessing as one unit; deterministic tier caps verdict,30,2026-12-10
+E3,Q13,UM,single-cell/multi-omics agents; donor-level rule-based evidence gate,30,2026-12-10
+E3,Q14,OA semantic,automating GRADE certainty-of-evidence with LLMs,20,2026-12-10
+E3,Q15,WS,"taint tracking / information-flow control for LLM agents, data lineage, deterministic policy",10,2026-12-10
+E3,Q16,AX,"discovery agents assigning evidence tiers, capping claim strength unless independent replication",15,2026-12-10
+E3,Q17,AX,"effective number of independent sources in RAG; echoes, citation chains",12,2026-12-10
+E3,Q18,PN,recommend_papers on 5 anchors,0,2026-12-10
+E3,Q19,CS (30),"overlapping samples, non-independent effect sizes, double counting in meta-analysis",30,2026-12-10
+E3,Q20,OA semantic,LLM meta-analysis duplicate patients / overlapping cohorts detection,20,2026-12-10
+E3,Q21,WS,"LLM agent ACMG variant classification, rule-based evidence combination, no double counting",10,2026-12-10
+E3,Q22,OA keyword,"""evidence graph"" OR ""claim-evidence graph"" + agents/provenance/corroboration, 2024+",20,2026-12-10
+E3,Q23,AX (negation),LLMs already discount duplicated evidence; dedup or count-once rules hurt,12,2026-12-10
+E3,Q24,OA semantic (negation),deterministic gate/abstention reduces completion; over-refusal; negative results,20,2026-12-10
+E3,Q25,"AX, published_after 2025-12-10","shared-source evidence, corroboration, provenance, evidence gate, double counting",15,2026-12-10
+E3,Q26,"OA OQL, preprints since 2025-12-10",(LLM OR agent) AND (provenance OR double count OR independent evidence OR shared source OR corroborat OR evidence unit/tier/gate OR verdict cap),"3,767 total; top 25",2026-12-10
+E3,Q27,"OA, bioRxiv + medRxiv only, since 2025-12-10",agent/LLM AND evidence/claim/provenance/audit AND omics/single-cell/DE/pseudoreplication/donor,150 total; 40 reviewed,2026-12-10
+E3,Q28,"OA OQL, preprints since 2025-12-10",(LLM OR agent) AND (double count OR shared/same/independent source OR evidential/source dependence OR copy weight OR echo OR same-trial OR lineage) AND evidence,963 total; 50 reviewed,2026-12-10
+E3,Q29,CS,design effect / effective sample size for correlated evidence in LLM agent verification,25,2026-12-10
+E3,Q30,"LC, from 2025-06","evidence hierarchy, grade cap, verdict, pseudoreplication, donor-level replicate",20,2026-12-10
+E3,Q31,"UM, from 2025-12",verifiers over-credit same study/cohort; grouping by shared origin,30,2026-12-10
+E3,Q32,WS extended,"LLM agent single-cell donor-level pseudoreplication evidence gate ""supported"" verdict",10,2026-12-10
+E3,Q33,SS,frameworks capping an agent's scientific verdict to the strength allowed by a rule-based evidence tier,40,2026-12-10
+E3,Q34,OA semantic,agent enforces experimental unit/biological replicate as evidence unit; ceiling on claim strength,25,2026-12-10
+E3,Q35,"WY, 2023+",AI pipelines enforcing the experimental unit so cells from one individual are not independent,15,2026-12-10
+E3,Q36,"PM, 2024+",(LLM OR LLM agent) AND (pseudoreplication OR non-independent OR double counting OR overlapping cohorts),10,2026-12-10
+E3,Q37,CS,"rule-based evidence sufficiency gate blocking ""supported"" in genomics/single-cell",25,2026-12-10
+E3,Q38,AX,"groups results sharing samples/batch/preprocessing into one evidence unit + rule-based tier, omics",14,2026-12-10
+E3,Q39,OA semantic,"single-cell multiome RNA+ATAC claim verification, same cells/donors counted once, deterministic framework",25,2026-12-10
+E3,Q40,AX,shown-not-enforced vs enforced audit; advisory vs binding verification,15,2026-12-10
+E3,Q41,OA semantic,"detecting studies reusing one dataset/cohort during evidence synthesis, automated",20,2026-12-10
+E3,Q42,BX,"bioinformatics, last 45 days (tool has no keyword search)",30,2026-12-10
+E4,1,Paper Nexus search_papers,"seed titles/IDs (VeriLoop, 2607.26512, Mehta–Prajapati, CONFIRM, MAER, GAVEL-X)",0,2026-12-10
+E4,2,OpenAlex get_work,arXiv:2611.38363; arXiv:2607.26512,2,2026-12-10
+E4,3,OpenAlex search_works,"""pseudoreplication audit language model agents"" (2025+)",0,2026-12-10
+E4,4,OpenAlex search_works,"""CONFIRM neuroimaging evidence gating agent""",1,2026-12-10
+E4,5,OpenAlex search_works,"""Habeeb MAER GAVEL""",0,2026-12-10
+E4,6,alphaXiv discover,"pseudoreplication audit of LLM agent analyses (Mehta, Prajapati)",12,2026-12-10
+E4,7,alphaXiv discover,Habeeb MAER GAVEL-X,11,2026-12-10
+E4,8,WebSearch standard,Mehta Prajapati pseudoreplication audit NeurIPS 2026 workshop,10,2026-12-10
+E4,9,WebSearch standard,Habeeb GAVEL-X MAER agent evidence,15,2026-12-10
+E4,10,WebFetch,neurips.cc/virtual/2026/172626,1,2026-12-10
+E4,11,WebSearch extended,"""pseudoreplication"" LLM agent audit single-cell donors arXiv 2026",9,2026-12-10
+E4,12,WebSearch extended,Mehta Prajapati pseudoreplication openreview agentic AI biological discovery workshop,9,2026-12-10
+E4,13,WebFetch,openreview.net/forum?id=JG5K3D2Sca,0,2026-12-10
+E4,14,WebFetch,neurips.cc workshop 137498; agenticls.github.io; schedule.html,3,2026-12-10
+E4,15,"Lacuna search (paper, 2025-06+)",pseudoreplication LLM agents single-cell DE donor-level audit,10,2026-12-10
+E4,16,OpenAlex search_works fulltext,"""pseudoreplication agents"" (2025+)",15,2026-12-10
+E4,17,alphaXiv discover,agents abstain/withhold unsupported scientific claims; false support vs completion,19,2026-12-10
+E4,18,alphaXiv discover,verifier/gating layer vs task completion; over-refusal,18,2026-12-10
+E4,19,alphaXiv discover,scripted/rule-based baselines matching LLM agents on scientific analysis,12,2026-12-10
+E4,20,alphaXiv discover,audit shown vs enforced; advisory warnings ignored,13,2026-12-10
+E4,21,alphaXiv discover,non-inferiority / pre-registered endpoints for agent safeguards,17,2026-12-10
+E4,22,alphaXiv discover,selective prediction / risk-coverage for agents; decoy tasks,13,2026-12-10
+E4,23,Consensus (n=40),agents abstain/withhold unsupported scientific claims; false support vs completion,40,2026-12-10
+E4,24,Consensus (n=30),rule-based deterministic baseline matches LLM multi-agent system,30,2026-12-10
+E4,25,Consensus (n=30),verifier gate enforced vs advisory ablation,30,2026-12-10
+E4,26,Elicit search_papers,gate withholds support at completion cost; advisory vs enforced,0,2026-12-10
+E4,27,SciSpace search,deterministic evidence gates / verdict caps on research agents (2025–2026),30,2026-12-10
+E4,28,OpenAlex semantic (n=40),abstention/withholding verdict; deterministic gate; scripted baseline,40,2026-12-10
+E4,29,Wiley semanticSearch,agents withholding support under non-independent evidence; gate completion cost,15,2026-12-10
+E4,30,Lacuna search (2025-12+),verifier gate abstention false support completion scientific claims,20,2026-12-10
+E4,31,Undermind search_papers,sample abstract: gate removes false support on decoys at completion cost; shown-not-enforced ablation,30,2026-12-10
+E4,32,Undermind search_papers,sample abstract: scripted analyst matches multi-agent system,25,2026-12-10
+E4,33,OpenAlex list_citations,"references and citing of VeriLoop, evidence-ledger, CONFIRM, EviBound",76,2026-12-10
+E4,34,alphaXiv get_paper_content,CONFIRM full text; VeriLoop full text,2,2026-12-10
+E4,35,OpenAlex get_work,16 candidate abstracts,16,2026-12-10
+E4,36,alphaXiv discover,prompt-level vs architectural enforcement for unsupported claims,15,2026-12-10
+E4,37,alphaXiv discover,single vs multi-agent false claims on analysis tasks,14,2026-12-10
+E4,38,alphaXiv discover,agents in single-cell DE: pseudobulk vs pseudoreplication (negation route),10,2026-12-10
+E4,39,alphaXiv get_paper_content,2612.15333 full text,1,2026-12-10
+E4,40,"OpenAlex search_works (Boolean, ≥2025-12-10)",(LLM/research/data agent) AND (abstain OR withhold OR false support/claim OR overclaiming OR unsupported claim OR false positive) AND (gate OR verifier OR ledger OR deterministic),50,2026-12-10
+E4,41–44,"OpenAlex preview, preprints only, per quarter","same Boolean query, date-sliced Q1–Q4",14/24/50/88,2026-12-10
+E4,45,alphaXiv discover,single-cell/multi-omics agent benchmarks with negative controls or decoys,12,2026-12-10
+E4,46,Lacuna search,"pre-registered non-inferiority margin, agent safeguard task success",15,2026-12-10
+E4,47,Consensus (n=25),agents' false-positive rate on null data vs scripted statistical test,25,2026-12-10
+E4,48,Undermind search_papers,verdict capped at rule-assigned evidence tier; shared donors/cells downgraded,25,2026-12-10
+E4,49,alphaXiv discover,verdict cap / evidence tier / GRADE-like for agents,15,2026-12-10
+E4,50,OpenAlex semantic (n=30),shown-not-enforced audit; non-LLM baseline matches agent,30,2026-12-10
+E4,51,alphaXiv discover,fail-closed verification; coverage cost on true claims,14,2026-12-10
+E4,52,Consensus (n=20),audit-gated abstention omics; coverage cost,20,2026-12-10
+E4,53,OpenAlex list_citations,references and citing of Structure Before Intelligence,24,2026-12-10
+E4,54,alphaXiv discover,p-hacking / preregistration safeguards for LLM agents,10,2026-12-10
+E4,55,PubMed,"LLM agent AND (abstention OR false positive OR verification) AND (single-cell OR omics OR bioinformatics), ≥2025-12-10",7,2026-12-10
+E4,56,alphaXiv discover,non-independent results counted as independent replicate support; withholding with loss on true claims,12,2026-12-10
+E4,57,Consensus (n=20),conservative release of biological claims; withholding vs recall,20,2026-12-10
+E4,58,alphaXiv discover + OpenAlex Boolean,"agents mistaking correlated/repeated observations for independent evidence; ""independent evidence"" AND agents AND (correlated OR lineage OR double counting)",15 + 17,2026-12-10
