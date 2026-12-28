@@ -17,7 +17,8 @@ CLEAN="env -u CONDA_PREFIX -u CONDA_DEFAULT_ENV -u CONDA_SHLVL -u CONDA_EXE -u C
 SK=$BASE/arbiter/serve_key.txt; URL="http://127.0.0.1:$PORT/v1"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
 cd "$CODE/scripts" || exit 1
-curl -s -H "Authorization: Bearer $(cat $SK)" "$URL/models" | grep -q "\"$MODEL\"" || { echo "server on :$PORT does not serve '$MODEL'"; exit 1; }
+# the key is read inside the process, so it never appears on a command line
+$CLEAN $PY -I -c "import urllib.request as u; r=u.Request('$URL/models', headers={'Authorization': 'Bearer '+open('$SK').read().strip()}); print(u.urlopen(r, timeout=20).read().decode())" 2>/dev/null | grep -q "\"$MODEL\"" || { echo "server on :$PORT does not serve '$MODEL'"; exit 1; }
 ACC=$OUTBASE/access_test_$MODEL.json; mkdir -p "$OUTBASE"
 if [ ! -f "$ACC" ]; then
   $CLEAN env PYTHONPATH=$CODE $PY 62_access_control_test.py --tasks "$TASKS" --key "$KEY" --code-root "$CODE" --out "$ACC" \
