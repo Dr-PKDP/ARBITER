@@ -45,13 +45,20 @@ def test_closed_layout_inside_code_root(tmp_path):
     assert res.ok and res.stdout.split() == [str(obj.rna.shape[0]), "0", "0"], (res.stdout, res.stderr[-300:])
 
 
-def test_failed_model_calls_are_not_finished_runs(tmp_path):
+def test_only_transport_and_authorisation_faults_are_executed_again(tmp_path):
     import json
     from arbiter.run_b1 import finished
-    ok = tmp_path / "a.json"; ok.write_text(json.dumps({"status": "verdict"}))
-    bad = tmp_path / "b.json"; bad.write_text(json.dumps({"status": "llm_error"}))
-    torn = tmp_path / "c.json"; torn.write_text("{")
-    assert finished(ok)
-    assert not finished(bad)
+
+    def run(status, note=""):
+        p = tmp_path / f"{abs(hash((status, note)))}.json"
+        p.write_text(json.dumps({"status": status, "turns": [{"note": note}]}))
+        return p
+    assert finished(run("verdict"))
+    assert finished(run("budget_exhausted"))
+    assert finished(run("llm_error", "llm error: HTTP 400: maximum context length is 32768 tokens"))
+    assert not finished(run("llm_error", "llm error: HTTP 401: Unauthorized"))
+    assert not finished(run("llm_error", "llm error: request failed after 4 attempts: URLError"))
+    assert not finished(run("llm_error", "llm error: HTTP 503"))
+    torn = tmp_path / "torn.json"; torn.write_text("{")
     assert not finished(torn)
     assert not finished(tmp_path / "missing.json")

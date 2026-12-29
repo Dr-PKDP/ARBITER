@@ -34,8 +34,10 @@ for SYS in B1 B3; do
   RC=$?; tail -14 "$LOG" | cut -c1-200
   [ $RC -eq 0 ] || { echo "!! $SYS FAILED (exit $RC); run the same command again (finished runs are kept)"; exit 1; }
   RD=$OUT/runs/$MODEL; [ "$SYS" = "B1" ] || RD=$OUT/runs/${MODEL}__$SYS
-  NERR=$($CLEAN $PY -I -c "import json,glob; print(sum(json.load(open(f)).get('status')=='llm_error' for f in glob.glob('$RD/*.json')))")
-  [ "$NERR" = "0" ] || { echo "!! $SYS: $NERR runs ended on a failed model call; nothing is valid yet. Run the same command again after fixing the cause."; exit 1; }
+  NERR=$($CLEAN env PYTHONPATH=$CODE $PY -c "import glob; from pathlib import Path; from arbiter.run_b1 import finished; print(sum(not finished(Path(f)) for f in glob.glob('$RD/*.json')))")
+  NREJ=$($CLEAN $PY -I -c "import json,glob; print(sum(json.load(open(f)).get('status')=='llm_error' for f in glob.glob('$RD/*.json')))")
+  echo "   runs ending on a content rejection by the server (data, no verdict): $((NREJ - NERR))"
+  [ "$NERR" = "0" ] || { echo "!! $SYS: $NERR runs ended on a transport, server or authorisation fault; run the same command again after fixing the cause."; exit 1; }
   D="$OUT/runs/$MODEL"; [ "$SYS" = B1 ] || D="${D}__$SYS"
   NF=$(ls "$D" 2>/dev/null | grep -c '\.json$'); echo "   -> $NF run files in $D (expected 240)"
   [ "$NF" -eq 240 ] || { echo "!! $SYS holds $NF run files, not 240; run the same command again"; exit 1; }

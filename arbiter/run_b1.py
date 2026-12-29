@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import collections
 import json
+import re
 import os
 import sys
 import time
@@ -96,14 +97,24 @@ def main(argv=None) -> int:
     return 0
 
 
+RETRYABLE = re.compile(r"request failed after|Connection (?:refused|reset)|URLError|timed out|RemoteDisconnected|HTTP 5\d\d|"
+                       r"Bad Gateway|Service Unavailable|HTTP 40[13]", re.I)
+
+
 def finished(path: Path) -> bool:
-    """A run counts as done when its file exists and did not end on a failed model call."""
+    """A run counts as done when its file exists and did not end on a transport, server or authorisation fault.
+    A content rejection by the server (any other HTTP 4xx, including a prompt beyond the context length) is a
+    recorded outcome without a verdict and is not executed again."""
     if not path.exists():
         return False
     try:
-        return json.loads(path.read_text()).get("status") != "llm_error"
+        d = json.loads(path.read_text())
     except (OSError, ValueError):
         return False
+    if d.get("status") != "llm_error":
+        return True
+    notes = " ".join((t.get("note") or "") for t in d.get("turns", []))
+    return not RETRYABLE.search(notes)
 
 
 def summarize(runs_dir: Path, by_id: dict) -> None:
