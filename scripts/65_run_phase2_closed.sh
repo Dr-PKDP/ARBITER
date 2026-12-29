@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Phase 2 sweeps of the unaided and the chain-of-analysis baselines (B1, B3) with agent code confined by the kernel (Landlock).
+# Phase 2 sweeps of the four systems (B1, B3, B5, B5c) with agent code confined by the kernel (Landlock).
+# SYSTEMS="B5 B5c" bash 65_run_phase2_closed.sh MODEL ... runs a subset; finished runs are kept.
 # Start inside tmux, model already served (scripts/06_serve_model.sh).
 #   bash 65_run_phase2_closed.sh MODEL [PORT=8765] [WORKERS=8]       MODEL: gpt-oss-120b | qwen3.8-27b
 # Layout (made once by 65_prepare_closed_layout.sh):
@@ -26,7 +27,7 @@ if [ ! -f "$ACC" ]; then
 fi
 $CLEAN $PY -c "import json,sys; sys.exit(0 if json.load(open('$ACC'))['pass'] else 1)" || { echo "REFUSING: access-control record shows a failure"; exit 1; }
 OUT=$OUTBASE/$MODEL; mkdir -p "$OUT"
-for SYS in B1 B3; do
+for SYS in ${SYSTEMS:-B1 B3 B5 B5c}; do
   echo; echo "################ $SYS  $(date '+%H:%M:%S')"
   LOG="$OUT/log_sweep_${SYS}_$(date +%Y%m%d_%H%M%S).txt"
   $CLEAN env PYTHONPATH=$CODE $PY "$CODE/scripts/05_run_b1.py" --system $SYS --closed --bench "$KEY" --tasks-dir "$TASKS" --out "$OUT" --model "$MODEL" \
