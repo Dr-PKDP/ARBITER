@@ -4,19 +4,19 @@ A benchmark and an evidence-accounting framework for language-model agents that 
 Tasks have a verdict that is known by construction. The framework counts results that share cells, donors or preprocessing as one
 evidence unit, assigns an evidence tier by rule, and caps the agent's verdict at what the tier supports.
 
-Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verdict known by construction (confirmatory sweep, held-out failure modes, post hoc analyses). Phase 2 uses tasks built from the paired RNA and ATAC dataset GSE194122 with planted donor, batch and composition structure. Systems B1, B3, B5, B5a and B5c were run with gpt-oss-120b and Qwen3.8-27B. In Phase 1 the evidence-accounting system B5 lowered false support against the coordinated baseline B3 by 58.7 percentage points [95% interval -71.3, -45.3] with gpt-oss-120b and by 36.7 points [-49.3, -24.7] with Qwen3.8-27B. The Phase 2 results are in `results/phase2/`, the Phase 1 results in `results/confirmatory/`, `results/heldout/` and `results/posthoc/`. Every recorded hash is in `docs/HASHES.md`.
+Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verdict known by construction (confirmatory sweep, held-out failure modes, post hoc analyses). Phase 2 uses tasks built from the paired RNA and ATAC dataset GSE194122 with planted donor, batch and composition structure. Systems B1, B3, B5, B5a and B5c were run with gpt-oss-120b and Qwen3.8-27B. In Phase 1 the evidence-accounting system B5 lowered false support against the coordinated baseline B3 by 58.7 percentage points [95% interval -71.3, -45.3] with gpt-oss-120b and by 36.7 points [-49.3, -24.7] with Qwen3.8-27B. The Phase 2 results are in `results/phase2/` and, for the replication with agent code confined by the kernel, `results/phase2_closed/`; the Phase 1 results are in `results/confirmatory/`, `results/heldout/` and `results/posthoc/`. Every recorded hash is in `docs/HASHES.md`.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
 | `arbiter/` | schemas, unit-of-analysis contracts, evidence graph and tier engine, path broker, simulator, decoy generator, checks, oracle, claims, agent loop, systems B1 B3 B5 B5a B5c, analysis, freeze tool, confirmatory analysis, rating sheet, held-out families (`heldout.py`) |
-| `scripts/` | numbered entry points 00 to 60 (see below) and `env.sh` |
+| `scripts/` | numbered entry points 00 to 69 (see below) and `env.sh` |
 | `configs/serving.json` | model serving flags (reasoning parsers per model) |
-| `tests/` | 243 tests; invariants were mutation-checked, the held-out tests too (20 of 20 mutations killed, `scripts/17_mutation_check_heldout.py`) |
+| `tests/` | 245 tests; invariants were mutation-checked, the held-out tests too (20 of 20 mutations killed, `scripts/17_mutation_check_heldout.py`) |
 | `docs/` | hashes, preregistration and sealed specifications, freeze manifests, literature search record (`literature_search_queries.csv`) |
 | `results/` | analysis output of both phases, rating sheet and score; see `results/README.md` |
-| `archive/` | run bundles (prompts, replies, executed code, outputs and verdicts) of the confirmatory and held-out sweeps and of Phase 2 |
+| `archive/` | run bundles (prompts, replies, executed code, outputs and verdicts) of the confirmatory and held-out sweeps and of Phase 2 in the open and closed layouts |
 
 ## Scripts
 
@@ -51,18 +51,20 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `54_component_ablation.py`, `60_phase2_ablation_from_record.py` | framework assembled and reduced one component at a time, on reference claims and as a cap on stored coordinator verdicts |
 | `55_framework_sensitivity.py` | framework verdicts with added metadata columns, altered depth, sparsity, cell numbers and links, 3 to 12 donors, and chains of overlapping cohorts |
 | `56_independent_adjudication.py` | reference verdicts from a joint donor-level model that imports no framework code |
-| `57_phase2_donor_disjoint_program.py`, `59_phase2_build_selection.py`, `64_replication_transfer_all_draws.py` | Phase 2: gene program selected on one cohort's donors only; draws accepted and rejected by the verifiers; transfer over all candidate draws |
+| `57_phase2_donor_disjoint_program.py`, `59_phase2_build_selection.py`, `64_replication_transfer_all_draws.py` | Phase 2: gene program selected on one cohort's donors only; draws accepted and rejected by the verifiers |
 | `61_prepare_closed_benchmark.py`, `62_access_control_test.py` | closed-runner layout (task files with empty `gene_sets` and `meta` under neutral names, manifest and key in a separate folder) and its access-control test; `run_b1.py --closed --bench KEY --tasks-dir TASKS` confines agent code with Landlock |
 | `65_prepare_closed_layout.sh`, `65_run_phase2_closed.sh` | closed layout of the second phase (code copy, task folder, manifest folder) and the sweeps of B1, B3, B5 and B5c run in it; the results are in `results/phase2_closed/` |
 | `66_closed_vs_open.py` | paired comparison of the closed runs with the open runs for every model and system, and a planted-effect check of that comparison |
 | `63_depth_adjusted_controls.py`, `64_replication_transfer_all_draws.py` | Phase 2: depth association and two depth adjustments of the released tasks; transfer of a program selected in one cohort over every candidate draw of the replication family |
+| `67_audit_reanalyses.py` | reanalyses of stored runs with no model call: family-name exposure, family contributions, control-family completion, rationale counts, power, stored-verdict cap |
+| `68_run_guided_closed.py`, `68_run_phase2_guided.sh`, `69_guided_analysis.py` | post hoc guided baselines B1g and B3g on Phase 2 in the closed layout, and their comparison with the closed runs of B1, B3 and B5 (`docs/preregistration/phase2_guided_addendum.md`) |
 
 ## Install and test
 
 ```
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements-pinned.txt && pip install -r requirements-bio.txt && pip install -e .
-python -m pytest -q          # expect 243 passed (the confinement test is skipped on kernels without Landlock) (about 2 minutes on a shared host)
+python -m pytest -q          # expect 245 passed (the confinement test is skipped on kernels without Landlock) (about 2 minutes on a shared host)
 ```
 
 `requirements-pinned.txt` fixes the three libraries (with Python 3.11.16) that determine the benchmark manifest hashes; other versions generate a different benchmark and a different hash. Run the tests from inside the repository folder. Run from a parent folder, an installed older copy of `arbiter` can be imported instead.
@@ -90,6 +92,19 @@ The builder needs `heldout_families_SEALED.md` at the path in `arbiter/heldout.p
 `77bb3d1c71ad8cd63842d55f6628d23df1c1e42eebf710e887aac9cc2aab071b`. The manifest SHA-256 is
 `c2ac35b3c0f76283cc085bf307b775a5cafbc84c29bfc513e30a9f7ea6c7dfd2` with NumPy 2.4.6, SciPy 1.17.1 and pandas 2.3.3. Other versions give a different
 hash (checked with NumPy 2.5.3, SciPy 1.18.1, pandas 3.0.5), so pin these three to reproduce it.
+
+## Phase 2 in the closed layout
+
+The sweep scripts read the server root from `ARBI_BASE` (default `/srv/arbiter_root`). Each model is served first with `scripts/06_serve_model.sh`.
+
+```
+export ARBI_BASE=/path/to/root
+bash scripts/65_prepare_closed_layout.sh FOLDER          # once; FOLDER holds landlock.py, executor.py, run_b1.py, 62_access_control_test.py, 65_run_phase2_closed.sh
+bash "$ARBI_BASE/arbiter_closedrun/scripts/65_run_phase2_closed.sh" MODEL PORT
+bash "$ARBI_BASE/arbiter_closedrun/scripts/68_run_phase2_guided.sh" MODEL PORT
+```
+
+Before the guided sweep, copy `68_run_guided_closed.py` and `68_run_phase2_guided.sh` into `arbiter_closedrun/scripts/` and `posthoc.py` into `arbiter_closedrun/arbiter/`. `scripts/45_phase2_analysis.py`, `66_closed_vs_open.py` and `69_guided_analysis.py` analyse the run folders; each prints its arguments with `--help`, and `67_audit_reanalyses.py` lists them in its header.
 
 ## Integrity of frozen files
 

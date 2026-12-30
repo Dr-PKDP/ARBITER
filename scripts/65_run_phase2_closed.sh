@@ -10,7 +10,7 @@
 # Refuses to start unless the access-control test passes on the folders it is about to use. Resumable.
 set -uo pipefail
 MODEL="${1:?served model name}"; PORT="${2:-8765}"; WORKERS="${3:-8}"
-BASE=/data/pduttapramanik
+BASE=${ARBI_BASE:-/srv/arbiter_root}
 CODE=$BASE/arbiter_closedrun; TASKS=$BASE/arbiter_closed/tasks; KEY=$BASE/arbiter_closed/key
 OUTBASE=$BASE/arbiter_p2out_closed
 PY=$BASE/arbiter/envs/bio/bin/python

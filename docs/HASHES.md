@@ -150,3 +150,20 @@ The archives above contain the run records with the analysis-server path prefix 
 | `results/phase2_closed/phase2_result_closed_qwen3.8-27b.json` | `941780c069c7bda00fd1b84043262f55cac03c1fca7ad6e7837c22f1dd2e64f7` |
 | `results/phase2_closed/planted_effect_check.json` | `3675fb436e552fb532676a36344ce5f2f3c88dabdc15b3518b9b958f06c658c4` |
 | `scripts/66_closed_vs_open.py` | `4b07bbc756cf924d1508e9201f96a95e8dc69132a7f64494840a26ae923438f5` |
+
+
+## Reanalyses and guided baselines on Phase 2
+
+| File | SHA-256 |
+|---|---|
+| `docs/preregistration/phase2_guided_addendum.md` | `0db30c93e3d5d1d96f8a75be55e714b95bcd5d19ce2b48e5c31981ff953980c9` |
+| `arbiter/posthoc.py` | `7d767acfa259f157be2ee6c3b2ae1aab2fba9df57d672d27692e083bf0f1a3db` |
+| `scripts/63_depth_adjusted_controls.py` | `bb05f5b50c5c2995d66d51524b10b511067126ef26212acffddea880fc001cb8` |
+| `scripts/65_prepare_closed_layout.sh` | `4fbdd76d355618988152449305b28ff9edadd0f7451f0aca74ef8608abff7891` |
+| `scripts/65_run_phase2_closed.sh` | `1b78062be915a3454b9bdda1b683b824890163276561c10dd892eb23f955c447` |
+| `scripts/67_audit_reanalyses.py` | `5ad07b4fe7c45951cd1bd06f442c49bef1f7be4a524b57919c35b96ef119e7ce` |
+| `scripts/68_run_guided_closed.py` | `f182b6d99ceac0e10bd78e3aa3fc6e474086f07da4cabf53458ee5dd8d264365` |
+| `scripts/68_run_phase2_guided.sh` | `8d87764a71625445edcd0f3dc4e5b0b93636d084d8e64f6ff0f0d11cb14ced16` |
+| `scripts/69_guided_analysis.py` | `cbcc47200da9ca366476421a21d36ac39b694ddf74f89e6f228a1d39f8c667b5` |
+
+The addendum was committed before any guided run. The guided sweep was started on the analysis server with a copy of `scripts/68_run_phase2_guided.sh` that differs only in its `BASE=` line, which names the server root (SHA-256 `44b3ba927a694432dba3db43ae3ad38aa6eadff54f26348f1913c60b53453641`); the same line was changed in the two `65_` scripts.

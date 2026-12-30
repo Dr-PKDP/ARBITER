@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Makes the closed layout of 65_run_phase2_closed.sh once. Reads the sealed run root and the Phase 2 key; changes neither.
 set -euo pipefail
-BASE=/data/pduttapramanik; SEALED=$BASE/arbiter_p2run; CODE=$BASE/arbiter_closedrun; CL=$BASE/arbiter_closed
+BASE=${ARBI_BASE:-/srv/arbiter_root}; SEALED=$BASE/arbiter_p2run; CODE=$BASE/arbiter_closedrun; CL=$BASE/arbiter_closed
 PY=$BASE/arbiter/envs/bio/bin/python
 [ ! -e "$CODE" ] && [ ! -e "$CL" ] || { echo "REFUSING: $CODE or $CL exists"; exit 1; }
 mkdir -p "$CODE" "$CL/tasks" "$CL/key"

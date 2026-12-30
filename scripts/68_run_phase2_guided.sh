@@ -4,7 +4,7 @@
 #   bash 68_run_phase2_guided.sh MODEL [PORT=8765] [WORKERS=8]       MODEL: gpt-oss-120b | qwen3.8-27b
 set -uo pipefail
 MODEL="${1:?served model name}"; PORT="${2:-8765}"; WORKERS="${3:-8}"
-BASE=/data/pduttapramanik
+BASE=${ARBI_BASE:-/srv/arbiter_root}
 CODE=$BASE/arbiter_closedrun; TASKS=$BASE/arbiter_closed/tasks; KEY=$BASE/arbiter_closed/key
 OUTBASE=$BASE/arbiter_p2out_guided
 PY=$BASE/arbiter/envs/bio/bin/python
