@@ -166,4 +166,4 @@ The archives above contain the run records with the analysis-server path prefix 
 | `scripts/68_run_phase2_guided.sh` | `8d87764a71625445edcd0f3dc4e5b0b93636d084d8e64f6ff0f0d11cb14ced16` |
 | `scripts/69_guided_analysis.py` | `cbcc47200da9ca366476421a21d36ac39b694ddf74f89e6f228a1d39f8c667b5` |
 
-The addendum was committed before any guided run. The guided sweep was started on the analysis server with a copy of `scripts/68_run_phase2_guided.sh` that differs only in its `BASE=` line, which names the server root (SHA-256 `44b3ba927a694432dba3db43ae3ad38aa6eadff54f26348f1913c60b53453641`); the same line was changed in the two `65_` scripts.
+The addendum was committed before any guided run. The copy used on the analysis server of `scripts/68_run_phase2_guided.sh` differs only in its `BASE=` line, which names the server root (SHA-256 `44b3ba927a694432dba3db43ae3ad38aa6eadff54f26348f1913c60b53453641`); the same line was changed in the two `65_` scripts.
