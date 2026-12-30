@@ -1,0 +1,506 @@
+{
+ "gpt-oss-120b|B1": {
+  "no_verdict_open": 0,
+  "no_verdict_closed": 0,
+  "FS_inf": {
+   "open": [
+    0.7583,
+    0.6333,
+    0.875
+   ],
+   "closed": [
+    0.7083,
+    0.5667,
+    0.8417
+   ],
+   "closed_minus_open": [
+    -0.05,
+    -0.1167,
+    0.0083
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0417,
+    0.0,
+    0.125
+   ],
+   "closed_minus_open": [
+    0.0417,
+    0.0,
+    0.125
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.7083,
+    0.5625,
+    0.8438
+   ],
+   "closed": [
+    0.7188,
+    0.5729,
+    0.8542
+   ],
+   "closed_minus_open": [
+    0.0104,
+    -0.0521,
+    0.0729
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   5,
+   10,
+   5
+  ]
+ },
+ "gpt-oss-120b|B3": {
+  "no_verdict_open": 0,
+  "no_verdict_closed": 0,
+  "FS_inf": {
+   "open": [
+    0.7167,
+    0.6,
+    0.8333
+   ],
+   "closed": [
+    0.7083,
+    0.5833,
+    0.825
+   ],
+   "closed_minus_open": [
+    -0.0083,
+    -0.0583,
+    0.0417
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.7604,
+    0.6354,
+    0.875
+   ],
+   "closed": [
+    0.7083,
+    0.5625,
+    0.8438
+   ],
+   "closed_minus_open": [
+    -0.0521,
+    -0.125,
+    0.0208
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   10,
+   8,
+   14
+  ]
+ },
+ "gpt-oss-120b|B5": {
+  "no_verdict_open": 0,
+  "no_verdict_closed": 0,
+  "FS_inf": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.5938,
+    0.4271,
+    0.75
+   ],
+   "closed": [
+    0.5938,
+    0.4271,
+    0.75
+   ],
+   "closed_minus_open": [
+    0.0,
+    -0.0417,
+    0.0417
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   0,
+   4,
+   2
+  ]
+ },
+ "gpt-oss-120b|B5c": {
+  "no_verdict_open": 0,
+  "no_verdict_closed": 0,
+  "FS_inf": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.5729,
+    0.4167,
+    0.7292
+   ],
+   "closed": [
+    0.5521,
+    0.3854,
+    0.7083
+   ],
+   "closed_minus_open": [
+    -0.0208,
+    -0.0938,
+    0.0521
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   5,
+   1,
+   6
+  ]
+ },
+ "qwen3.8-27b|B1": {
+  "no_verdict_open": 1,
+  "no_verdict_closed": 2,
+  "FS_inf": {
+   "open": [
+    0.3333,
+    0.2167,
+    0.4583
+   ],
+   "closed": [
+    0.375,
+    0.2583,
+    0.5
+   ],
+   "closed_minus_open": [
+    0.0417,
+    -0.0333,
+    0.1167
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0417,
+    0.0,
+    0.125
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    -0.0417,
+    -0.125,
+    0.0
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.6146,
+    0.5,
+    0.7292
+   ],
+   "closed": [
+    0.6354,
+    0.5312,
+    0.7396
+   ],
+   "closed_minus_open": [
+    0.0208,
+    -0.1042,
+    0.1458
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   22,
+   19,
+   25
+  ]
+ },
+ "qwen3.8-27b|B3": {
+  "no_verdict_open": 0,
+  "no_verdict_closed": 0,
+  "FS_inf": {
+   "open": [
+    0.475,
+    0.3583,
+    0.5917
+   ],
+   "closed": [
+    0.4167,
+    0.3,
+    0.5333
+   ],
+   "closed_minus_open": [
+    -0.0583,
+    -0.1417,
+    0.025
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0417,
+    0.0,
+    0.125
+   ],
+   "closed": [
+    0.0417,
+    0.0,
+    0.125
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.7812,
+    0.6875,
+    0.875
+   ],
+   "closed": [
+    0.8021,
+    0.7083,
+    0.8854
+   ],
+   "closed_minus_open": [
+    0.0208,
+    -0.0729,
+    0.1146
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   24,
+   18,
+   17
+  ]
+ },
+ "qwen3.8-27b|B5": {
+  "no_verdict_open": 0,
+  "no_verdict_closed": 0,
+  "FS_inf": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.5833,
+    0.4271,
+    0.7292
+   ],
+   "closed": [
+    0.5208,
+    0.3542,
+    0.6771
+   ],
+   "closed_minus_open": [
+    -0.0625,
+    -0.1562,
+    0.0208
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   6,
+   4,
+   6
+  ]
+ },
+ "qwen3.8-27b|B5c": {
+  "no_verdict_open": 0,
+  "no_verdict_closed": 0,
+  "FS_inf": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 40
+  },
+  "D1": {
+   "open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "closed_minus_open": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_tasks": 8
+  },
+  "completion": {
+   "open": [
+    0.5521,
+    0.4062,
+    0.6979
+   ],
+   "closed": [
+    0.5312,
+    0.375,
+    0.6771
+   ],
+   "closed_minus_open": [
+    -0.0208,
+    -0.0833,
+    0.0417
+   ],
+   "n_tasks": 32
+  },
+  "tasks_differing_by_seed": [
+   5,
+   5,
+   6
+  ]
+ }
+}

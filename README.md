@@ -52,8 +52,9 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `55_framework_sensitivity.py` | framework verdicts with added metadata columns, altered depth, sparsity, cell numbers and links, 3 to 12 donors, and chains of overlapping cohorts |
 | `56_independent_adjudication.py` | reference verdicts from a joint donor-level model that imports no framework code |
 | `57_phase2_donor_disjoint_program.py`, `59_phase2_build_selection.py`, `64_replication_transfer_all_draws.py` | Phase 2: gene program selected on one cohort's donors only; draws accepted and rejected by the verifiers; transfer over all candidate draws |
-| `61_prepare_closed_benchmark.py`, `62_access_control_test.py` | closed-runner layout (task files with empty `gene_sets` and `meta` under neutral names, manifest and key in a separate folder) and its access-control test; `05_run_b1.py --closed --bench KEY --tasks-dir TASKS` confines agent code with Landlock; not used in the reported sweeps |
-| `65_prepare_closed_layout.sh`, `65_run_phase2_closed.sh` | closed layout of the second phase (code copy, task folder, manifest folder) and the B1 and B3 sweeps run in it; not used in the reported sweeps |
+| `61_prepare_closed_benchmark.py`, `62_access_control_test.py` | closed-runner layout (task files with empty `gene_sets` and `meta` under neutral names, manifest and key in a separate folder) and its access-control test; `run_b1.py --closed --bench KEY --tasks-dir TASKS` confines agent code with Landlock |
+| `65_prepare_closed_layout.sh`, `65_run_phase2_closed.sh` | closed layout of the second phase (code copy, task folder, manifest folder) and the sweeps of B1, B3, B5 and B5c run in it; the results are in `results/phase2_closed/` |
+| `66_closed_vs_open.py` | paired comparison of the closed runs with the open runs for every model and system, and a planted-effect check of that comparison |
 | `63_depth_adjusted_controls.py`, `64_replication_transfer_all_draws.py` | Phase 2: depth association and two depth adjustments of the released tasks; transfer of a program selected in one cohort over every candidate draw of the replication family |
 
 ## Install and test

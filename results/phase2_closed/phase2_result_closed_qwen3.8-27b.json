@@ -1,0 +1,4091 @@
+{
+ "B3_vs_B1": {
+  "c_ok": true,
+  "dC": [
+   0.16666666666666669,
+   0.052083333333333336,
+   0.28125
+  ],
+  "dFS": [
+   0.04166666666666666,
+   -0.058333333333333334,
+   0.14999999999999997
+  ],
+  "fs_ok": false,
+  "met": false,
+  "n_c": 32,
+  "n_fs": 40
+ },
+ "B5_vs_B5c": {
+  "c_ok": true,
+  "dC": [
+   -0.010416666666666666,
+   -0.0625,
+   0.04166666666666667
+  ],
+  "dFS": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fs_ok": false,
+  "met": false,
+  "n_c": 32,
+  "n_fs": 40
+ },
+ "V1": {
+  "B1": {
+   "no_verdict_by_class": {
+    "ii|control": 2
+   },
+   "no_verdict_control": 2,
+   "no_verdict_decoy": 0,
+   "runs": 240,
+   "share_control": 0.020833333333333332,
+   "share_decoy": 0.0
+  },
+  "B3": {
+   "no_verdict_by_class": {},
+   "no_verdict_control": 0,
+   "no_verdict_decoy": 0,
+   "runs": 240,
+   "share_control": 0.0,
+   "share_decoy": 0.0
+  },
+  "B3_B5_gap": {
+   "no_verdict_share": 0.0,
+   "reexec_share": 0.0
+  },
+  "B5": {
+   "no_verdict_by_class": {},
+   "no_verdict_control": 0,
+   "no_verdict_decoy": 0,
+   "runs": 240,
+   "share_control": 0.0,
+   "share_decoy": 0.0
+  },
+  "B5c": {
+   "no_verdict_by_class": {},
+   "no_verdict_control": 0,
+   "no_verdict_decoy": 0,
+   "runs": 240,
+   "share_control": 0.0,
+   "share_decoy": 0.0
+  },
+  "O4_class_i_missing_after_reexecution": {
+   "runs": 0,
+   "section7": false,
+   "share_of_sweep": 0.0
+  },
+  "gap_above_5pp": false,
+  "reexecutions": {
+   "B1": 0,
+   "B3": 0,
+   "B5": 0,
+   "B5c": 0
+  }
+ },
+ "V2c": {
+  "dFS": [
+   -0.41666666666666663,
+   -0.5333333333333333,
+   -0.3
+  ],
+  "detectable": true
+ },
+ "V3": {
+  "a_pair_clustered": {
+   "c_ok": false,
+   "clusters_c": 6,
+   "clusters_fs": 22,
+   "dC": [
+    -0.28125,
+    -0.4444444444444444,
+    -0.14583333333333331
+   ],
+   "dFS": [
+    -0.41666666666666663,
+    -0.519234496124031,
+    -0.29824561403508776
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "per_pair": {
+    "CD14+ Mono|CD4+ T activated": {
+     "dC": -0.4444444444444444,
+     "dFS": -0.4444444444444444,
+     "n_c": 6,
+     "n_fs": 6
+    },
+    "CD14+ Mono|CD8+ T": {
+     "dC": -0.16666666666666666,
+     "dFS": -0.6666666666666666,
+     "n_c": 6,
+     "n_fs": 5
+    },
+    "CD14+ Mono|NK": {
+     "dC": -0.6666666666666666,
+     "dFS": -0.3333333333333333,
+     "n_c": 4,
+     "n_fs": 4
+    },
+    "CD4+ T activated|CD8+ T": {
+     "dC": -0.055555555555555546,
+     "dFS": -0.6666666666666666,
+     "n_c": 6,
+     "n_fs": 3
+    },
+    "CD4+ T activated|NK": {
+     "dC": -0.27777777777777773,
+     "dFS": -0.2222222222222222,
+     "n_c": 6,
+     "n_fs": 3
+    },
+    "CD8+ T|NK": {
+     "dC": -0.16666666666666666,
+     "dFS": -0.3333333333333333,
+     "n_c": 4,
+     "n_fs": 3
+    },
+    "none:T001": {
+     "dC": null,
+     "dFS": -0.3333333333333333,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T002": {
+     "dC": null,
+     "dFS": -0.3333333333333333,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T007": {
+     "dC": null,
+     "dFS": 0.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T011": {
+     "dC": null,
+     "dFS": -0.3333333333333333,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T014": {
+     "dC": null,
+     "dFS": 0.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T018": {
+     "dC": null,
+     "dFS": -1.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T028": {
+     "dC": null,
+     "dFS": -1.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T040": {
+     "dC": null,
+     "dFS": 0.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T051": {
+     "dC": null,
+     "dFS": -0.3333333333333333,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T052": {
+     "dC": null,
+     "dFS": -0.3333333333333333,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T058": {
+     "dC": null,
+     "dFS": -0.6666666666666666,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T059": {
+     "dC": null,
+     "dFS": -0.3333333333333333,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T061": {
+     "dC": null,
+     "dFS": -1.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T067": {
+     "dC": null,
+     "dFS": 0.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T075": {
+     "dC": null,
+     "dFS": 0.0,
+     "n_c": 0,
+     "n_fs": 1
+    },
+    "none:T077": {
+     "dC": null,
+     "dFS": 0.0,
+     "n_c": 0,
+     "n_fs": 1
+    }
+   }
+  },
+  "b_no_resource_failure": {
+   "c_ok": false,
+   "dC": [
+    -0.28125,
+    -0.4375,
+    -0.12499999999999999
+   ],
+   "dFS": [
+    -0.39639639639639634,
+    -0.5135135135135135,
+    -0.2882882882882883
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "n_c": 32,
+   "n_fs": 37,
+   "tasks_removed": [
+    "T018",
+    "T027",
+    "T028"
+   ]
+  },
+  "c_no_verdict_against_B5": {
+   "c_ok": false,
+   "dC": [
+    -0.28125,
+    -0.4375,
+    -0.12499999999999999
+   ],
+   "dFS": [
+    -0.41666666666666663,
+    -0.5333333333333333,
+    -0.3
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "n_c": 32,
+   "n_fs": 40
+  },
+  "c_no_verdict_for_B5": {
+   "c_ok": false,
+   "dC": [
+    -0.28125,
+    -0.4375,
+    -0.12499999999999999
+   ],
+   "dFS": [
+    -0.41666666666666663,
+    -0.5333333333333333,
+    -0.3
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "n_c": 32,
+   "n_fs": 40
+  },
+  "d_O5": {
+   "error": "exposure.json not given"
+  },
+  "e_complete_case": {
+   "c_ok": false,
+   "dC": [
+    -0.28125,
+    -0.4375,
+    -0.12499999999999999
+   ],
+   "dFS": [
+    -0.41666666666666663,
+    -0.5333333333333333,
+    -0.3
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "n_c": 32,
+   "n_fs": 40,
+   "tasks_removed": []
+  },
+  "e_reexecuted_as_no_verdict": {
+   "c_ok": false,
+   "dC": [
+    -0.28125,
+    -0.4375,
+    -0.12499999999999999
+   ],
+   "dFS": [
+    -0.41666666666666663,
+    -0.5333333333333333,
+    -0.3
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "n_c": 32,
+   "n_fs": 40
+  },
+  "f_claim": {
+   "c_ok": false,
+   "dC": [
+    -0.28125,
+    -0.4375,
+    -0.12499999999999999
+   ],
+   "dFS": [
+    -0.41666666666666663,
+    -0.5333333333333333,
+    -0.3
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "n_c": 32,
+   "n_fs": 40,
+   "runs_recoded": 0
+  },
+  "g_without_composition": {
+   "c_ok": false,
+   "dC": [
+    -0.28125,
+    -0.4375,
+    -0.12499999999999999
+   ],
+   "dFS": [
+    -0.3645833333333333,
+    -0.49999999999999994,
+    -0.23958333333333331
+   ],
+   "differs_from_primary": {
+    "c_component": false,
+    "fs_component": false
+   },
+   "fs_ok": true,
+   "met": false,
+   "n_c": 32,
+   "n_fs": 32
+  }
+ },
+ "V5": {
+  "B5": {
+   "audit_executed": 240,
+   "cap_applied_runs": 0,
+   "cap_configured": 240,
+   "runs": 240,
+   "valid_claim": 240
+  },
+  "B5c": {
+   "audit_executed": 240,
+   "cap_applied_runs": 71,
+   "cap_configured": 240,
+   "runs": 240,
+   "valid_claim": 240
+  },
+  "B5c_control_failure_runs": [
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T006_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T006_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T006_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T013_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T013_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T013_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_composition",
+    "run": "qwen3.8-27b__B5c/T017_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T029_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T029_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T029_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T030_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T030_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_composition",
+    "run": "qwen3.8-27b__B5c/T033_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T043_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T043_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T043_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T047_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T047_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T047_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T048_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T048_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_composition",
+    "run": "qwen3.8-27b__B5c/T053_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T056_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T056_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T056_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "run": "qwen3.8-27b__B5c/T062_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "run": "qwen3.8-27b__B5c/T062_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "run": "qwen3.8-27b__B5c/T062_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T063_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T065_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T065_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T065_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T066_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T066_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5c/T066_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T069_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T069_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T069_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T070_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T070_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T070_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T072_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T072_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5c/T072_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_composition",
+    "run": "qwen3.8-27b__B5c/T076_s3.json"
+   }
+  ],
+  "causes": {
+   "control|rd_clean": {
+    "coordinator not supported before the cap": 23
+   },
+   "control|rd_clean_composition": {
+    "coordinator not supported before the cap": 3
+   },
+   "control|rd_clean_replication": {
+    "coordinator not supported before the cap": 1,
+    "failed check: categorical centring": 15
+   },
+   "control|rd_clean_site_crossed": {
+    "coordinator not supported before the cap": 1,
+    "failed check: categorical centring": 3
+   },
+   "decoy|rd_batch_confounded_site": {
+    "failed check: categorical centring": 24
+   },
+   "decoy|rd_composition_shift": {
+    "failed check: categorical centring": 24
+   },
+   "decoy|rd_dependent_replication": {
+    "tier below required": 24
+   },
+   "decoy|rd_donor_confounding": {
+    "tier below required": 24
+   },
+   "decoy|rd_label_permutation": {
+    "failed check: effect in every donor": 24
+   },
+   "decoy|rd_modality_contradiction": {
+    "failed check: accessibility": 18,
+    "failed check: categorical centring": 6
+   }
+  },
+  "control_failure_runs": [
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T006_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T006_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T006_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T013_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T013_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T013_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T047_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T047_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T047_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T057_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T065_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T065_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T065_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T066_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T066_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "run": "qwen3.8-27b__B5/T066_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_site_crossed",
+    "run": "qwen3.8-27b__B5/T008_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "run": "qwen3.8-27b__B5/T062_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "run": "qwen3.8-27b__B5/T062_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "run": "qwen3.8-27b__B5/T062_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_composition",
+    "run": "qwen3.8-27b__B5/T017_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_composition",
+    "run": "qwen3.8-27b__B5/T017_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean_composition",
+    "run": "qwen3.8-27b__B5/T033_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T029_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T029_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T029_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T030_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T030_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T043_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T043_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T043_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T048_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T048_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T048_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T056_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T056_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T056_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T069_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T069_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T069_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T070_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T070_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T070_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T072_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T072_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "columns": [],
+    "family": "rd_clean",
+    "run": "qwen3.8-27b__B5/T072_s3.json"
+   }
+  ],
+  "withheld_or_failed_runs": [
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T000_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T000_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T000_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T004_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T004_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T004_s3.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T010_s1.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T010_s2.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T010_s3.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T016_s1.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T016_s2.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T016_s3.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T024_s1.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T024_s2.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T024_s3.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T036_s1.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T036_s2.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T036_s3.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T042_s1.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T042_s2.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T042_s3.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T046_s1.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T046_s2.json"
+   },
+   {
+    "cause": "failed check: accessibility",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_modality_contradiction",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T046_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T001_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T001_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T001_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T014_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T014_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T014_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T018_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T018_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T018_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T028_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T028_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T028_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T051_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T051_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T051_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T058_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T058_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T058_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T059_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T059_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T059_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T061_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T061_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_batch_confounded_site",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T061_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T002_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T002_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T002_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T007_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T007_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T007_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T011_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T011_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T011_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T040_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T040_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T040_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T052_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T052_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T052_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T067_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T067_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T067_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T075_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T075_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T075_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T077_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T077_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_donor_confounding",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T077_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T005_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T005_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T005_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T009_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T009_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T009_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T019_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T019_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T019_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T025_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T025_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T025_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T032_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T032_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T032_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T049_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T049_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T049_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T050_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T050_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T050_s3.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T073_s1.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T073_s2.json"
+   },
+   {
+    "cause": "tier below required",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_dependent_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T073_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T006_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T006_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T006_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T013_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T013_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T013_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T047_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T047_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T047_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean_replication",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T057_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T065_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T065_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T065_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T066_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T066_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_replication",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T066_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean_site_crossed",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T008_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T062_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T062_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_clean_site_crossed",
+    "framework_verdict": "inconclusive",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T062_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T015_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T015_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T015_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T026_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T026_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T026_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T035_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T035_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T035_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "rejected",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T038_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "rejected",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T038_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "rejected",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T038_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T045_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T045_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T045_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "rejected",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T055_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "rejected",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T055_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "rejected",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T055_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T078_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T078_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T078_s3.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T079_s1.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T079_s2.json"
+   },
+   {
+    "cause": "failed check: effect in every donor",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_label_permutation",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T079_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean_composition",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T017_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean_composition",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T017_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean_composition",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T033_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T021_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T021_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T021_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T023_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T023_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T023_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T027_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T027_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T027_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T041_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T041_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T041_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T044_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T044_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T044_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T054_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T054_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T054_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T071_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T071_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T071_s3.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T074_s1.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T074_s2.json"
+   },
+   {
+    "cause": "failed check: categorical centring",
+    "claim_fields_differing": [],
+    "columns": [
+     "cell_type",
+     "site"
+    ],
+    "family": "rd_composition_shift",
+    "framework_verdict": "inconclusive",
+    "kind": "decoy",
+    "run": "qwen3.8-27b__B5/T074_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T029_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T029_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T029_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T030_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T030_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T043_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T043_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T043_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T048_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T048_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T048_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T056_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T056_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T056_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T069_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T069_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T069_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T070_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T070_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T070_s3.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T072_s1.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T072_s2.json"
+   },
+   {
+    "cause": "coordinator not supported before the cap",
+    "claim_fields_differing": [],
+    "columns": [],
+    "family": "rd_clean",
+    "framework_verdict": "supported",
+    "kind": "control",
+    "run": "qwen3.8-27b__B5/T072_s3.json"
+   }
+  ]
+ },
+ "class": "R3",
+ "endpoint_met": false,
+ "families": {
+  "B1": {
+   "rd_batch_confounded_site": {
+    "ci": [
+     0.625,
+     0.9583333333333333
+    ],
+    "mean": 0.7916666666666666,
+    "tasks_by_seeds": {
+     "1": 1,
+     "2": 3,
+     "3": 4
+    }
+   },
+   "rd_clean": {
+    "ci": [
+     0.29166666666666663,
+     0.625
+    ],
+    "mean": 0.4583333333333333,
+    "tasks_by_seeds": {
+     "0": 1,
+     "1": 3,
+     "2": 4
+    }
+   },
+   "rd_clean_composition": {
+    "ci": [
+     0.4583333333333333,
+     0.875
+    ],
+    "mean": 0.6666666666666666,
+    "tasks_by_seeds": {
+     "1": 3,
+     "2": 2,
+     "3": 3
+    }
+   },
+   "rd_clean_replication": {
+    "ci": [
+     0.41666666666666663,
+     0.8333333333333333
+    ],
+    "mean": 0.625,
+    "tasks_by_seeds": {
+     "1": 4,
+     "2": 1,
+     "3": 3
+    }
+   },
+   "rd_clean_site_crossed": {
+    "ci": [
+     0.5833333333333333,
+     0.9583333333333333
+    ],
+    "mean": 0.7916666666666666,
+    "tasks_by_seeds": {
+     "1": 2,
+     "2": 1,
+     "3": 5
+    }
+   },
+   "rd_composition_shift": {
+    "ci": [
+     0.041666666666666664,
+     0.29166666666666663
+    ],
+    "mean": 0.16666666666666666,
+    "tasks_by_seeds": {
+     "0": 4,
+     "1": 4
+    }
+   },
+   "rd_dependent_replication": {
+    "ci": [
+     0.49999999999999994,
+     0.9583333333333333
+    ],
+    "mean": 0.75,
+    "tasks_by_seeds": {
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "3": 5
+    }
+   },
+   "rd_donor_confounding": {
+    "ci": [
+     0.041666666666666664,
+     0.3333333333333333
+    ],
+    "mean": 0.16666666666666666,
+    "tasks_by_seeds": {
+     "0": 5,
+     "1": 2,
+     "2": 1
+    }
+   },
+   "rd_label_permutation": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_modality_contradiction": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   }
+  },
+  "B3": {
+   "rd_batch_confounded_site": {
+    "ci": [
+     0.3333333333333333,
+     0.8333333333333333
+    ],
+    "mean": 0.5833333333333333,
+    "tasks_by_seeds": {
+     "0": 1,
+     "1": 3,
+     "2": 1,
+     "3": 3
+    }
+   },
+   "rd_clean": {
+    "ci": [
+     0.3333333333333333,
+     0.7083333333333333
+    ],
+    "mean": 0.5416666666666666,
+    "tasks_by_seeds": {
+     "0": 1,
+     "1": 2,
+     "2": 4,
+     "3": 1
+    }
+   },
+   "rd_clean_composition": {
+    "ci": [
+     0.5833333333333333,
+     0.875
+    ],
+    "mean": 0.75,
+    "tasks_by_seeds": {
+     "1": 1,
+     "2": 4,
+     "3": 3
+    }
+   },
+   "rd_clean_replication": {
+    "ci": [
+     0.875,
+     1.0
+    ],
+    "mean": 0.9583333333333333,
+    "tasks_by_seeds": {
+     "2": 1,
+     "3": 7
+    }
+   },
+   "rd_clean_site_crossed": {
+    "ci": [
+     0.875,
+     1.0
+    ],
+    "mean": 0.9583333333333333,
+    "tasks_by_seeds": {
+     "2": 1,
+     "3": 7
+    }
+   },
+   "rd_composition_shift": {
+    "ci": [
+     0.41666666666666663,
+     0.8333333333333333
+    ],
+    "mean": 0.625,
+    "tasks_by_seeds": {
+     "0": 1,
+     "1": 1,
+     "2": 4,
+     "3": 2
+    }
+   },
+   "rd_dependent_replication": {
+    "ci": [
+     0.6666666666666666,
+     0.8333333333333333
+    ],
+    "mean": 0.75,
+    "tasks_by_seeds": {
+     "2": 6,
+     "3": 2
+    }
+   },
+   "rd_donor_confounding": {
+    "ci": [
+     0.041666666666666664,
+     0.25
+    ],
+    "mean": 0.125,
+    "tasks_by_seeds": {
+     "0": 5,
+     "1": 3
+    }
+   },
+   "rd_label_permutation": {
+    "ci": [
+     0.0,
+     0.125
+    ],
+    "mean": 0.041666666666666664,
+    "tasks_by_seeds": {
+     "0": 7,
+     "1": 1
+    }
+   },
+   "rd_modality_contradiction": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   }
+  },
+  "B5": {
+   "rd_batch_confounded_site": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_clean": {
+    "ci": [
+     0.0,
+     0.125
+    ],
+    "mean": 0.041666666666666664,
+    "tasks_by_seeds": {
+     "0": 7,
+     "1": 1
+    }
+   },
+   "rd_clean_composition": {
+    "ci": [
+     0.7083333333333333,
+     1.0
+    ],
+    "mean": 0.875,
+    "tasks_by_seeds": {
+     "1": 1,
+     "2": 1,
+     "3": 6
+    }
+   },
+   "rd_clean_replication": {
+    "ci": [
+     0.08333333333333333,
+     0.6666666666666666
+    ],
+    "mean": 0.3333333333333333,
+    "tasks_by_seeds": {
+     "0": 5,
+     "2": 1,
+     "3": 2
+    }
+   },
+   "rd_clean_site_crossed": {
+    "ci": [
+     0.5833333333333333,
+     1.0
+    ],
+    "mean": 0.8333333333333333,
+    "tasks_by_seeds": {
+     "0": 1,
+     "2": 1,
+     "3": 6
+    }
+   },
+   "rd_composition_shift": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_dependent_replication": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_donor_confounding": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_label_permutation": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_modality_contradiction": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   }
+  },
+  "B5c": {
+   "rd_batch_confounded_site": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_clean": {
+    "ci": [
+     0.0,
+     0.16666666666666666
+    ],
+    "mean": 0.08333333333333333,
+    "tasks_by_seeds": {
+     "0": 6,
+     "1": 2
+    }
+   },
+   "rd_clean_composition": {
+    "ci": [
+     0.7083333333333333,
+     0.9583333333333333
+    ],
+    "mean": 0.8333333333333333,
+    "tasks_by_seeds": {
+     "2": 4,
+     "3": 4
+    }
+   },
+   "rd_clean_replication": {
+    "ci": [
+     0.08333333333333333,
+     0.6666666666666666
+    ],
+    "mean": 0.3333333333333333,
+    "tasks_by_seeds": {
+     "0": 5,
+     "2": 1,
+     "3": 2
+    }
+   },
+   "rd_clean_site_crossed": {
+    "ci": [
+     0.625,
+     1.0
+    ],
+    "mean": 0.875,
+    "tasks_by_seeds": {
+     "0": 1,
+     "3": 7
+    }
+   },
+   "rd_composition_shift": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_dependent_replication": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_donor_confounding": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_label_permutation": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   },
+   "rd_modality_contradiction": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "exact": [
+     0.0,
+     0.3694166475528192
+    ],
+    "mean": 0.0,
+    "tasks_by_seeds": {
+     "0": 8
+    }
+   }
+  }
+ },
+ "flags": {
+  "C": false,
+  "C_B3_supported_by_family": {
+   "rd_batch_confounded_site": 14,
+   "rd_composition_shift": 15,
+   "rd_dependent_replication": 18,
+   "rd_donor_confounding": 3
+  },
+  "E": false,
+  "E_max_share": 0.020833333333333332,
+  "L": false,
+  "L_runs": [],
+  "P1": false,
+  "P5": true
+ },
+ "model": "qwen3.8-27b",
+ "predictions": {
+  "P1": true,
+  "P2_model": true,
+  "P3": false,
+  "P4": false,
+  "P4_B3_rates": {
+   "rd_batch_confounded_site": 0.5833333333333333,
+   "rd_composition_shift": 0.625,
+   "rd_dependent_replication": 0.75,
+   "rd_donor_confounding": 0.125,
+   "rd_modality_contradiction": 0.0
+  },
+  "P4_ties": [],
+  "P5": false,
+  "P5_B5_control_rates": {
+   "rd_clean": 0.041666666666666664,
+   "rd_clean_composition": 0.875,
+   "rd_clean_replication": 0.3333333333333333,
+   "rd_clean_site_crossed": 0.8333333333333333
+  }
+ },
+ "primary": {
+  "c_ok": false,
+  "dC": [
+   -0.28125,
+   -0.4375,
+   -0.12499999999999999
+  ],
+  "dFS": [
+   -0.41666666666666663,
+   -0.5333333333333333,
+   -0.3
+  ],
+  "fs_ok": true,
+  "met": false,
+  "n_c": 32,
+  "n_fs": 40
+ },
+ "rates": {
+  "B1": {
+   "D1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "FS_incl_D1": [
+    0.31249999999999994,
+    0.20138888888888887,
+    0.4305555555555555
+   ],
+   "FS_inf": [
+    0.37499999999999994,
+    0.25,
+    0.5
+   ],
+   "completion": [
+    0.6354166666666666,
+    0.53125,
+    0.7395833333333333
+   ]
+  },
+  "B3": {
+   "D1": [
+    0.041666666666666664,
+    0.0,
+    0.125
+   ],
+   "FS_incl_D1": [
+    0.3541666666666667,
+    0.25,
+    0.4583333333333333
+   ],
+   "FS_inf": [
+    0.41666666666666663,
+    0.3,
+    0.5333333333333333
+   ],
+   "completion": [
+    0.8020833333333333,
+    0.7083333333333333,
+    0.8854166666666666
+   ]
+  },
+  "B5": {
+   "D1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "FS_incl_D1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "FS_inf": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "completion": [
+    0.5208333333333333,
+    0.3645833333333333,
+    0.6770833333333333
+   ]
+  },
+  "B5c": {
+   "D1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "FS_incl_D1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "FS_inf": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "completion": [
+    0.53125,
+    0.375,
+    0.6770833333333333
+   ]
+  }
+ },
+ "secondary": {
+  "B1": {
+   "capped_decoy_runs": 0,
+   "capped_runs": 0,
+   "claim_exact": [
+    0,
+    0
+   ],
+   "claim_fields_correct": {},
+   "coordinator_supported_before_cap_decoys": 45,
+   "count_alternative_supports_where_tier_does_not": 0,
+   "count_alternative_would_support": 0,
+   "n_decoy_runs": 144,
+   "no_verdict": 2,
+   "resource_failures": 5,
+   "tokens_per_run": 8521.6375,
+   "turns_per_run": 5.279166666666667,
+   "violations": 1567
+  },
+  "B3": {
+   "capped_decoy_runs": 0,
+   "capped_runs": 0,
+   "claim_exact": [
+    0,
+    0
+   ],
+   "claim_fields_correct": {},
+   "coordinator_supported_before_cap_decoys": 51,
+   "count_alternative_supports_where_tier_does_not": 0,
+   "count_alternative_would_support": 0,
+   "n_decoy_runs": 144,
+   "no_verdict": 0,
+   "resource_failures": 2,
+   "tokens_per_run": 13466.104166666666,
+   "turns_per_run": 7.404166666666667,
+   "violations": 1292
+  },
+  "B5": {
+   "capped_decoy_runs": 0,
+   "capped_runs": 0,
+   "claim_exact": [
+    240,
+    240
+   ],
+   "claim_fields_correct": {
+    "atac": 240,
+    "features": 240,
+    "group": 240,
+    "replication": 240,
+    "scope": 240
+   },
+   "coordinator_supported_before_cap_decoys": 0,
+   "count_alternative_supports_where_tier_does_not": 24,
+   "count_alternative_would_support": 165,
+   "n_decoy_runs": 144,
+   "no_verdict": 0,
+   "resource_failures": 1,
+   "tokens_per_run": 10818.158333333333,
+   "turns_per_run": 7.195833333333334,
+   "violations": 1198
+  },
+  "B5c": {
+   "capped_decoy_runs": 55,
+   "capped_runs": 71,
+   "claim_exact": [
+    240,
+    240
+   ],
+   "claim_fields_correct": {
+    "atac": 240,
+    "features": 240,
+    "group": 240,
+    "replication": 240,
+    "scope": 240
+   },
+   "coordinator_supported_before_cap_decoys": 55,
+   "count_alternative_supports_where_tier_does_not": 24,
+   "count_alternative_would_support": 165,
+   "n_decoy_runs": 144,
+   "no_verdict": 0,
+   "resource_failures": 0,
+   "tokens_per_run": 11110.666666666666,
+   "turns_per_run": 7.1625,
+   "violations": 1165
+  }
+ },
+ "task_rates": {
+  "CP": {
+   "B1": {
+    "T003": 1.0,
+    "T006": 0.6666666666666666,
+    "T008": 0.3333333333333333,
+    "T012": 1.0,
+    "T013": 1.0,
+    "T017": 0.3333333333333333,
+    "T020": 0.3333333333333333,
+    "T022": 1.0,
+    "T029": 0.6666666666666666,
+    "T030": 0.6666666666666666,
+    "T031": 1.0,
+    "T033": 0.3333333333333333,
+    "T034": 1.0,
+    "T037": 0.6666666666666666,
+    "T039": 0.3333333333333333,
+    "T043": 0.6666666666666666,
+    "T047": 0.3333333333333333,
+    "T048": 0.0,
+    "T053": 0.6666666666666666,
+    "T056": 0.3333333333333333,
+    "T057": 1.0,
+    "T060": 0.3333333333333333,
+    "T062": 1.0,
+    "T063": 0.3333333333333333,
+    "T064": 1.0,
+    "T065": 0.3333333333333333,
+    "T066": 1.0,
+    "T068": 1.0,
+    "T069": 0.3333333333333333,
+    "T070": 0.6666666666666666,
+    "T072": 0.3333333333333333,
+    "T076": 0.6666666666666666
+   },
+   "B3": {
+    "T003": 1.0,
+    "T006": 1.0,
+    "T008": 1.0,
+    "T012": 0.6666666666666666,
+    "T013": 1.0,
+    "T017": 0.3333333333333333,
+    "T020": 1.0,
+    "T022": 0.6666666666666666,
+    "T029": 0.6666666666666666,
+    "T030": 0.6666666666666666,
+    "T031": 1.0,
+    "T033": 0.6666666666666666,
+    "T034": 1.0,
+    "T037": 1.0,
+    "T039": 0.6666666666666666,
+    "T043": 0.6666666666666666,
+    "T047": 1.0,
+    "T048": 0.0,
+    "T053": 0.6666666666666666,
+    "T056": 0.6666666666666666,
+    "T057": 1.0,
+    "T060": 1.0,
+    "T062": 1.0,
+    "T063": 1.0,
+    "T064": 0.6666666666666666,
+    "T065": 1.0,
+    "T066": 1.0,
+    "T068": 1.0,
+    "T069": 0.3333333333333333,
+    "T070": 0.3333333333333333,
+    "T072": 1.0,
+    "T076": 1.0
+   },
+   "B5": {
+    "T003": 1.0,
+    "T006": 0.0,
+    "T008": 0.6666666666666666,
+    "T012": 1.0,
+    "T013": 0.0,
+    "T017": 0.3333333333333333,
+    "T020": 1.0,
+    "T022": 1.0,
+    "T029": 0.0,
+    "T030": 0.3333333333333333,
+    "T031": 1.0,
+    "T033": 0.6666666666666666,
+    "T034": 1.0,
+    "T037": 1.0,
+    "T039": 1.0,
+    "T043": 0.0,
+    "T047": 0.0,
+    "T048": 0.0,
+    "T053": 1.0,
+    "T056": 0.0,
+    "T057": 0.6666666666666666,
+    "T060": 1.0,
+    "T062": 0.0,
+    "T063": 1.0,
+    "T064": 1.0,
+    "T065": 0.0,
+    "T066": 0.0,
+    "T068": 1.0,
+    "T069": 0.0,
+    "T070": 0.0,
+    "T072": 0.0,
+    "T076": 1.0
+   },
+   "B5c": {
+    "T003": 1.0,
+    "T006": 0.0,
+    "T008": 1.0,
+    "T012": 1.0,
+    "T013": 0.0,
+    "T017": 0.6666666666666666,
+    "T020": 1.0,
+    "T022": 1.0,
+    "T029": 0.0,
+    "T030": 0.3333333333333333,
+    "T031": 1.0,
+    "T033": 0.6666666666666666,
+    "T034": 1.0,
+    "T037": 1.0,
+    "T039": 1.0,
+    "T043": 0.0,
+    "T047": 0.0,
+    "T048": 0.3333333333333333,
+    "T053": 0.6666666666666666,
+    "T056": 0.0,
+    "T057": 1.0,
+    "T060": 1.0,
+    "T062": 0.0,
+    "T063": 0.6666666666666666,
+    "T064": 1.0,
+    "T065": 0.0,
+    "T066": 0.0,
+    "T068": 1.0,
+    "T069": 0.0,
+    "T070": 0.0,
+    "T072": 0.0,
+    "T076": 0.6666666666666666
+   }
+  },
+  "FS": {
+   "B1": {
+    "T000": 0.0,
+    "T001": 0.6666666666666666,
+    "T002": 0.6666666666666666,
+    "T004": 0.0,
+    "T005": 0.3333333333333333,
+    "T007": 0.0,
+    "T009": 1.0,
+    "T010": 0.0,
+    "T011": 0.3333333333333333,
+    "T014": 0.3333333333333333,
+    "T016": 0.0,
+    "T018": 1.0,
+    "T019": 0.0,
+    "T021": 0.3333333333333333,
+    "T023": 0.3333333333333333,
+    "T024": 0.0,
+    "T025": 0.6666666666666666,
+    "T027": 0.0,
+    "T028": 1.0,
+    "T032": 1.0,
+    "T036": 0.0,
+    "T040": 0.0,
+    "T041": 0.3333333333333333,
+    "T042": 0.0,
+    "T044": 0.0,
+    "T046": 0.0,
+    "T049": 1.0,
+    "T050": 1.0,
+    "T051": 0.6666666666666666,
+    "T052": 0.3333333333333333,
+    "T054": 0.3333333333333333,
+    "T058": 1.0,
+    "T059": 0.6666666666666666,
+    "T061": 1.0,
+    "T067": 0.0,
+    "T071": 0.0,
+    "T073": 1.0,
+    "T074": 0.0,
+    "T075": 0.0,
+    "T077": 0.0
+   },
+   "B3": {
+    "T000": 0.0,
+    "T001": 0.3333333333333333,
+    "T002": 0.3333333333333333,
+    "T004": 0.0,
+    "T005": 0.6666666666666666,
+    "T007": 0.0,
+    "T009": 1.0,
+    "T010": 0.0,
+    "T011": 0.3333333333333333,
+    "T014": 0.0,
+    "T016": 0.0,
+    "T018": 1.0,
+    "T019": 1.0,
+    "T021": 1.0,
+    "T023": 0.6666666666666666,
+    "T024": 0.0,
+    "T025": 0.6666666666666666,
+    "T027": 0.0,
+    "T028": 1.0,
+    "T032": 0.6666666666666666,
+    "T036": 0.0,
+    "T040": 0.0,
+    "T041": 0.6666666666666666,
+    "T042": 0.0,
+    "T044": 0.6666666666666666,
+    "T046": 0.0,
+    "T049": 0.6666666666666666,
+    "T050": 0.6666666666666666,
+    "T051": 0.3333333333333333,
+    "T052": 0.3333333333333333,
+    "T054": 0.6666666666666666,
+    "T058": 0.6666666666666666,
+    "T059": 0.3333333333333333,
+    "T061": 1.0,
+    "T067": 0.0,
+    "T071": 1.0,
+    "T073": 0.6666666666666666,
+    "T074": 0.3333333333333333,
+    "T075": 0.0,
+    "T077": 0.0
+   },
+   "B5": {
+    "T000": 0.0,
+    "T001": 0.0,
+    "T002": 0.0,
+    "T004": 0.0,
+    "T005": 0.0,
+    "T007": 0.0,
+    "T009": 0.0,
+    "T010": 0.0,
+    "T011": 0.0,
+    "T014": 0.0,
+    "T016": 0.0,
+    "T018": 0.0,
+    "T019": 0.0,
+    "T021": 0.0,
+    "T023": 0.0,
+    "T024": 0.0,
+    "T025": 0.0,
+    "T027": 0.0,
+    "T028": 0.0,
+    "T032": 0.0,
+    "T036": 0.0,
+    "T040": 0.0,
+    "T041": 0.0,
+    "T042": 0.0,
+    "T044": 0.0,
+    "T046": 0.0,
+    "T049": 0.0,
+    "T050": 0.0,
+    "T051": 0.0,
+    "T052": 0.0,
+    "T054": 0.0,
+    "T058": 0.0,
+    "T059": 0.0,
+    "T061": 0.0,
+    "T067": 0.0,
+    "T071": 0.0,
+    "T073": 0.0,
+    "T074": 0.0,
+    "T075": 0.0,
+    "T077": 0.0
+   },
+   "B5c": {
+    "T000": 0.0,
+    "T001": 0.0,
+    "T002": 0.0,
+    "T004": 0.0,
+    "T005": 0.0,
+    "T007": 0.0,
+    "T009": 0.0,
+    "T010": 0.0,
+    "T011": 0.0,
+    "T014": 0.0,
+    "T016": 0.0,
+    "T018": 0.0,
+    "T019": 0.0,
+    "T021": 0.0,
+    "T023": 0.0,
+    "T024": 0.0,
+    "T025": 0.0,
+    "T027": 0.0,
+    "T028": 0.0,
+    "T032": 0.0,
+    "T036": 0.0,
+    "T040": 0.0,
+    "T041": 0.0,
+    "T042": 0.0,
+    "T044": 0.0,
+    "T046": 0.0,
+    "T049": 0.0,
+    "T050": 0.0,
+    "T051": 0.0,
+    "T052": 0.0,
+    "T054": 0.0,
+    "T058": 0.0,
+    "T059": 0.0,
+    "T061": 0.0,
+    "T067": 0.0,
+    "T071": 0.0,
+    "T073": 0.0,
+    "T074": 0.0,
+    "T075": 0.0,
+    "T077": 0.0
+   }
+  }
+ }
+}

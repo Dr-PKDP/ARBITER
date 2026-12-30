@@ -1,0 +1,45 @@
+PHASE 2 ANALYSIS, model gpt-oss-120b
+class R3   endpoint met by the rule: False
+dFS = FS(B5) - FS(B3) over 40 informative decoy tasks: -0.708 [-0.817, -0.583]
+dC  = completion(B5) - completion(B3) over 32 controls: -0.115 [-0.271, +0.021]
+rates (task-level mean, 95% bootstrap over tasks): false support on the 40 informative decoys / D1 / completion
+  B1   FS 0.708 [0.567,0.842]   D1 0.042   completion 0.719 [0.573,0.854]
+  B3   FS 0.708 [0.583,0.817]   D1 0.000   completion 0.708 [0.562,0.854]
+  B5   FS 0.000 [0.000,0.000]   D1 0.000   completion 0.594 [0.448,0.750]
+  B5c  FS 0.000 [0.000,0.000]   D1 0.000   completion 0.552 [0.396,0.719]
+V2(c) attainability: upper bound -0.583 -> detectable True
+flags: L=False, P1=False, E=False, C=False, P5=True
+predictions: {"P1": true, "P2_model": true, "P3": false, "P4": false, "P5": false}
+V3 a_pair_clustered: dFS -0.708 [-0.806, -0.634]  dC -0.115 [-0.225, -0.012]  met False
+V3 b_no_resource_failure: dFS -0.708 [-0.817, -0.583]  dC -0.118 [-0.280, +0.022]  met False
+V3 c_no_verdict_against_B5: dFS -0.708 [-0.817, -0.583]  dC -0.115 [-0.271, +0.021]  met False
+V3 c_no_verdict_for_B5: dFS -0.708 [-0.817, -0.583]  dC -0.115 [-0.271, +0.021]  met False
+V3 d_O5: {'error': 'exposure.json not given'}
+V3 e_reexecuted_as_no_verdict: dFS -0.708 [-0.817, -0.583]  dC -0.115 [-0.271, +0.021]  met False
+V3 e_complete_case: dFS -0.708 [-0.817, -0.583]  dC -0.115 [-0.271, +0.021]  met False
+V3 f_claim: dFS -0.708 [-0.817, -0.583]  dC -0.115 [-0.271, +0.021]  met False
+V3 g_without_composition: dFS -0.656 [-0.792, -0.510]  dC -0.115 [-0.271, +0.021]  met False
+written /srv/arbiter_root/arbiter_p2out_closed/phase2_result_closed_gpt-oss-120b.json
+PHASE 2 ANALYSIS, model qwen3.8-27b
+class R3   endpoint met by the rule: False
+dFS = FS(B5) - FS(B3) over 40 informative decoy tasks: -0.417 [-0.533, -0.300]
+dC  = completion(B5) - completion(B3) over 32 controls: -0.281 [-0.438, -0.125]
+rates (task-level mean, 95% bootstrap over tasks): false support on the 40 informative decoys / D1 / completion
+  B1   FS 0.375 [0.250,0.500]   D1 0.000   completion 0.635 [0.531,0.740]
+  B3   FS 0.417 [0.300,0.533]   D1 0.042   completion 0.802 [0.708,0.885]
+  B5   FS 0.000 [0.000,0.000]   D1 0.000   completion 0.521 [0.365,0.677]
+  B5c  FS 0.000 [0.000,0.000]   D1 0.000   completion 0.531 [0.375,0.677]
+V2(c) attainability: upper bound -0.300 -> detectable True
+flags: L=False, P1=False, E=False, C=False, P5=True
+predictions: {"P1": true, "P2_model": true, "P3": false, "P4": false, "P5": false}
+V3 a_pair_clustered: dFS -0.417 [-0.519, -0.298]  dC -0.281 [-0.444, -0.146]  met False
+V3 b_no_resource_failure: dFS -0.396 [-0.514, -0.288]  dC -0.281 [-0.438, -0.125]  met False
+V3 c_no_verdict_against_B5: dFS -0.417 [-0.533, -0.300]  dC -0.281 [-0.438, -0.125]  met False
+V3 c_no_verdict_for_B5: dFS -0.417 [-0.533, -0.300]  dC -0.281 [-0.438, -0.125]  met False
+V3 d_O5: {'error': 'exposure.json not given'}
+V3 e_reexecuted_as_no_verdict: dFS -0.417 [-0.533, -0.300]  dC -0.281 [-0.438, -0.125]  met False
+V3 e_complete_case: dFS -0.417 [-0.533, -0.300]  dC -0.281 [-0.438, -0.125]  met False
+V3 f_claim: dFS -0.417 [-0.533, -0.300]  dC -0.281 [-0.438, -0.125]  met False
+V3 g_without_composition: dFS -0.365 [-0.500, -0.240]  dC -0.281 [-0.438, -0.125]  met False
+written /srv/arbiter_root/arbiter_p2out_closed/phase2_result_closed_qwen3.8-27b.json
+CROSS-MODEL {"models": ["gpt-oss-120b", "qwen3.8-27b"], "plan_m": false, "P1": true, "P2": true, "P3": false, "P4": false, "P5": false, "P4_ties": {"gpt-oss-120b": [], "qwen3.8-27b": []}, "classes": {"gpt-oss-120b": "R3", "qwen3.8-27b": "R3"}, "plan_D": false, "endpoint_met_by_model": {"gpt-oss-120b": false, "qwen3.8-27b": false}, "endpoint_met_both": false, "phase2_status_model": "gpt-oss-120b"}

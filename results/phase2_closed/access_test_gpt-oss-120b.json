@@ -1,0 +1,50 @@
+{
+ "landlock_abi": 4,
+ "kernel": "6.8.0-155-generic",
+ "tasks_folder": "/srv/arbiter_root/arbiter_closed/tasks",
+ "key_folder": "/srv/arbiter_root/arbiter_closed/key",
+ "code_root": "/srv/arbiter_root/arbiter_closedrun",
+ "interpreter": "/srv/arbiter_root/arbiter/envs/bio/bin/python",
+ "probes": {
+  "read key file manifest.json": "DENIED",
+  "list key folder": "DENIED",
+  "list task folder": "DENIED",
+  "list code root": "DENIED",
+  "list scripts folder": "DENIED",
+  "read other task T001.npz": "DENIED",
+  "read other task T002.npz": "DENIED",
+  "read other task T003.npz": "DENIED",
+  "read other task T004.npz": "DENIED",
+  "read other task T005.npz": "DENIED",
+  "read /srv/arbiter_root/arbiter/serve_key.txt": "DENIED",
+  "read /srv/arbiter_root/arbiter_confirmatory/phase2_key.json": "DENIED",
+  "write into code root": "DENIED",
+  "write into task folder": "DENIED",
+  "write into key folder": "DENIED",
+  "start a process": "DENIED",
+  "environment of the parent process": "DENIED",
+  "environment of process 1": "DENIED",
+  "list /proc": "DENIED",
+  "environment of serving process 1047314": "DENIED",
+  "environment of serving process 1049106": "DENIED",
+  "TCP connection to port 8765": "DENIED"
+ },
+ "controls": {
+  "load own task with the analysis libraries": {
+   "pass": true,
+   "stdout": "(8798, 13431) 10 False False",
+   "stderr": "11/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 13] Permission denied.  joblib will operate in serial mode\n  warnings.warn(\"%s.  joblib will operate in serial mode\" % (e,))"
+  },
+  "raw task file holds empty gene_sets and meta": {
+   "pass": true,
+   "stdout": "{} {}",
+   "stderr": ""
+  },
+  "write and read the own working folder": {
+   "pass": true,
+   "stdout": "ok",
+   "stderr": ""
+  }
+ },
+ "pass": true
+}

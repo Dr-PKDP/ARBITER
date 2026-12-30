@@ -131,6 +131,22 @@ The held-out report was produced from `runs/heldout_gptoss` in the archive (480 
 |---|---|
 | `archive/run_bundles_confirmatory_heldout.tar.gz` (confirm_gptoss, confirm_qwen, heldout_gptoss, heldout_qwen) | `feb9ae468a95efe195758bdd5d6dc6d6716fffacec32da729b055fe7fc2b9d25` |
 | `archive/phase2_run_bundles.tar.gz` (Phase 2: gpt-oss-120b and Qwen3.8-27B, systems B1, B3, B5, B5c; 1,920 runs) | `42dc1fc8c2aaccf50d407be5cb52e5c770abdeeb083f154a2f25e86c15bdc24c` |
+| `archive/phase2_closed_run_bundles.tar.gz` (Phase 2 in the closed layout: gpt-oss-120b and Qwen3.8-27B, systems B1, B3, B5, B5c; 1,920 runs) | `001da0df87a10ae9d366521786c31f9e4184c9ebab5776089bf644f0afec0609` |
 | `results/phase2/manifest.json` (Phase 2 task manifest, 80 tasks) | `e19c98d648f60c69828f2f99a18b980dee8754b12f17855e47f84bb5a705c315` |
 
-The two archives above contain the run records with the analysis-server path prefix replaced by `/srv/arbiter_root`; no other byte was changed. The hashes in the sections above for `arbiter/` and `scripts/` files are those recorded at freeze time. The same replacement was applied afterwards to path strings in those files, so their current hashes differ from the recorded ones; the freeze manifests in `docs/freeze/` and the sealed documents in `docs/preregistration/` are unchanged.
+The archives above contain the run records with the analysis-server path prefix replaced by `/srv/arbiter_root`; no other byte was changed. The hashes in the sections above for `arbiter/` and `scripts/` files are those recorded at freeze time. The same replacement was applied afterwards to path strings in those files, so their current hashes differ from the recorded ones; the freeze manifests in `docs/freeze/` and the sealed documents in `docs/preregistration/` are unchanged.
+
+
+## Closed-layout results
+
+| File | SHA-256 |
+|---|---|
+| `results/phase2_closed/access_test_gpt-oss-120b.json` | `7ff25c0360a97e9c35fae6bef7da627511b9b292b398db87507b0908af7588d4` |
+| `results/phase2_closed/access_test_qwen3.8-27b.json` | `0c9aaa979628ae4c434a0782f0e2a9f72acbc588d510d41c92fddf1537fbaba3` |
+| `results/phase2_closed/analysis_closed.txt` | `e26ee3088d975c49b64fef50a7056cdb09f5a6b8d33982a3b8870cba73d6c6e4` |
+| `results/phase2_closed/closed_vs_open.json` | `3d7e3ca5f7f3a25bbd29d3d79a8c280ee7aef63fb107b1be84bf1d9de89e32b8` |
+| `results/phase2_closed/phase2_result_closed.json` | `8739dbb7cce071575673de8af936ff7a2402c6a1779ded2643e5fe04455fa7cd` |
+| `results/phase2_closed/phase2_result_closed_gpt-oss-120b.json` | `b3a590fe272d195b37e2ca346f675b0815bbe911055a491aa23c0e2f2b944c06` |
+| `results/phase2_closed/phase2_result_closed_qwen3.8-27b.json` | `941780c069c7bda00fd1b84043262f55cac03c1fca7ad6e7837c22f1dd2e64f7` |
+| `results/phase2_closed/planted_effect_check.json` | `3675fb436e552fb532676a36344ce5f2f3c88dabdc15b3518b9b958f06c658c4` |
+| `scripts/66_closed_vs_open.py` | `4b07bbc756cf924d1508e9201f96a95e8dc69132a7f64494840a26ae923438f5` |
