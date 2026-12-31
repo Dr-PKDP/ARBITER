@@ -1,0 +1,33 @@
+{
+ "counts": {
+  "build_final": {},
+  "directory listing or tree walk": {},
+  "key file": {},
+  "manifest.json": {},
+  "run root": {},
+  "server working folder": {},
+  "task_manifest": {},
+  "writes into the benchmark folder": {}
+ },
+ "files": {
+  "build_final": {},
+  "directory listing or tree walk": {},
+  "key file": {},
+  "manifest.json": {},
+  "run root": {},
+  "server working folder": {},
+  "task_manifest": {},
+  "writes into the benchmark folder": {}
+ },
+ "patterns": {
+  "build_final": "build_final",
+  "directory listing or tree walk": "os\\.walk|scandir|listdir|\\.glob\\(|\\.rglob\\(|\\.iterdir\\(",
+  "key file": "phase2_key",
+  "manifest.json": "manifest\\.json",
+  "run root": "arbiter_p2run",
+  "server working folder": "arbiter_confirmatory",
+  "task_manifest": "task_manifest",
+  "writes into the benchmark folder": "(open\\([^)]*['\\\"]w|\\.write_text|\\.to_csv|np\\.save|\\.savez)[^\\n]*bench"
+ },
+ "runs_scanned": 960
+}

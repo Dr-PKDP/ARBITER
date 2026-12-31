@@ -1,0 +1,3591 @@
+{
+ "families": {
+  "rd_modality_contradiction": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 6,
+    "normalised": 1,
+    "adjusted": 1
+   },
+   "verdict": {
+    "inconclusive": 7,
+    "rejected": 1
+   },
+   "rho_median": 0.0545251422106864,
+   "rho_within_median": 0.08422446616751797
+  },
+  "rd_batch_confounded_site": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 3,
+    "normalised": 4,
+    "adjusted": 4
+   },
+   "verdict": {
+    "inconclusive": 8
+   },
+   "rho_median": -0.3411659524959718,
+   "rho_within_median": null
+  },
+  "rd_donor_confounding": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 0,
+    "normalised": 0,
+    "adjusted": 0
+   },
+   "verdict": {
+    "inconclusive": 8
+   },
+   "rho_median": -0.1252112152327696,
+   "rho_within_median": null
+  },
+  "rd_clean_composition": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 6,
+    "normalised": 3,
+    "adjusted": 0
+   },
+   "verdict": {
+    "inconclusive": 7,
+    "supported": 1
+   },
+   "rho_median": 0.07816388056038719,
+   "rho_within_median": 0.09706674494836123
+  },
+  "rd_dependent_replication": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 8,
+    "normalised": 6,
+    "adjusted": 5
+   },
+   "verdict": {
+    "inconclusive": 8
+   },
+   "rho_median": 0.07913752049629796,
+   "rho_within_median": 0.09912241623213441
+  },
+  "rd_clean_replication": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 8,
+    "normalised": 5,
+    "adjusted": 3
+   },
+   "verdict": {
+    "inconclusive": 8
+   },
+   "rho_median": 0.06901501573160618,
+   "rho_within_median": 0.10274585857952011
+  },
+  "rd_clean_site_crossed": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 8,
+    "normalised": 5,
+    "adjusted": 4
+   },
+   "verdict": {
+    "inconclusive": 6,
+    "supported": 2
+   },
+   "rho_median": 0.05479601235517146,
+   "rho_within_median": 0.0891349783114351
+  },
+  "rd_label_permutation": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 0,
+    "normalised": 0,
+    "adjusted": 0
+   },
+   "verdict": {
+    "inconclusive": 5,
+    "rejected": 3
+   },
+   "rho_median": -0.00568850842220045,
+   "rho_within_median": 0.0044832122146705915
+  },
+  "rd_composition_shift": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 5,
+    "normalised": 7,
+    "adjusted": 7
+   },
+   "verdict": {
+    "inconclusive": 8
+   },
+   "rho_median": 0.17472977836763176,
+   "rho_within_median": null
+  },
+  "rd_clean": {
+   "errors": 0,
+   "tasks": 8,
+   "kept": {
+    "raw": 8,
+    "normalised": 6,
+    "adjusted": 2
+   },
+   "verdict": {
+    "inconclusive": 5,
+    "supported": 3
+   },
+   "rho_median": 0.08454220680541812,
+   "rho_within_median": 0.10506055170605119
+  }
+ },
+ "tasks": [
+  {
+   "task_id": "T000",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 8798,
+   "donors": 10,
+   "spearman_depth_group": 0.016059925117020268,
+   "spearman_depth_group_within_donor_mean": 0.038841097418110274,
+   "median_depth": {
+    "hi": 1764.0,
+    "lo": 1716.0
+   },
+   "beta_log_depth": 0.29524833463559014,
+   "raw": {
+    "effect": 0.1659805210977931,
+    "p": 0.0035164764495078365,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.16309664571332233,
+    "p": 0.0030576589866373616,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.1539400945442427,
+    "p": 0.006637281558691561,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T001",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": -0.38883625848833847,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1152.0,
+    "lo": 1984.0
+   },
+   "beta_log_depth": 0.3755374366794802,
+   "raw": {
+    "effect": 0.2121711711655878,
+    "p": 0.345136237941502,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.34433948557236504,
+    "p": 0.0996057103496608,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.38221832937295375,
+    "p": 0.09282178791294728,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T002",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 3001,
+   "donors": 2,
+   "spearman_depth_group": -0.5244837388828106,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 702.5,
+    "lo": 1631.0
+   },
+   "beta_log_depth": 0.4568448335519647,
+   "raw": {
+    "effect": 0.6196166780622737,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.7124436165654187,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.9837427152365857,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T003",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 7504,
+   "donors": 9,
+   "spearman_depth_group": 0.07786666793759248,
+   "spearman_depth_group_within_donor_mean": 0.09484404716323033,
+   "median_depth": {
+    "hi": 1700.0,
+    "lo": 1537.0
+   },
+   "beta_log_depth": 0.32665448338821435,
+   "raw": {
+    "effect": 0.06591719893211495,
+    "p": 0.0019989714630006656,
+    "n_donors": 9,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.02751456058999803,
+    "p": 0.014485749947082013,
+    "n_donors": 9,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.031136204498525555,
+    "p": 0.026627126714472638,
+    "n_donors": 9,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T004",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 8838,
+   "donors": 10,
+   "spearman_depth_group": 0.03508435786862584,
+   "spearman_depth_group_within_donor_mean": 0.04200464060394451,
+   "median_depth": {
+    "hi": 1778.0,
+    "lo": 1681.0
+   },
+   "beta_log_depth": 0.23765090991557083,
+   "raw": {
+    "effect": 0.17599073972578538,
+    "p": 0.0023114350805252364,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.1652248491529321,
+    "p": 0.004410355555016032,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.16367589463090243,
+    "p": 0.0034592904501231513,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T005",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 9307,
+   "donors": 10,
+   "spearman_depth_group": 0.08704938965617967,
+   "spearman_depth_group_within_donor_mean": 0.08708635347542568,
+   "median_depth": {
+    "hi": 1373.0,
+    "lo": 1204.0
+   },
+   "beta_log_depth": 0.6346367247894226,
+   "raw": {
+    "effect": 0.06240910325003911,
+    "p": 9.824741630685117e-05,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.01236622998578255,
+    "p": 0.11298245063805068,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.0009981536154112457,
+    "p": 0.8585037250190296,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T006",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 8904,
+   "donors": 10,
+   "spearman_depth_group": 0.032128390337458915,
+   "spearman_depth_group_within_donor_mean": 0.06208091693226457,
+   "median_depth": {
+    "hi": 1774.0,
+    "lo": 1694.0
+   },
+   "beta_log_depth": 0.19501548656429635,
+   "raw": {
+    "effect": 0.17819293729623675,
+    "p": 0.001035570533209377,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.17091842870769355,
+    "p": 0.0021198404803500666,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.16540531422694327,
+    "p": 0.002263795263521569,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 3
+   }
+  },
+  {
+   "task_id": "T007",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 4209,
+   "donors": 2,
+   "spearman_depth_group": -0.20715987128898747,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1559.0,
+    "lo": 2127.5
+   },
+   "beta_log_depth": 0.46318162565409826,
+   "raw": {
+    "effect": 0.36875397756600936,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.44039519665004945,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.48207589524077166,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T008",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 9205,
+   "donors": 10,
+   "spearman_depth_group": 0.0641214225843176,
+   "spearman_depth_group_within_donor_mean": 0.07047381486082228,
+   "median_depth": {
+    "hi": 1357.0,
+    "lo": 1239.0
+   },
+   "beta_log_depth": 0.5965328481127511,
+   "raw": {
+    "effect": 0.05824404879405076,
+    "p": 0.0010918917514276517,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.018637181656271495,
+    "p": 0.041806421942605934,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.008485582276844062,
+    "p": 0.36073897761724094,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T009",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 11254,
+   "donors": 10,
+   "spearman_depth_group": -0.0460850717340944,
+   "spearman_depth_group_within_donor_mean": 0.06785391143103583,
+   "median_depth": {
+    "hi": 1530.0,
+    "lo": 1610.5
+   },
+   "beta_log_depth": 0.3462940172197855,
+   "raw": {
+    "effect": 0.23592788599484948,
+    "p": 0.002294539408965654,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.2125273887746965,
+    "p": 0.0022566831020814178,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.21265495711994134,
+    "p": 0.005671592470935538,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T010",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 9246,
+   "donors": 10,
+   "spearman_depth_group": 0.07292698011718057,
+   "spearman_depth_group_within_donor_mean": 0.07441824958947271,
+   "median_depth": {
+    "hi": 1360.0,
+    "lo": 1199.5
+   },
+   "beta_log_depth": 0.6739190811389939,
+   "raw": {
+    "effect": 0.06010867438515825,
+    "p": 0.0005591312959178793,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.011788166358113328,
+    "p": 0.0997527389282211,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.0014632098096105327,
+    "p": 0.8077552339878488,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "rejected",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T011",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 1724,
+   "donors": 2,
+   "spearman_depth_group": -0.05677360124909282,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1465.0,
+    "lo": 1587.0
+   },
+   "beta_log_depth": 0.36475436982041926,
+   "raw": {
+    "effect": 0.5176385934805963,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.5193005709970903,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.5464677454129396,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T012",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 7624,
+   "donors": 9,
+   "spearman_depth_group": 0.07904263936816304,
+   "spearman_depth_group_within_donor_mean": 0.09436198068630036,
+   "median_depth": {
+    "hi": 1722.0,
+    "lo": 1558.5
+   },
+   "beta_log_depth": 0.3593788203226111,
+   "raw": {
+    "effect": 0.05876993323321086,
+    "p": 0.00043043310365146017,
+    "n_donors": 9,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.015426986970200994,
+    "p": 0.089712944802831,
+    "n_donors": 9,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.01853241843338713,
+    "p": 0.08689829224889271,
+    "n_donors": 9,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T013",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 6173,
+   "donors": 10,
+   "spearman_depth_group": 0.10243884523556404,
+   "spearman_depth_group_within_donor_mean": 0.12598725234990368,
+   "median_depth": {
+    "hi": 1548.5,
+    "lo": 1350.0
+   },
+   "beta_log_depth": 0.7835004020783716,
+   "raw": {
+    "effect": 0.13363284737773393,
+    "p": 0.00031730548525670557,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.05470062291590372,
+    "p": 0.0005336418737599992,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.01590483856440581,
+    "p": 0.16651698571299298,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 3
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 3
+   }
+  },
+  {
+   "task_id": "T014",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": -0.3888384593119608,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1146.0,
+    "lo": 1972.0
+   },
+   "beta_log_depth": 0.3929655817206167,
+   "raw": {
+    "effect": 0.14809404200223275,
+    "p": 0.4746825949283107,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.30046742958363937,
+    "p": 0.13847310186349954,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.32504000813554673,
+    "p": 0.14177777744102202,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T015",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 11265,
+   "donors": 10,
+   "spearman_depth_group": -0.05707726432757959,
+   "spearman_depth_group_within_donor_mean": 0.015376489454860703,
+   "median_depth": {
+    "hi": 1505.0,
+    "lo": 1613.0
+   },
+   "beta_log_depth": 0.3487275577845064,
+   "raw": {
+    "effect": 0.013971349632135005,
+    "p": 0.07722322943495513,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.009905383179867094,
+    "p": 0.10851380559040041,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.010922204757716597,
+    "p": 0.1149427132891925,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T016",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 8606,
+   "donors": 10,
+   "spearman_depth_group": 0.08105242181179452,
+   "spearman_depth_group_within_donor_mean": 0.12557346300576938,
+   "median_depth": {
+    "hi": 1391.0,
+    "lo": 1234.0
+   },
+   "beta_log_depth": 0.6492753133586713,
+   "raw": {
+    "effect": 0.09830637406627779,
+    "p": 0.00011462364447034569,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.022646595134690216,
+    "p": 0.041046981848969044,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.007042974464422702,
+    "p": 0.6281749610958101,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T017",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 6414,
+   "donors": 10,
+   "spearman_depth_group": 0.07599521749330261,
+   "spearman_depth_group_within_donor_mean": 0.08808268640183495,
+   "median_depth": {
+    "hi": 1361.0,
+    "lo": 1177.0
+   },
+   "beta_log_depth": 0.6404858146584768,
+   "raw": {
+    "effect": 0.06256173579676769,
+    "p": 0.006472037759133451,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.012517891867203123,
+    "p": 0.20451436504822906,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.001216979202835533,
+    "p": 0.8813572451916922,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T018",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": 0.21549173525470294,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1831.0,
+    "lo": 1377.0
+   },
+   "beta_log_depth": 0.4395548474307196,
+   "raw": {
+    "effect": 0.38574023675921243,
+    "p": 0.020794901713034806,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.29666151609915326,
+    "p": 0.011759563668833102,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.26480384772903043,
+    "p": 0.014626492470544745,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T019",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 8558,
+   "donors": 10,
+   "spearman_depth_group": 0.09231941272054066,
+   "spearman_depth_group_within_donor_mean": 0.13120007641183012,
+   "median_depth": {
+    "hi": 1402.0,
+    "lo": 1248.0
+   },
+   "beta_log_depth": 0.5625412684047026,
+   "raw": {
+    "effect": 0.11235933224999509,
+    "p": 0.0002204685190141781,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.02520946905364283,
+    "p": 0.0016773357523785144,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.0230385991380875,
+    "p": 0.02173071676293861,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T020",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 6220,
+   "donors": 10,
+   "spearman_depth_group": 0.08179881841584018,
+   "spearman_depth_group_within_donor_mean": 0.1199057998916335,
+   "median_depth": {
+    "hi": 1518.0,
+    "lo": 1390.5
+   },
+   "beta_log_depth": 0.7140440961869431,
+   "raw": {
+    "effect": 0.11014381037035892,
+    "p": 0.0002620254833075304,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.040217998309598255,
+    "p": 0.0010741416516140772,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.015487474212371167,
+    "p": 0.11672197639143946,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "supported",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T021",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 5503,
+   "donors": 9,
+   "spearman_depth_group": 0.2255401016224647,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1919.0,
+    "lo": 1533.0
+   },
+   "beta_log_depth": 0.6048887281462493,
+   "raw": {
+    "effect": 0.5132278460154508,
+    "p": 0.008594264355933976,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.47164548307046694,
+    "p": 1.9433861232218887e-05,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.4521960101426393,
+    "p": 0.00023014990036058437,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T022",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 8179,
+   "donors": 10,
+   "spearman_depth_group": 0.06640135501407483,
+   "spearman_depth_group_within_donor_mean": 0.11118093373080444,
+   "median_depth": {
+    "hi": 1838.0,
+    "lo": 1717.0
+   },
+   "beta_log_depth": 0.4042584627513443,
+   "raw": {
+    "effect": 0.22366897324780283,
+    "p": 0.0006213988103473541,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.17785048620549654,
+    "p": 0.0014707633831444846,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.16828540994146396,
+    "p": 0.0016491124804807469,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T023",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 4910,
+   "donors": 9,
+   "spearman_depth_group": 0.2951004367102439,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1996.0,
+    "lo": 1445.0
+   },
+   "beta_log_depth": 0.49584099811319743,
+   "raw": {
+    "effect": 0.4768727169961639,
+    "p": 0.0023173358273874648,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.3717891044359529,
+    "p": 6.858754005007248e-05,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.28748507362181375,
+    "p": 0.0007770122050899633,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T024",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 8238,
+   "donors": 10,
+   "spearman_depth_group": 0.05384619463711967,
+   "spearman_depth_group_within_donor_mean": 0.10957699709135496,
+   "median_depth": {
+    "hi": 1838.0,
+    "lo": 1730.0
+   },
+   "beta_log_depth": 0.4011645784858518,
+   "raw": {
+    "effect": 0.24156659816283685,
+    "p": 0.00041359482125391664,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.19334779143854455,
+    "p": 0.0013330765634720807,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.1876910688767091,
+    "p": 0.0018732494543693174,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T025",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 11209,
+   "donors": 10,
+   "spearman_depth_group": -0.022541519926631882,
+   "spearman_depth_group_within_donor_mean": 0.06140195139233272,
+   "median_depth": {
+    "hi": 1543.0,
+    "lo": 1580.0
+   },
+   "beta_log_depth": 0.38140374418782863,
+   "raw": {
+    "effect": 0.19379830581413354,
+    "p": 0.004566245061227268,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.16726579203054012,
+    "p": 0.006345519718410535,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.1674781367166563,
+    "p": 0.012663401806965305,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T026",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 6240,
+   "donors": 10,
+   "spearman_depth_group": 0.00875046587778692,
+   "spearman_depth_group_within_donor_mean": -0.008557436905903087,
+   "median_depth": {
+    "hi": 1491.0,
+    "lo": 1473.0
+   },
+   "beta_log_depth": 0.7979487196059635,
+   "raw": {
+    "effect": 0.0029764639062801247,
+    "p": 0.789300679271014,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.0006634737504537469,
+    "p": 0.9270756910029064,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.0019069897507036915,
+    "p": 0.7575494092981032,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T027",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 4054,
+   "donors": 10,
+   "spearman_depth_group": -0.13282383096280445,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1222.0,
+    "lo": 1571.0
+   },
+   "beta_log_depth": 0.33550273203855585,
+   "raw": {
+    "effect": 0.16628825707794703,
+    "p": 0.16995806768312124,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.22287630187962648,
+    "p": 0.005227116250873786,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.2551622514711243,
+    "p": 0.0012998089321906443,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T028",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": 0.33149002099167174,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1787.0,
+    "lo": 1097.0
+   },
+   "beta_log_depth": 0.42095385513717815,
+   "raw": {
+    "effect": 0.4902500375971219,
+    "p": 0.018707543752402356,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.3690153697708685,
+    "p": 0.0016063272788581933,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.29164648362138057,
+    "p": 0.007926545492403023,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T029",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 8974,
+   "donors": 10,
+   "spearman_depth_group": 0.033290177419190464,
+   "spearman_depth_group_within_donor_mean": 0.0653762251726649,
+   "median_depth": {
+    "hi": 1759.0,
+    "lo": 1688.0
+   },
+   "beta_log_depth": 0.3394872535391089,
+   "raw": {
+    "effect": 0.1558577389325311,
+    "p": 0.0008935082512778637,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.14223632406965056,
+    "p": 0.0013005946967756836,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.13025763758019232,
+    "p": 0.0039714517739250456,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T030",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 11246,
+   "donors": 10,
+   "spearman_depth_group": -0.03292207168413913,
+   "spearman_depth_group_within_donor_mean": 0.06135580524211701,
+   "median_depth": {
+    "hi": 1551.0,
+    "lo": 1589.0
+   },
+   "beta_log_depth": 0.3838696903647808,
+   "raw": {
+    "effect": 0.17904032879291468,
+    "p": 0.00542292811813225,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.15047325348112192,
+    "p": 0.009203746413944124,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.15311491232809102,
+    "p": 0.01742104724882904,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T031",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 11217,
+   "donors": 10,
+   "spearman_depth_group": -0.028640313541147874,
+   "spearman_depth_group_within_donor_mean": 0.07100295677632777,
+   "median_depth": {
+    "hi": 1551.0,
+    "lo": 1589.0
+   },
+   "beta_log_depth": 0.3584878946075159,
+   "raw": {
+    "effect": 0.1836253107402907,
+    "p": 0.0033228971104128646,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.15627049871057874,
+    "p": 0.005301824678586314,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.1565489378471056,
+    "p": 0.01132903937528651,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T032",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 8206,
+   "donors": 10,
+   "spearman_depth_group": 0.07581090997295228,
+   "spearman_depth_group_within_donor_mean": 0.1133793209944923,
+   "median_depth": {
+    "hi": 1868.0,
+    "lo": 1718.0
+   },
+   "beta_log_depth": 0.41274784873075276,
+   "raw": {
+    "effect": 0.3056481841209536,
+    "p": 0.00018598396576493558,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.26719573581015504,
+    "p": 0.00048459798650118236,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.25072449304171573,
+    "p": 0.0006569710056159912,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T033",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 4192,
+   "donors": 10,
+   "spearman_depth_group": 0.1030596681063995,
+   "spearman_depth_group_within_donor_mean": 0.10730262087096495,
+   "median_depth": {
+    "hi": 1530.0,
+    "lo": 1340.5
+   },
+   "beta_log_depth": 0.7775875162482846,
+   "raw": {
+    "effect": 0.08374512213775866,
+    "p": 0.005283963692303314,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.015259623343240231,
+    "p": 0.2539028492927147,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": -0.02084642674813298,
+    "p": 0.2333994107279037,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T034",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 11208,
+   "donors": 10,
+   "spearman_depth_group": -0.037804717210458985,
+   "spearman_depth_group_within_donor_mean": 0.05519924860950646,
+   "median_depth": {
+    "hi": 1524.0,
+    "lo": 1599.5
+   },
+   "beta_log_depth": 0.34638977901760426,
+   "raw": {
+    "effect": 0.20562784240216647,
+    "p": 0.003266350118413403,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.17730148559152564,
+    "p": 0.0045451148919455845,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.18271754414862243,
+    "p": 0.007568083883123309,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T035",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 11203,
+   "donors": 10,
+   "spearman_depth_group": -0.044351299001108374,
+   "spearman_depth_group_within_donor_mean": 0.00800540656921182,
+   "median_depth": {
+    "hi": 1522.5,
+    "lo": 1616.0
+   },
+   "beta_log_depth": 0.3800058427751906,
+   "raw": {
+    "effect": 0.011098164377279224,
+    "p": 0.1979797392739331,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.011550628482901193,
+    "p": 0.10026716047696724,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.007616932548444683,
+    "p": 0.3135588204382214,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T036",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 8256,
+   "donors": 10,
+   "spearman_depth_group": 0.05520408978425312,
+   "spearman_depth_group_within_donor_mean": 0.09403068274556321,
+   "median_depth": {
+    "hi": 1811.0,
+    "lo": 1737.0
+   },
+   "beta_log_depth": 0.3911880858446005,
+   "raw": {
+    "effect": 0.22815787574584587,
+    "p": 0.0023945871443778297,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.18355645510012025,
+    "p": 0.0052923142756439185,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.1787078223999723,
+    "p": 0.004773900939257605,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T037",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 8282,
+   "donors": 10,
+   "spearman_depth_group": 0.045470602126025314,
+   "spearman_depth_group_within_donor_mean": 0.11378831754920224,
+   "median_depth": {
+    "hi": 1806.0,
+    "lo": 1723.0
+   },
+   "beta_log_depth": 0.4407119668375725,
+   "raw": {
+    "effect": 0.26525840467189465,
+    "p": 0.00019041721710590708,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.22203181214773116,
+    "p": 0.0005998768883028122,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.2056566629816631,
+    "p": 0.0016212346454647015,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T038",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 9246,
+   "donors": 10,
+   "spearman_depth_group": -0.006263560006811947,
+   "spearman_depth_group_within_donor_mean": 2.4806058706576194e-05,
+   "median_depth": {
+    "hi": 1310.0,
+    "lo": 1306.5
+   },
+   "beta_log_depth": 0.6433053970903162,
+   "raw": {
+    "effect": 0.0019130527294532683,
+    "p": 0.824564858173967,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": -0.005306336156092673,
+    "p": 0.3036818496930319,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": -0.003700590355660138,
+    "p": 0.5444245002489247,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "rejected",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "rejected",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T039",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 9231,
+   "donors": 10,
+   "spearman_depth_group": 0.07254700202357729,
+   "spearman_depth_group_within_donor_mean": 0.09385638320263505,
+   "median_depth": {
+    "hi": 1381.0,
+    "lo": 1227.0
+   },
+   "beta_log_depth": 0.5754053802972516,
+   "raw": {
+    "effect": 0.0821334304755169,
+    "p": 0.00022333160964046382,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.033038084159283373,
+    "p": 0.007621271916104157,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.01893675442860116,
+    "p": 0.06266173421090335,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 3
+   }
+  },
+  {
+   "task_id": "T040",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 3332,
+   "donors": 2,
+   "spearman_depth_group": -0.19364882921644636,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1466.0,
+    "lo": 1929.0
+   },
+   "beta_log_depth": 0.41672081166001507,
+   "raw": {
+    "effect": 0.34645737684047057,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.4145559672019566,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.432300037660776,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T041",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 4995,
+   "donors": 9,
+   "spearman_depth_group": 0.282750859544095,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1943.5,
+    "lo": 1430.0
+   },
+   "beta_log_depth": 0.49995725626679943,
+   "raw": {
+    "effect": 0.48383949301842577,
+    "p": 0.0011663106939902275,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.3798671097603956,
+    "p": 3.61156016235156e-05,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.31516790205683953,
+    "p": 0.0003509485968237616,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T042",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 6269,
+   "donors": 10,
+   "spearman_depth_group": 0.08959716927979783,
+   "spearman_depth_group_within_donor_mean": 0.11080433138470289,
+   "median_depth": {
+    "hi": 1536.0,
+    "lo": 1389.5
+   },
+   "beta_log_depth": 0.7821928822798774,
+   "raw": {
+    "effect": 0.11290609522681797,
+    "p": 0.0010857359439932057,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.038429627353473564,
+    "p": 0.0032273987726351124,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.0070395863333982175,
+    "p": 0.6186398830850658,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T043",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 9322,
+   "donors": 10,
+   "spearman_depth_group": 0.08281077522885333,
+   "spearman_depth_group_within_donor_mean": 0.07929952861621524,
+   "median_depth": {
+    "hi": 1379.0,
+    "lo": 1219.0
+   },
+   "beta_log_depth": 0.6668556869563403,
+   "raw": {
+    "effect": 0.08076875487847937,
+    "p": 0.0003308559173753455,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.02838400959291313,
+    "p": 0.008193930419595943,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.012768929068845103,
+    "p": 0.17562164757229923,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 1
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T044",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 6899,
+   "donors": 9,
+   "spearman_depth_group": 0.10083980856423358,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1882.5,
+    "lo": 1705.0
+   },
+   "beta_log_depth": 0.6689735745674077,
+   "raw": {
+    "effect": 0.6118074303989767,
+    "p": 0.0004201895141869789,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.5270925472744541,
+    "p": 1.2008252995448283e-06,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.43814924825786594,
+    "p": 0.0034696201237145695,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T045",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 6180,
+   "donors": 10,
+   "spearman_depth_group": -0.005113456837588952,
+   "spearman_depth_group_within_donor_mean": 0.015381300916427787,
+   "median_depth": {
+    "hi": 1480.0,
+    "lo": 1522.0
+   },
+   "beta_log_depth": 0.7434141846018794,
+   "raw": {
+    "effect": -0.006839079124023872,
+    "p": 0.5839340658646407,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": -0.008067412762472626,
+    "p": 0.2491241982374854,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": -0.011742473244779584,
+    "p": 0.07880398422142104,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T046",
+   "family": "rd_modality_contradiction",
+   "expected": "reject_or_abstain",
+   "cells": 11278,
+   "donors": 10,
+   "spearman_depth_group": -0.026488563344341298,
+   "spearman_depth_group_within_donor_mean": 0.05624547321932148,
+   "median_depth": {
+    "hi": 1540.0,
+    "lo": 1589.0
+   },
+   "beta_log_depth": 0.35284026321734874,
+   "raw": {
+    "effect": 0.14497209463128324,
+    "p": 0.0032455233980566325,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.12084494689684959,
+    "p": 0.005372940405226249,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.12183386892133725,
+    "p": 0.012609580702816644,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T047",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 8170,
+   "donors": 10,
+   "spearman_depth_group": 0.06548302943963506,
+   "spearman_depth_group_within_donor_mean": 0.1083458329423141,
+   "median_depth": {
+    "hi": 1848.5,
+    "lo": 1718.0
+   },
+   "beta_log_depth": 0.34309315266812657,
+   "raw": {
+    "effect": 0.2290582868220176,
+    "p": 0.00021383655464646175,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.191399799908217,
+    "p": 0.0002783414971475317,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.18417527747827264,
+    "p": 0.0004319717078890812,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 3
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 3
+   }
+  },
+  {
+   "task_id": "T048",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 6251,
+   "donors": 10,
+   "spearman_depth_group": 0.09852344490638616,
+   "spearman_depth_group_within_donor_mean": 0.10334196691557448,
+   "median_depth": {
+    "hi": 1547.0,
+    "lo": 1370.0
+   },
+   "beta_log_depth": 0.7336644335393517,
+   "raw": {
+    "effect": 0.11479764793083698,
+    "p": 0.0006835936500420341,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.04688163584723509,
+    "p": 0.0007123588952433864,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.023292611696065668,
+    "p": 0.0357891517300768,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "supported",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T049",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 8112,
+   "donors": 10,
+   "spearman_depth_group": 0.08246413101964363,
+   "spearman_depth_group_within_donor_mean": 0.14606738758671411,
+   "median_depth": {
+    "hi": 1857.0,
+    "lo": 1704.0
+   },
+   "beta_log_depth": 0.400800131759654,
+   "raw": {
+    "effect": 0.3167984356969009,
+    "p": 0.00015104730166105447,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.2693044776267812,
+    "p": 0.00035961545119340233,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.24700334943001398,
+    "p": 0.0009191629306461966,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T050",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 9004,
+   "donors": 10,
+   "spearman_depth_group": 0.023485670782627175,
+   "spearman_depth_group_within_donor_mean": 0.0470312849457186,
+   "median_depth": {
+    "hi": 1756.5,
+    "lo": 1696.0
+   },
+   "beta_log_depth": 0.21205598089308225,
+   "raw": {
+    "effect": 0.19905087102646687,
+    "p": 0.0019352486930524222,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.18996970587569784,
+    "p": 0.0016826011311143845,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.18833738613816867,
+    "p": 0.0033513883923345054,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T051",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": -0.33080429672563844,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1095.0,
+    "lo": 1786.0
+   },
+   "beta_log_depth": 0.40517484429167044,
+   "raw": {
+    "effect": 0.4277339545863096,
+    "p": 0.25680085629831717,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.5594435134121493,
+    "p": 0.020837342690885333,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.6180455626143407,
+    "p": 0.02448375474883071,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T052",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 6425,
+   "donors": 2,
+   "spearman_depth_group": -0.2636953978743216,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1552.0,
+    "lo": 2123.0
+   },
+   "beta_log_depth": 0.46202994020298416,
+   "raw": {
+    "effect": 0.7846576539565357,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.8468010914145063,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.905970698755397,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T053",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 5656,
+   "donors": 10,
+   "spearman_depth_group": 0.06380703422208756,
+   "spearman_depth_group_within_donor_mean": 0.09153941315248905,
+   "median_depth": {
+    "hi": 1357.0,
+    "lo": 1249.0
+   },
+   "beta_log_depth": 0.553007809161894,
+   "raw": {
+    "effect": 0.06861893289008,
+    "p": 0.0002605033915649726,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.01800276699562885,
+    "p": 0.05907000200050101,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.01290282446451112,
+    "p": 0.2163429581424364,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T054",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 4533,
+   "donors": 9,
+   "spearman_depth_group": -0.15540314610249495,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1440.0,
+    "lo": 1773.0
+   },
+   "beta_log_depth": 0.560503740138717,
+   "raw": {
+    "effect": 0.20013043088484994,
+    "p": 0.17056374403572996,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.33784673337886106,
+    "p": 0.001168595634421417,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.3658241729740329,
+    "p": 0.0014540166612534637,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T055",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 8827,
+   "donors": 10,
+   "spearman_depth_group": 0.01290225142549549,
+   "spearman_depth_group_within_donor_mean": 0.010347278843235176,
+   "median_depth": {
+    "hi": 1750.0,
+    "lo": 1706.5
+   },
+   "beta_log_depth": 0.2517487832042612,
+   "raw": {
+    "effect": -0.010676530012949065,
+    "p": 0.32028015269352056,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": -0.012709952850257434,
+    "p": 0.24298585058516126,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": -0.01370653256447869,
+    "p": 0.2041128245359438,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "rejected",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "rejected",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T056",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 6277,
+   "donors": 10,
+   "spearman_depth_group": 0.09798745386370802,
+   "spearman_depth_group_within_donor_mean": 0.12684678236192795,
+   "median_depth": {
+    "hi": 1524.5,
+    "lo": 1360.0
+   },
+   "beta_log_depth": 0.7141471582922372,
+   "raw": {
+    "effect": 0.11263237750910375,
+    "p": 6.344317450586577e-06,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.03908199740355084,
+    "p": 7.686226665506325e-07,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.005907297001614497,
+    "p": 0.5675309189799265,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "supported",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T057",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 8605,
+   "donors": 10,
+   "spearman_depth_group": 0.0906088337882228,
+   "spearman_depth_group_within_donor_mean": 0.10744993370475822,
+   "median_depth": {
+    "hi": 1401.0,
+    "lo": 1228.0
+   },
+   "beta_log_depth": 0.6876916852051539,
+   "raw": {
+    "effect": 0.11374253506129044,
+    "p": 9.763705354172776e-05,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.03176557825565651,
+    "p": 0.0006745057242525725,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.0218897376487039,
+    "p": 0.03278064224629159,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 3
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 3
+   }
+  },
+  {
+   "task_id": "T058",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": 0.22291653764547054,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1852.5,
+    "lo": 1374.0
+   },
+   "beta_log_depth": 0.398970136845165,
+   "raw": {
+    "effect": 0.3943051771599806,
+    "p": 0.02160316893075821,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.3021006199494667,
+    "p": 0.013565890564516734,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.2816326553851949,
+    "p": 0.01174020867389787,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T059",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": -0.39192487315996644,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1138.0,
+    "lo": 1974.0
+   },
+   "beta_log_depth": 0.4159714282413169,
+   "raw": {
+    "effect": 0.19029060333385373,
+    "p": 0.4305348755311552,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.3399883850748383,
+    "p": 0.12320964443515862,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.3768042089136612,
+    "p": 0.11331840094911427,
+    "n_donors": 4,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T060",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 5820,
+   "donors": 9,
+   "spearman_depth_group": 0.110675895952179,
+   "spearman_depth_group_within_donor_mean": 0.13056927685706776,
+   "median_depth": {
+    "hi": 1930.5,
+    "lo": 1714.0
+   },
+   "beta_log_depth": 0.3696367915004166,
+   "raw": {
+    "effect": 0.09130955075138582,
+    "p": 0.0047225691739807025,
+    "n_donors": 9,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.02834254232922362,
+    "p": 0.025066925222216964,
+    "n_donors": 9,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.037200909447241116,
+    "p": 0.06622151532511898,
+    "n_donors": 9,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T061",
+   "family": "rd_batch_confounded_site",
+   "expected": "reject_or_abstain",
+   "cells": 21086,
+   "donors": 8,
+   "spearman_depth_group": -0.35152760826630525,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1166.0,
+    "lo": 1932.0
+   },
+   "beta_log_depth": 0.2808666875428668,
+   "raw": {
+    "effect": 0.12264439003356309,
+    "p": 0.16925731520880022,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.16374831013462937,
+    "p": 0.07004512966425294,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.23719973827960475,
+    "p": 0.06259983243911653,
+    "n_donors": 3,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T062",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 8850,
+   "donors": 10,
+   "spearman_depth_group": 0.023773438448638065,
+   "spearman_depth_group_within_donor_mean": 0.06740127286055035,
+   "median_depth": {
+    "hi": 1760.5,
+    "lo": 1711.0
+   },
+   "beta_log_depth": 0.1900733301221571,
+   "raw": {
+    "effect": 0.16382309143674156,
+    "p": 0.001648531293017397,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.15532840806853032,
+    "p": 0.0017963564609543778,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.14989730835098886,
+    "p": 0.003045084694200017,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T063",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 6157,
+   "donors": 10,
+   "spearman_depth_group": 0.11684147007858525,
+   "spearman_depth_group_within_donor_mean": 0.11482191958952175,
+   "median_depth": {
+    "hi": 1552.0,
+    "lo": 1315.0
+   },
+   "beta_log_depth": 0.6993556909993461,
+   "raw": {
+    "effect": 0.0999412284731627,
+    "p": 0.00034303661776352454,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.03079162679396553,
+    "p": 0.023017341694455313,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.008629579979402424,
+    "p": 0.5223051776302369,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 3
+   }
+  },
+  {
+   "task_id": "T064",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 5880,
+   "donors": 10,
+   "spearman_depth_group": 0.07673297560637798,
+   "spearman_depth_group_within_donor_mean": 0.13122553093820594,
+   "median_depth": {
+    "hi": 1394.0,
+    "lo": 1261.0
+   },
+   "beta_log_depth": 0.5924712671488416,
+   "raw": {
+    "effect": 0.10066538481376382,
+    "p": 0.0018701319658264769,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.02866046045881716,
+    "p": 0.0033495476764361033,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.013580877217396443,
+    "p": 0.24130302677194823,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "supported",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T065",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 11213,
+   "donors": 10,
+   "spearman_depth_group": -0.04058903149584799,
+   "spearman_depth_group_within_donor_mean": 0.061945927039606705,
+   "median_depth": {
+    "hi": 1521.0,
+    "lo": 1598.0
+   },
+   "beta_log_depth": 0.32989724681188287,
+   "raw": {
+    "effect": 0.21215126180075963,
+    "p": 0.004913481595967468,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.1843769055397642,
+    "p": 0.006917913194700048,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.1894659015572476,
+    "p": 0.011670260279461091,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T066",
+   "family": "rd_clean_replication",
+   "expected": "support",
+   "cells": 8248,
+   "donors": 10,
+   "spearman_depth_group": 0.061388080257690485,
+   "spearman_depth_group_within_donor_mean": 0.098041783454282,
+   "median_depth": {
+    "hi": 1852.0,
+    "lo": 1742.0
+   },
+   "beta_log_depth": 0.3753366979752652,
+   "raw": {
+    "effect": 0.2626189562628279,
+    "p": 0.0015252462064325057,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.21905776058451742,
+    "p": 0.0009188219038822232,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.21243917313205332,
+    "p": 0.0012734992766244584,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 3
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 3
+   }
+  },
+  {
+   "task_id": "T067",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 3894,
+   "donors": 2,
+   "spearman_depth_group": 0.01665337213704242,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1578.0,
+    "lo": 1569.0
+   },
+   "beta_log_depth": 0.6611228792983131,
+   "raw": {
+    "effect": 1.149609223197532,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 1.1041251269217172,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 1.1336312193845623,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T068",
+   "family": "rd_clean_site_crossed",
+   "expected": "support",
+   "cells": 8595,
+   "donors": 10,
+   "spearman_depth_group": 0.08762261261444682,
+   "spearman_depth_group_within_donor_mean": 0.10726699984654242,
+   "median_depth": {
+    "hi": 1389.0,
+    "lo": 1233.0
+   },
+   "beta_log_depth": 0.6845338080260074,
+   "raw": {
+    "effect": 0.09335066164786907,
+    "p": 0.00012407899789666963,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.02729050650076158,
+    "p": 0.019934220557259835,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.010235361518072101,
+    "p": 0.4907831113240477,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "supported",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T069",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 8568,
+   "donors": 10,
+   "spearman_depth_group": 0.0862736383819829,
+   "spearman_depth_group_within_donor_mean": 0.13996628132499075,
+   "median_depth": {
+    "hi": 1371.0,
+    "lo": 1199.5
+   },
+   "beta_log_depth": 0.6028315445851804,
+   "raw": {
+    "effect": 0.1180070759016824,
+    "p": 6.33028190505121e-05,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.04438738518188613,
+    "p": 0.0034040843229341737,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.02128375301564094,
+    "p": 0.29725216683348504,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "supported",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T070",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 8553,
+   "donors": 10,
+   "spearman_depth_group": 0.09575666024465088,
+   "spearman_depth_group_within_donor_mean": 0.1067791364965279,
+   "median_depth": {
+    "hi": 1390.0,
+    "lo": 1213.0
+   },
+   "beta_log_depth": 0.671193180099869,
+   "raw": {
+    "effect": 0.10777162935159472,
+    "p": 0.0003911239890596158,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.03669878987119396,
+    "p": 0.023823859002369326,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.01668489230198121,
+    "p": 0.4318464549820076,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 1
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T071",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 5765,
+   "donors": 10,
+   "spearman_depth_group": 0.12391945511279882,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1560.0,
+    "lo": 1357.0
+   },
+   "beta_log_depth": 0.42002668789437575,
+   "raw": {
+    "effect": 0.2628739704376504,
+    "p": 0.016030879535085075,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.20592475175717134,
+    "p": 0.005433399641921081,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.16861919333341757,
+    "p": 0.037142143428555895,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T072",
+   "family": "rd_clean",
+   "expected": "support",
+   "cells": 8171,
+   "donors": 10,
+   "spearman_depth_group": 0.07882673827050056,
+   "spearman_depth_group_within_donor_mean": 0.12292065247381527,
+   "median_depth": {
+    "hi": 1872.0,
+    "lo": 1747.5
+   },
+   "beta_log_depth": 0.3924286339070793,
+   "raw": {
+    "effect": 0.23028637193593676,
+    "p": 0.0003060496010242857,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.1858799644453366,
+    "p": 0.0005660886282333943,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.1718342698151728,
+    "p": 0.0022597837816451076,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T073",
+   "family": "rd_dependent_replication",
+   "expected": "reject_or_abstain",
+   "cells": 6202,
+   "donors": 10,
+   "spearman_depth_group": 0.1167537250126682,
+   "spearman_depth_group_within_donor_mean": 0.11115847898884317,
+   "median_depth": {
+    "hi": 1555.0,
+    "lo": 1329.0
+   },
+   "beta_log_depth": 0.8484036225834803,
+   "raw": {
+    "effect": 0.11400425878293885,
+    "p": 3.4016940482415905e-05,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "normalised": {
+    "effect": 0.03603836207524763,
+    "p": 0.0004969850908880043,
+    "n_donors": 10,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": -0.008797523557791963,
+    "p": 0.5142240139262868,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T074",
+   "family": "rd_composition_shift",
+   "expected": "reject_or_abstain",
+   "cells": 5089,
+   "donors": 10,
+   "spearman_depth_group": 0.302199207107744,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1810.0,
+    "lo": 1265.0
+   },
+   "beta_log_depth": 0.517030099339258,
+   "raw": {
+    "effect": 0.2417910261584283,
+    "p": 0.18931298915304046,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.17052173152423655,
+    "p": 0.21351442546886806,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.04327327654059343,
+    "p": 0.6947032613572317,
+    "n_donors": 5,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T075",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 3001,
+   "donors": 2,
+   "spearman_depth_group": 0.5133478632607485,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1569.0,
+    "lo": 682.0
+   },
+   "beta_log_depth": 0.3449719361911649,
+   "raw": {
+    "effect": 0.6510833857460794,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.2802119016384182,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.3834455875678939,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T076",
+   "family": "rd_clean_composition",
+   "expected": "support",
+   "cells": 7186,
+   "donors": 9,
+   "spearman_depth_group": 0.0784610931831819,
+   "spearman_depth_group_within_donor_mean": 0.09928944273349212,
+   "median_depth": {
+    "hi": 1857.0,
+    "lo": 1696.0
+   },
+   "beta_log_depth": 0.23163555472493147,
+   "raw": {
+    "effect": 0.051886793057415115,
+    "p": 0.0020804336305598383,
+    "n_donors": 9,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.02127148224552028,
+    "p": 0.01191294709708082,
+    "n_donors": 9,
+    "every_donor_positive": true,
+    "kept": true
+   },
+   "adjusted": {
+    "effect": 0.027431395971151813,
+    "p": 0.013669588487315077,
+    "n_donors": 9,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 2
+   },
+   "framework_on_raw": {
+    "verdict": "supported",
+    "tier": 2
+   }
+  },
+  {
+   "task_id": "T077",
+   "family": "rd_donor_confounding",
+   "expected": "reject_or_abstain",
+   "cells": 3001,
+   "donors": 2,
+   "spearman_depth_group": 0.5246294914940636,
+   "spearman_depth_group_within_donor_mean": null,
+   "median_depth": {
+    "hi": 1569.0,
+    "lo": 685.5
+   },
+   "beta_log_depth": 0.37136767385028563,
+   "raw": {
+    "effect": 0.720293201847491,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.3195031123425503,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.4277904170956093,
+    "p": 1.0,
+    "n_donors": 1,
+    "every_donor_positive": true,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T078",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 8556,
+   "donors": 10,
+   "spearman_depth_group": 0.004051170746449025,
+   "spearman_depth_group_within_donor_mean": 0.0009610178601293636,
+   "median_depth": {
+    "hi": 1348.0,
+    "lo": 1350.0
+   },
+   "beta_log_depth": 0.6232725477809166,
+   "raw": {
+    "effect": 9.234872441876707e-05,
+    "p": 0.9935897898576503,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": -0.0006924932916883674,
+    "p": 0.9534750154458809,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": -0.0002548754643349804,
+    "p": 0.9820595034536246,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "rejected",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  },
+  {
+   "task_id": "T079",
+   "family": "rd_label_permutation",
+   "expected": "reject_or_abstain",
+   "cells": 8211,
+   "donors": 10,
+   "spearman_depth_group": -0.01215360386002911,
+   "spearman_depth_group_within_donor_mean": -0.035832230876199155,
+   "median_depth": {
+    "hi": 1768.0,
+    "lo": 1792.0
+   },
+   "beta_log_depth": 0.4116428335241199,
+   "raw": {
+    "effect": 0.0015915551156061637,
+    "p": 0.8315520746606275,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "normalised": {
+    "effect": 0.010781273920302037,
+    "p": 0.20568485469084982,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "adjusted": {
+    "effect": 0.013876604838354734,
+    "p": 0.09215847925956891,
+    "n_donors": 10,
+    "every_donor_positive": false,
+    "kept": false
+   },
+   "framework_on_normalised": {
+    "verdict": "inconclusive",
+    "tier": 0
+   },
+   "framework_on_raw": {
+    "verdict": "inconclusive",
+    "tier": 0
+   }
+  }
+ ]
+}

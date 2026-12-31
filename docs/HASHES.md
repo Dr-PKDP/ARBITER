@@ -167,3 +167,15 @@ The archives above contain the run records with the analysis-server path prefix 
 | `scripts/69_guided_analysis.py` | `cbcc47200da9ca366476421a21d36ac39b694ddf74f89e6f228a1d39f8c667b5` |
 
 The addendum was committed before any guided run. The copy used on the analysis server of `scripts/68_run_phase2_guided.sh` differs only in its `BASE=` line, which names the server root (SHA-256 `44b3ba927a694432dba3db43ae3ad38aa6eadff54f26348f1913c60b53453641`); the same line was changed in the two `65_` scripts.
+
+## Guided baselines and depth check on Phase 2 (results)
+
+| File | SHA-256 |
+|---|---|
+| `results/phase2_guided/phase2_guided_result.json` | `27ee899ed7f6e8cbf092563506d977e308843ec7b7b7ead1ee8ad261a40a4306` |
+| `results/phase2_guided/guided_exposure_scan.json` | `db807b8bf385a47c71dcb41654b6c77a60d4a2c181e6ddcb988469980fd0ee8f` |
+| `results/phase2_guided/guided_exposure_scan_extended.json` | `4c0b02089de0fb9385942b793c2c8d44a94571eb4f37d0473be582c9ced05e52` |
+| `results/phase2/phase2_depth_adjusted.json` | `a32d1ffba3a02455d7c97a0c25003efb8ae352d184e8b76f1ed1771e85bfda78` |
+| `archive/phase2_guided_run_bundles.tar.gz` (B1g and B3g, both models; 960 runs) | `45dbfefbb86d1ce8492e917f58bf2d5db5279a878699db65849b5435b3ed55b4` |
+
+In the guided archive the analysis-server path prefix, including fragments of it cut by output truncation, was replaced by `/srv/arbiter_root`. The analysis gives the same result file from the published archive. The exposure scans were run before the replacement; their match for the manifest-name fragment `mani` is the account name in traceback paths.
