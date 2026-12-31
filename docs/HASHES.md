@@ -176,6 +176,7 @@ The addendum was committed before any guided run. The copy used on the analysis 
 | `results/phase2_guided/guided_exposure_scan.json` | `db807b8bf385a47c71dcb41654b6c77a60d4a2c181e6ddcb988469980fd0ee8f` |
 | `results/phase2_guided/guided_exposure_scan_extended.json` | `4c0b02089de0fb9385942b793c2c8d44a94571eb4f37d0473be582c9ced05e52` |
 | `results/phase2/phase2_depth_adjusted.json` | `a32d1ffba3a02455d7c97a0c25003efb8ae352d184e8b76f1ed1771e85bfda78` |
+| `results/component_analyses/phase1_depth_control.json` (the same check on the simulated confirmatory benchmark) | `4392449a15ab7518ca6aab07c5dead7b89ebd3b11d49487176334446f8679af6` |
 | `archive/phase2_guided_run_bundles.tar.gz` (B1g and B3g, both models; 960 runs) | `45dbfefbb86d1ce8492e917f58bf2d5db5279a878699db65849b5435b3ed55b4` |
 
 In the guided archive the analysis-server path prefix, including fragments of it cut by output truncation, was replaced by `/srv/arbiter_root`. The analysis gives the same result file from the published archive. The exposure scans were run before the replacement; their match for the manifest-name fragment `mani` is the account name in traceback paths.
