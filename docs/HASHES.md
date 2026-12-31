@@ -129,12 +129,12 @@ The held-out report was produced from `runs/heldout_gptoss` in the archive (480 
 
 | File | SHA-256 |
 |---|---|
-| `archive/run_bundles_confirmatory_heldout.tar.gz` (confirm_gptoss, confirm_qwen, heldout_gptoss, heldout_qwen) | `feb9ae468a95efe195758bdd5d6dc6d6716fffacec32da729b055fe7fc2b9d25` |
+| `archive/run_bundles_confirmatory_heldout.tar.gz` (confirm_gptoss, confirm_qwen, heldout_gptoss, heldout_qwen) | `9bf6bb7ec1c5c5560588292d682eb4bbe4a6757bd9de9c97052faf9e3f124fc6` |
 | `archive/phase2_run_bundles.tar.gz` (Phase 2: gpt-oss-120b and Qwen3.8-27B, systems B1, B3, B5, B5c; 1,920 runs) | `42dc1fc8c2aaccf50d407be5cb52e5c770abdeeb083f154a2f25e86c15bdc24c` |
 | `archive/phase2_closed_run_bundles.tar.gz` (Phase 2 in the closed layout: gpt-oss-120b and Qwen3.8-27B, systems B1, B3, B5, B5c; 1,920 runs) | `001da0df87a10ae9d366521786c31f9e4184c9ebab5776089bf644f0afec0609` |
 | `results/phase2/manifest.json` (Phase 2 task manifest, 80 tasks) | `e19c98d648f60c69828f2f99a18b980dee8754b12f17855e47f84bb5a705c315` |
 
-The archives above contain the run records with the analysis-server path prefix replaced by `/srv/arbiter_root`; no other byte was changed. The hashes in the sections above for `arbiter/` and `scripts/` files are those recorded at freeze time. The same replacement was applied afterwards to path strings in those files, so their current hashes differ from the recorded ones; the freeze manifests in `docs/freeze/` and the sealed documents in `docs/preregistration/` are unchanged.
+The archives above contain the run records with the analysis-server path prefix replaced by `/srv/arbiter_root`, including the parts of it left where a stored output was truncated; no other content was changed. The hashes in the sections above for `arbiter/` and `scripts/` files are those recorded at freeze time. The same replacement was applied afterwards to path strings in those files, so their current hashes differ from the recorded ones; the freeze manifests in `docs/freeze/` and the sealed documents in `docs/preregistration/` are unchanged.
 
 
 ## Closed-layout results
