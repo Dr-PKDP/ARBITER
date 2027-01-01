@@ -11,7 +11,7 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | Path | Contents |
 |---|---|
 | `arbiter/` | schemas, unit-of-analysis contracts, evidence graph and tier engine, path broker, simulator, decoy generator, checks, oracle, claims, agent loop, systems B1 B3 B5 B5a B5c, analysis, freeze tool, confirmatory analysis, rating sheet, held-out families (`heldout.py`) |
-| `scripts/` | numbered entry points 00 to 69 (see below) and `env.sh` |
+| `scripts/` | numbered entry points 00 to 70 (see below) and `env.sh` |
 | `configs/serving.json` | model serving flags (reasoning parsers per model) |
 | `tests/` | 245 tests; invariants were mutation-checked, the held-out tests too (20 of 20 mutations killed, `scripts/17_mutation_check_heldout.py`) |
 | `docs/` | hashes, preregistration and sealed specifications, freeze manifests, literature search record (`literature_search_queries.csv`) |
@@ -41,7 +41,7 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `19_clean_batch_diagnosis.py` | runs the check library on the held-out batch tasks (exploratory) |
 | `20_donor_scaling.py` | pass rate of the donor-level rule on clean-batch controls at 4 to 12 donors per arm (exploratory) |
 | `21_circularity_extension.py` | evaluation of a data-only label-circularity check (`arbiter/provenance.py`; not adopted) |
-| `22_family_rates.py` | per-family supported-verdict rates with task-level intervals (manuscript Figure 2, Table 3) |
+| `22_family_rates.py` | per-family supported-verdict rates with task-level intervals (manuscript Figure 2, Supplement Table S1) |
 | `29_counting_ablation.py` | framework checks with the counting rule disabled, on the reference claims (post hoc, no language model) |
 | `23_build_composition_within.py` to `28_verdict_mix_and_tiers.py` | post hoc analyses: guided baselines B1g and B3g, within-cell-type composition shift, analysts without a language model, verdict mix and tiers |
 | `30_inspect_realdata_object.py` to `35_freeze_phase2.py` | Phase 2 benchmark: inspection of the GSE194122 object, build, state-balance check, specification seal, freeze |
@@ -58,6 +58,7 @@ Two benchmarks are included. Phase 1 uses simulated multi-donor data with a verd
 | `63_depth_adjusted_controls.py`, `64_replication_transfer_all_draws.py` | Phase 2: depth association and two depth adjustments of the released tasks; transfer of a program selected in one cohort over every candidate draw of the replication family |
 | `67_audit_reanalyses.py` | reanalyses of stored runs with no model call: family-name exposure, family contributions, control-family completion, rationale counts, power, stored-verdict cap |
 | `68_run_guided_closed.py`, `68_run_phase2_guided.sh`, `69_guided_analysis.py` | post hoc guided baselines B1g and B3g on Phase 2 in the closed layout, and their comparison with the closed runs of B1, B3 and B5 (`docs/preregistration/phase2_guided_addendum.md`) |
+| `70_make_figures.py` | manuscript Figures 1 to 3 as PDF and SVG, with Figures 2 and 3 read from `results/` (needs matplotlib) |
 
 ## Install and test
 
