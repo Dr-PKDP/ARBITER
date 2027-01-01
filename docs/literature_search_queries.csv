@@ -184,3 +184,16 @@ E4,55,PubMed,"LLM agent AND (abstention OR false positive OR verification) AND (
 E4,56,alphaXiv discover,non-independent results counted as independent replicate support; withholding with loss on true claims,12,2026-12-10
 E4,57,Consensus (n=20),conservative release of biological claims; withholding vs recall,20,2026-12-10
 E4,58,alphaXiv discover + OpenAlex Boolean,"agents mistaking correlated/repeated observations for independent evidence; ""independent evidence"" AND agents AND (correlated OR lineage OR double counting)",15 + 17,2026-12-10
+E1,186,alphaXiv discover (since 2026-12-01),LLM agents on single-cell or multi-omics data treating non-independent results as independent confirmation; pseudoreplication by AI agents,10,2026-12-31
+E3,187,alphaXiv discover (since 2026-12-01),"Deterministic evidence gates, tiers or ledgers capping an agent verdict; provenance-aware counting; decoy claims with controls",15,2026-12-31
+E2,188,Firecrawl research search (since 2026-12-01),benchmark of language-model agents on multiome RNA ATAC multi-donor analysis false support with confounded donors or batch,25,2026-12-31
+E1,189,OpenAlex keyword (2026),"agent OR language model AND pseudoreplication, non-independent evidence, evidence gate, decoy, evidence accounting (6 wordings)",40,2026-12-31
+E2,190,PubMed (entered since 2026-12-01),large language model agent single-cell analysis,1,2026-12-31
+E4,191,OpenAlex OQL (published since 2026-12-01),"agent or LLM AND pseudoreplication, correlated evidence, evidence ledger or gate, multiome, donor-level, false discoveries",34,2026-12-31
+E4,192,Paper Nexus recommendations,"from CONFIRM, LaunderBench, Eldridge, DISCERN, Zhang and Li (2026 filter)",0,2026-12-31
+E4,193,Consensus (2026),LLM agent omics analysis false-positive claims non-independent evidence pseudoreplication verification gate,40,2026-12-31
+E2,194,WebSearch extended,December 2026 preprint AI agent single-cell multi-omics claim verification pseudoreplication benchmark decoys,9,2026-12-31
+E4,195,alphaXiv discover (since 2026-12-01),controlling false discoveries by auditing scientific agents; statistical conclusion support; agentic multi-omics verification,17,2026-12-31
+E1,196,alphaXiv discover (since 2026-12-08),counting dependent or overlapping evidence once before an LLM agent decides,12,2026-12-31
+E4,197,OpenAlex citing works,works citing CONFIRM,1,2026-12-31
+E1,198,WebSearch standard,NeurIPS 2026 workshop agents pseudoreplication donor-level audit single-cell multiome,10,2026-12-31
